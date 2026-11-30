@@ -204,6 +204,7 @@ ICU:
       INFO_ROUTABLE: Routable
       INFO_ROUTE: Route
       INFO_SLUG: Slug
+      INFO_FOLDER: Folder
       INFO_TEMPLATE: Template
       INFO_LANGUAGE: Language
       INFO_ORDER: Order
@@ -218,6 +219,7 @@ ICU:
         HAS_CHILDREN: Has children
         SUMMARY: Summary
         DROP_HERE: Drop here
+        MEDIA: Media
       # A page the user can't read, listed only so the tree can be opened down
       # to pages inside it that they can (admin2#209).
       ANCESTOR_ONLY_HINT: You can't open this page. It's listed so you can reach the pages inside it.
@@ -274,6 +276,13 @@ ICU:
         PUBLISH_ON: Publish on
         UNPUBLISH_ON: Unpublish on
         RESET_FROM: Reset from {language}
+        RESET: Reset
+        RESET_TRANSLATION_CONFIRM: This will overwrite all {target} content and header fields with the {source} version. You can then re-translate the content.
+        SHOW_SIDE_PANEL: Show side panel
+        HIDE_SIDE_PANEL: Hide side panel
+        NO_PERMISSION_TO_VIEW: "You don't have permission to view this page."
+        PAGE_NOT_FOUND: "Page not found: {route}"
+        FAILED_TO_LOAD_PAGE: Failed to load page
       NEW:
         MY_NEW_PAGE: My New Page
         FILTER_PAGES: Filter pages...
@@ -304,6 +313,7 @@ ICU:
         PICK_MODULAR_PAGE: Pick a modular page
         PICK_PARENT_PAGE: Pick a parent page
         MODULE_NEEDS_PARENT: A module goes inside a modular page, so pick the page it belongs to.
+        FOLDER_NAME_PLACEHOLDER: my-new-page
       MODULES:
         TITLE: Modules
         HELP: The parts this page is built from, in the order the page shows them. Drag a module to move it, or focus its handle and press Alt+Up or Alt+Down. Click its status icon to publish or unpublish it.
@@ -313,12 +323,25 @@ ICU:
         MOVE: Move "{title}"
       PAGE_COUNT: "{n, plural, one{# page} other{# pages}}"
       SUBTITLE: Manage your site content and structure
+      # The floating page navigator in the page editor (parent, first child,
+      # previous and next sibling).
+      PAGE_NAVIGATOR:
+        PARENT: "Parent: {route}"
+        NO_PARENT: No parent
+        FIRST_CHILD: First child
+        NO_CHILDREN: No children
+        PREVIOUS: "Previous: {title}"
+        NEXT: "Next: {title}"
+        NO_PREVIOUS: No previous sibling
+        NO_NEXT: No next sibling
     FIELDS:
       CLEAR_DATE: Clear date
       SET_DATE_NOW: Set to now
       REGENERATE_SLUG: Auto-regenerate from page title
       ADD_ENTRY: Add entry
       ADD_ITEM: Add item
+      KEY_PLACEHOLDER: Key
+      VALUE_PLACEHOLDER: Value
       SELECTIZE_PLACEHOLDER: Type and press Enter...
       SELECT_A_PAGE: Select a page...
       SELECT_AN_ICON: Select an icon...
@@ -744,6 +767,54 @@ ICU:
         ALT_LABEL: Alt text
         ALT_PLACEHOLDER: Describe the image
         INSERT: Insert
+      # Selected placeholder for a link inserted with nothing selected: [link text](url)
+      LINK_TEXT: link text
+      TOOLBAR:
+        REDO: Redo
+        HEADING_1: Heading 1
+        HEADING_2: Heading 2
+        HEADING_3: Heading 3
+        BOLD: Bold
+        ITALIC: Italic
+        STRIKETHROUGH: Strikethrough
+        INLINE_CODE: Inline Code
+        BULLET_LIST: Bullet List
+        ORDERED_LIST: Ordered List
+        BLOCKQUOTE: Blockquote
+        LINK: Link
+        IMAGE: Image
+        HORIZONTAL_RULE: Horizontal Rule
+        TOGGLE_PREVIEW: Toggle Preview
+    # CodeMirror's own text in the markdown and code editors: fold gutter, search
+    # panel (Mod+F), go to line, and screen reader announcements. `$` is the number
+    # or line CodeMirror fills in, so keep it in the translation.
+    CODE_EDITOR:
+      FOLD_LINE: Fold line
+      UNFOLD_LINE: Unfold line
+      FOLDED_CODE: folded code
+      UNFOLD: unfold
+      FOLDED_LINES: Folded lines
+      UNFOLDED_LINES: Unfolded lines
+      TO: to
+      FIND: Find
+      REPLACE: Replace
+      NEXT: next
+      PREVIOUS: previous
+      ALL: all
+      MATCH_CASE: match case
+      REGEXP: regexp
+      BY_WORD: by word
+      REPLACE_ONE: replace
+      REPLACE_ALL: replace all
+      CLOSE: close
+      CURRENT_MATCH: current match
+      ON_LINE: on line
+      REPLACED_MATCHES: replaced $ matches
+      REPLACED_MATCH_ON_LINE: replaced match on line $
+      GO_TO_LINE: Go to line
+      GO: go
+      CONTROL_CHARACTER: Control character
+      SELECTION_DELETED: Selection deleted
     FLOATING_WIDGET_LOADER:
       CLOSE_WIDGETS_MENU: Close widgets menu
     MEDIA:
@@ -777,6 +848,7 @@ ICU:
         FAILED_TO_COPY: Failed to copy
         FILE_RENAMED: File renamed
         DIMENSIONS: Dimensions
+        RENAME_FAILED: "Rename failed: {detail}"
       MEDIA_MANAGER:
         ROOT: Media
         NO_RESULTS_FOUND: No results found
@@ -797,6 +869,14 @@ ICU:
         REORDER_MODE: Reorder
         REORDER_DONE: Done
         ORDER_SAVE_FAILED: Failed to save the new order
+        FILE_COUNT: '{count, plural, one {# file} other {# files}}'
+        FILE_AND_FOLDER_COUNT: '{files, plural, one {# file} other {# files}}, {folders, plural, one {# folder} other {# folders}}'
+        CREATE_IN_ROOT: Create in root
+        CREATE_IN_PATH: Create in {path}/
+        CREATE_FOLDER_FAILED: "Failed to create folder: {detail}"
+        DELETE_FILE_CONFIRM: 'Delete "{name}"? This cannot be undone.'
+        DELETE_SELECTED_CONFIRM: '{count, plural, one {Delete # selected file?} other {Delete # selected files?}} This cannot be undone.'
+        DELETE_FAILED: "Delete failed: {detail}"
       MEDIA_TOOLBAR:
         SEARCH_MEDIA: Search media...
         SEARCHING_FOR: 'Search: "{query}"'
@@ -815,6 +895,9 @@ ICU:
         SORT_TYPE: Type
         DELETE_SELECTED: '{count, plural, one {Delete # file} other {Delete # files}}'
       MEDIA_GRAV_ADMIN: Media — Grav Admin
+      UPLOADING: Uploading...
+      UPLOAD_FAILED: "Failed to upload {filename}: {message}"
+      LOAD_FAILED: Failed to load media
       MANAGE_SITE_WIDE_MEDIA_FILES: Manage site-wide media files
       PAGE_MEDIA:
         PAGE_MEDIA: Page Media
@@ -2618,6 +2701,8 @@ ICU:
       UPGRADE_ANYWAY: "Upgrade anyway"
       STILL_BLOCKED: "Grav upgrade is still blocked: {detail}"
     TOASTS:
+      # Accessible name of the notification area (screen readers add the Alt+T shortcut)
+      REGION_LABEL: Notifications
       CONFIG_SAVED: "{name} configuration saved"
       CONFIG_MODIFIED_ELSEWHERE: Configuration was modified elsewhere — reload to see latest
       SAVE_FAILED: Failed to save

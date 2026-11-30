@@ -265,6 +265,8 @@ ICU:
                 RUN_ALL_HELP: 'Voer nu elke ingeschakelde taak uit, ongeacht wat het schema zegt.'
                 RUN_NOW: 'Voer deze taak nu uit'
                 RUN_PENDING: 'Run Pending'
+                COMMANDS_UNAVAILABLE: 'Opdracht-taken kunnen op deze host niet vanaf hier worden uitgevoerd, omdat de PHP-functie proc_open is uitgeschakeld. Taken die PHP aanroepen, zoals back-ups, kunnen dit nog wel, en elke taak wordt nog steeds uitgevoerd wanneer uw scheduler wordt geactiveerd door cron of een webhook.'
+                RUN_NEEDS_PROCESS: 'Deze taak voert een commando uit dat deze host niet vanuit het admin-paneel kan starten. Het wordt nog steeds uitgevoerd wanneer uw scheduler wordt geactiveerd door cron of een webhook.'
             CUSTOM_FIELD_WRAPPER:
                 LOADING_CUSTOM_FIELD: 'Aangepast veld laden...'
             DATE_FORMAT:
@@ -364,6 +366,16 @@ ICU:
                 STORAGE_KEY: Opslagsleutel
                 TITLE: Objectinformatie
             ADD: Toevoegen
+            DELETE_CONFIRM: 'Weet u zeker dat u dit object wilt verwijderen? Deze actie kan niet ongedaan worden gemaakt.'
+            DELETING: 'Bezig met verwijderen...'
+            DISPLAYING_RECORDS: '{from} tot {to} van {total} records weergeven'
+            FAILED_TO_CREATE: 'Kon object niet aanmaken'
+            FIRST: Eerste
+            ITEM_COUNT: '{count, plural, one {# item} other {# items}}'
+            LAST: Laatste
+            NEXT: Volgende
+            NO_ITEMS_FOUND: 'Geen items gevonden'
+            NO_ITEMS_MATCH: 'Geen items komen overeen met uw zoekopdracht'
         FLOATING_WIDGET_LOADER:
             CLOSE_WIDGETS_MENU: 'Widgetsmenu sluiten'
         FORGOT:
@@ -532,6 +544,7 @@ ICU:
                 STORED: 'Opgeslagen metadata'
                 TAGS_PLACEHOLDER: 'Tag toevoegen...'
                 TITLE: Metadata
+                PAGES_PLACEHOLDER: "Zoek naar pagina's om toe te voegen…"
             FILE_DETAILS:
                 MARKDOWN: Markdown
                 MEDIA_PATH: Mediapad
@@ -541,6 +554,8 @@ ICU:
                 TITLE: Bestandsdetails
                 TYPE: Type
                 URL: URL
+                RETINA: Retina-versies
+                RETINA_HINT: 'Retina-versies voor schermen met hoge dichtheid: {scales}'
             PASTE_UPLOAD:
                 FAILED: 'Kon {filename} niet uploaden: {message}'
                 NO_PERMISSION: 'Je hebt geen toestemming om media te uploaden, dus de afbeelding is niet toegevoegd.'
@@ -671,6 +686,7 @@ ICU:
                 STATUS_HELP: 'Concepten worden opgeslagen maar zijn niet zichtbaar op de site totdat je ze publiceert'
                 MODULE_NEEDS_PARENT: 'Een module hoort in een modulaire pagina, kies dus de pagina waar deze bij hoort.'
                 PICK_MODULAR_PAGE: 'Kies een modulaire pagina'
+                PICK_PARENT_PAGE: 'Kies een bovenliggende pagina'
             NO_PAGES: "Geen pagina's gevonden"
             NO_SEARCH_RESULTS: "Geen pagina's komen overeen met uw zoekopdracht"
             PAGES_GRAV_ADMIN: "Pagina's — Grav Admin"
@@ -828,6 +844,7 @@ ICU:
             UPDATE_ALL_CONFIRM_TITLE: 'Plugins bijwerken?'
             UPDATE_CONFIRM_MESSAGE: '{name} bijwerken naar v{version}?'
             UPDATE_CONFIRM_TITLE: 'Plugin bijwerken?'
+            OPEN_ADMIN_PAGE: 'Open {title}'
         PLUGIN_PAGE_COMPONENT:
             LOADING_PLUGIN_PAGE: 'Pluginpagina laden...'
         PLUGIN_WIDGET_LOADER:
@@ -1038,6 +1055,13 @@ ICU:
             SIDEBAR_LOGO_HEIGHT_DESC: 'Hoe groot je logo wordt weergegeven bovenaan de zijbalk.'
             SHOW_CREDIT: 'Toon Trilby Media credit'
             SHOW_CREDIT_DESC: 'Toon de regel „Grav was coded with love by Trilby Media” onderaan de zijbalk.'
+            FAILED_TO_RESET_SITE_DEFAULTS: 'Kon site-instellingen niet terugzetten naar standaardwaarden.'
+            PREFERENCES_RESET: 'Uw voorkeuren volgen nu de standaardinstellingen van de site.'
+            RESET_SITE_DEFAULTS: 'Standaardinstellingen van site herstellen'
+            RESET_SITE_DEFAULTS_MSG: 'Elke standaardinstelling van de site terugzetten naar de fabrieksinstellingen van Admin2, inclusief de menubalklinks en instellingen voor automatisch opslaan? Branding blijft zoals deze is, evenals alles wat gebruikers hebben gewijzigd in hun eigen voorkeuren.'
+            RESET_TO_ADMIN2_DEFAULTS: 'Herstellen naar Admin2-standaardinstellingen'
+            RESET_TO_SITE_DEFAULTS_SHORT: 'Herstellen naar site-standaardinstellingen'
+            SITE_DEFAULTS_RESET: 'Site-standaardinstellingen hersteld naar de Admin2-standaardinstellingen.'
         SETUP:
             3_64_CHARACTERS_LETTERS_NUMBERS_HYPHENS: '3-64 tekens: letters, nummers, koppeltekens, underscores'
             ADMINISTRATOR_ACCOUNT_CREATED_WELCOME: 'Beheerdersaccount aangemaakt — welkom bij Grav'
@@ -1092,6 +1116,8 @@ ICU:
             UPGRADE_GRAV: 'Grav upgraden'
             UPDATE_ALL_CONFIRM_MESSAGE: '{n, plural, one{# pakket wordt bijgewerkt:} other{# pakketten worden bijgewerkt:}}'
             UPDATE_ALL_CONFIRM_TITLE: 'Alle pakketten bijwerken?'
+            CACHE_AUTO: (automatisch)
+            CACHE_FALLBACK: '{configured} is ingesteld maar niet beschikbaar, dus Grav gebruikt de {driver} cache. Details staan in logs/grav.log.'
         THEMES:
             ACTIVE_THEME: 'Actief thema'
             BACK_TO_THEMES: "Terug naar thema's"
@@ -1254,6 +1280,7 @@ ICU:
                 LAST_TRIGGERED: 'Laatst geactiveerd'
                 PROCESS_UNAVAILABLE: "Deze host heeft PHP's proc_open-functie uitgeschakeld, dus taken kunnen niet vanuit het admin-paneel worden gestart. Ze worden nog steeds uitgevoerd wanneer je scheduler wordt geactiveerd door cron of een webhook."
                 STATUS_UNAVAILABLE: 'De status van de scheduler kon niet worden gelezen op deze host. Je taken staan hieronder nog steeds vermeld en kunnen zoals gewoonlijk worden bewerkt.'
+                COMMANDS_UNAVAILABLE: 'Deze host heeft de PHP-functie proc_open uitgeschakeld, waardoor command-taken niet vanuit het adminpaneel kunnen worden gestart. Taken die PHP aanroepen, zoals back-ups, kunnen nog steeds worden uitgevoerd vanuit de Scheduler, en elke taak wordt nog steeds uitgevoerd wanneer je scheduler wordt getriggerd door cron of een webhook.'
             SYSTEM_INFO:
                 DISK_FREE_OF: '{free} vrij van {total}'
                 DISK_USAGE: Schijfgebruik
@@ -1295,6 +1322,7 @@ ICU:
         TOP_BANNER:
             PREVIOUS: Vorige
             SITE_NOTIFICATION: Sitemelding
+            ACTION_FAILED: 'Kon die wijziging niet toepassen'
         TOP_PAGES_WIDGET:
             NO_VIEW_DATA_YET: 'Nog geen weergavegegevens'
         TOP_PROGRESS_BAR:

@@ -265,6 +265,8 @@ ICU:
                 RUN_ALL_HELP: 'Spustit všechny povolené úlohy nyní, bez ohledu na jejich plán.'
                 RUN_NOW: 'Spustit tuto úlohu nyní'
                 RUN_PENDING: 'Spustit nevyřízené'
+                COMMANDS_UNAVAILABLE: 'Úlohy příkazů nelze na tomto hostiteli odsud spustit, protože funkce PHP proc_open je zakázaná. Úlohy, které volají PHP, jako jsou zálohy, přesto fungují a každá úloha se spustí vždy, když je váš plánovač aktivován pomocí cronu nebo webhooku.'
+                RUN_NEEDS_PROCESS: 'Tato úloha spouští příkaz, který tento hostitel nemůže z administrace spustit. Přesto se spustí vždy, když je váš plánovač aktivován pomocí cronu nebo webhooku.'
             CUSTOM_FIELD_WRAPPER:
                 LOADING_CUSTOM_FIELD: 'Načítání vlastního pole...'
             DATE_FORMAT:
@@ -364,6 +366,16 @@ ICU:
                 STORAGE_KEY: 'Klíč úložiště'
                 TITLE: 'Informace o objektu'
             ADD: Přidat
+            DELETE_CONFIRM: 'Opravdu chcete tento objekt smazat? Tuto akci nelze vrátit zpět.'
+            DELETING: 'Maže se...'
+            DISPLAYING_RECORDS: 'Zobrazuji {from} až {to} z {total} záznamů'
+            FAILED_TO_CREATE: 'Vytvoření objektu se nezdařilo'
+            FIRST: První
+            ITEM_COUNT: '{count, plural, one {# položka} few {# položky} other {# položek}}'
+            LAST: Poslední
+            NEXT: Další
+            NO_ITEMS_FOUND: 'Nebyly nalezeny žádné položky'
+            NO_ITEMS_MATCH: 'Žádné položky neodpovídají vašemu hledání'
         FLOATING_WIDGET_LOADER:
             CLOSE_WIDGETS_MENU: 'Zavřít nabídku widgetů'
         FORGOT:
@@ -532,6 +544,7 @@ ICU:
                 STORED: 'Uložená metadata'
                 TAGS_PLACEHOLDER: 'Přidat štítek…'
                 TITLE: Metadata
+                PAGES_PLACEHOLDER: 'Hledat stránky pro přidání...'
             FILE_DETAILS:
                 MARKDOWN: Markdown
                 MEDIA_PATH: 'Cesta k médiím'
@@ -541,6 +554,8 @@ ICU:
                 TITLE: 'Podrobnosti o souboru'
                 TYPE: Typ
                 URL: URL
+                RETINA: 'Retina verze'
+                RETINA_HINT: 'Retina verze pro obrazovky s vysokou hustotou pixelů: {scales}'
             PASTE_UPLOAD:
                 FAILED: 'Nepodařilo se nahrát {filename}: {message}'
                 NO_PERMISSION: 'Nemáte oprávnění k nahrávání médií, proto nebyl obrázek přidán.'
@@ -671,6 +686,7 @@ ICU:
                 STATUS_HELP: 'Koncepty jsou uloženy, ale na webu se nezobrazí, dokud je nepublikujete'
                 MODULE_NEEDS_PARENT: 'Modul patří do modulární stránky, proto vyberte stránku, ke které náleží.'
                 PICK_MODULAR_PAGE: 'Vybrat modulární stránku'
+                PICK_PARENT_PAGE: 'Vybrat nadřazenou stránku'
             NO_PAGES: 'Žádné stránky nenalezeny'
             NO_SEARCH_RESULTS: 'Žádné stránky neodpovídají vašemu vyhledávání'
             PAGES_GRAV_ADMIN: 'Stránky — Grav Admin'
@@ -828,6 +844,7 @@ ICU:
             UPDATE_ALL_CONFIRM_TITLE: 'Aktualizovat pluginy?'
             UPDATE_CONFIRM_MESSAGE: 'Aktualizovat {name} na verzi {version}?'
             UPDATE_CONFIRM_TITLE: 'Aktualizovat plugin?'
+            OPEN_ADMIN_PAGE: 'Otevřít {title}'
         PLUGIN_PAGE_COMPONENT:
             LOADING_PLUGIN_PAGE: 'Načítání stránky pluginu...'
         PLUGIN_WIDGET_LOADER:
@@ -1038,6 +1055,13 @@ ICU:
             SIDEBAR_LOGO_HEIGHT_DESC: 'Jak vysoké se bude vaše logo zobrazovat v horní části postranního panelu.'
             SHOW_CREDIT: 'Zobrazit kredit Trilby Media'
             SHOW_CREDIT_DESC: 'Zobrazit řádek „Grav was coded with love by Trilby Media“ v dolní části postranního panelu.'
+            FAILED_TO_RESET_SITE_DEFAULTS: 'Resetování výchozích nastavení webu se nezdařilo.'
+            PREFERENCES_RESET: 'Vaše předvolby nyní odpovídají výchozímu nastavení webu.'
+            RESET_SITE_DEFAULTS: 'Resetovat výchozí nastavení webu'
+            RESET_SITE_DEFAULTS_MSG: 'Obnovit všechna výchozí nastavení webu do stavu, v jakém je dodává Admin2, včetně odkazů v nabídce a nastavení automatického ukládání? Branding zůstane zachován, stejně jako vše, co uživatelé změnili ve svých vlastních předvolbách.'
+            RESET_TO_ADMIN2_DEFAULTS: 'Resetovat na výchozí hodnoty Admin2'
+            RESET_TO_SITE_DEFAULTS_SHORT: 'Resetovat na výchozí hodnoty webu'
+            SITE_DEFAULTS_RESET: 'Výchozí nastavení webu byla resetována na výchozí hodnoty Admin2.'
         SETUP:
             3_64_CHARACTERS_LETTERS_NUMBERS_HYPHENS: '3-64 znaků: písmena, čísla, pomlčky, podtržítka'
             ADMINISTRATOR_ACCOUNT_CREATED_WELCOME: 'Účet správce vytvořen — vítejte v Gravu'
@@ -1092,6 +1116,8 @@ ICU:
             UPGRADE_GRAV: 'Upgradovat Grav'
             UPDATE_ALL_CONFIRM_MESSAGE: '{n, plural, one{# balíček bude aktualizován:} few{# balíčky budou aktualizovány:} other{# balíčků bude aktualizováno:}}'
             UPDATE_ALL_CONFIRM_TITLE: 'Aktualizovat všechny balíčky?'
+            CACHE_AUTO: (automaticky)
+            CACHE_FALLBACK: '{configured} je nastaveno, ale není dostupné, proto Grav používá cache {driver}. Podrobnosti naleznete v logs/grav.log.'
         THEMES:
             ACTIVE_THEME: 'Aktivní motiv'
             BACK_TO_THEMES: 'Zpět na motivy'
@@ -1254,6 +1280,7 @@ ICU:
                 LAST_TRIGGERED: 'Naposledy aktivováno'
                 PROCESS_UNAVAILABLE: 'Tento hostitel má zakázanou funkci PHP proc_open, takže úlohy nelze spouštět z administrace. Stále se však spouštějí, kdykoli je váš plánovač aktivován pomocí cronu nebo webhooku.'
                 STATUS_UNAVAILABLE: 'Stav plánovače nebylo možné na tomto hostiteli přečíst. Vaše úlohy jsou stále uvedeny níže a lze je upravovat jako obvykle.'
+                COMMANDS_UNAVAILABLE: 'Tento hostitel má zakázanou funkci PHP proc_open, takže úlohy příkazů nelze spouštět z administrace. Úlohy, které volají PHP, jako jsou zálohy, lze stále spouštět z plánovače (Scheduler) a každá úloha se spustí vždy, když je váš plánovač aktivován cronem nebo webhookem.'
             SYSTEM_INFO:
                 DISK_FREE_OF: '{free} volné z {total}'
                 DISK_USAGE: 'Využití disku'
@@ -1295,6 +1322,7 @@ ICU:
         TOP_BANNER:
             PREVIOUS: Předchozí
             SITE_NOTIFICATION: 'Upozornění webu'
+            ACTION_FAILED: 'Tuto změnu se nepodařilo aplikovat'
         TOP_PAGES_WIDGET:
             NO_VIEW_DATA_YET: 'Zatím žádná data zobrazení'
         TOP_PROGRESS_BAR:

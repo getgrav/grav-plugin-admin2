@@ -188,6 +188,7 @@ ICU:
                 STATUS_HELP: 'טיוטות נשמרות אך אינן גלויות באתר עד לפרסומן'
                 MODULE_NEEDS_PARENT: 'מודול נכנס לתוך דף מודולרי, לכן יש לבחור את הדף אליו הוא שייך.'
                 PICK_MODULAR_PAGE: 'בחירת דף מודולרי'
+                PICK_PARENT_PAGE: 'בחר דף אב'
             PAGE_COUNT: '{n, plural, one{עמוד אחד} two{שני עמודים} many{# עמודים} other{# עמודים}}'
             SUBTITLE: 'נהל את התוכן והמבנה של האתר שלך'
             CHUNK_SIZE: Chunk
@@ -303,6 +304,8 @@ ICU:
                 RUN_ALL_HELP: 'הפעל את כל המשימות המופעלות כעת, ללא קשר ללוח הזמנים שלהן.'
                 RUN_NOW: 'הפעל משימה זו כעת'
                 RUN_PENDING: 'הפעל ממתינים'
+                COMMANDS_UNAVAILABLE: 'לא ניתן להריץ משימות פקודה מכאן במארח זה, כיוון שהפונקציה proc_open של PHP מושבתת. משימות שקוראות ל-PHP, כגון גיבויים, עדיין יכולות לעבוד, וכל משימה עדיין תרוץ בכל פעם שהמתזמן שלך מופעל על ידי cron או webhook.'
+                RUN_NEEDS_PROCESS: 'משימה זו מריצה פקודה שהמארח הזה לא יכול להתחיל מהממשק הניהולי. היא עדיין תרוץ בכל פעם שהמתזמן שלך מופעל על ידי cron או webhook.'
             CUSTOM_FIELD_WRAPPER:
                 LOADING_CUSTOM_FIELD: 'טוען שדה מותאם אישית...'
             DATE_FORMAT:
@@ -532,6 +535,7 @@ ICU:
         TOP_BANNER:
             SITE_NOTIFICATION: 'התראת אתר'
             PREVIOUS: הקודם
+            ACTION_FAILED: 'לא ניתן היה להחיל את השינוי הזה'
         DISMISS: בטל
         BACKUPS_WIDGET:
             CREATE_A_NEW_BACKUP_NOW: 'צור גיבוי חדש עכשיו'
@@ -589,6 +593,8 @@ ICU:
             BYTES_FREE: '{size} פנויים'
             UPDATE_ALL_CONFIRM_MESSAGE: '{n, plural, one{חבילה # תעודכן:} other{# חבילות יעודכנו:}}'
             UPDATE_ALL_CONFIRM_TITLE: 'לעדכן את כל החבילות?'
+            CACHE_AUTO: (אוטומטי)
+            CACHE_FALLBACK: 'ההגדרה {configured} הוגדרה אך אינה זמינה, לכן Grav משתמשת במטמון {driver}. פרטים נוספים ניתן למצוא ב-logs/grav.log.'
         TOP_PAGES_WIDGET:
             NO_VIEW_DATA_YET: 'אין עדיין נתוני צפייה'
         MARKDOWN_EDITOR:
@@ -680,6 +686,7 @@ ICU:
                 STORED: 'מטא-דאטה מאוחסן'
                 TAGS_PLACEHOLDER: 'הוספת תגית...'
                 TITLE: מטא-דאטה
+                PAGES_PLACEHOLDER: 'חפש דפים להוספה...'
             FILE_DETAILS:
                 MARKDOWN: Markdown
                 MEDIA_PATH: 'נתיב מדיה'
@@ -689,6 +696,8 @@ ICU:
                 TITLE: 'פרטי קובץ'
                 TYPE: סוג
                 URL: URL
+                RETINA: 'גרסאות Retina'
+                RETINA_HINT: 'גרסאות Retina למסכים בצפיפות גבוהה: {scales}'
             PASTE_UPLOAD:
                 FAILED: 'לא ניתן היה להעלות את {filename}: {message}'
                 NO_PERMISSION: 'אין לך הרשאה להעלות מדיה, לכן התמונה לא נוספה.'
@@ -839,6 +848,7 @@ ICU:
                 LAST_TRIGGERED: 'הופעל לאחרונה'
                 PROCESS_UNAVAILABLE: 'מארח זה השבית את הפונקציה proc_open של PHP, לכן לא ניתן להפעיל משימות מתוך הממשק הניהולי. הן עדיין ירוצו בכל פעם שהמתזמן שלך יופעל על ידי cron או webhook.'
                 STATUS_UNAVAILABLE: 'לא ניתן היה לקרוא את מצב המתזמן במארח זה. המשימות שלך עדיין מופיעות להלן וניתן לערוך אותן כרגיל.'
+                COMMANDS_UNAVAILABLE: 'בשרת זה פונקציית proc_open של PHP מושבתת, לכן לא ניתן להפעיל משימות פקודה מתוך ממשק הניהול. משימות המפעילות PHP, כמו גיבויים, עדיין ניתנות להרצה מתוך ה-Scheduler, וכל משימה תרוץ כרגיל ברגע שה-scheduler יופעל על ידי cron או webhook.'
             SYSTEM_INFO:
                 FAILED_TO_LOAD_SYSTEM_INFO: 'נכשל בטעינת מידע מערכת'
                 LOADING_SYSTEM_INFO: 'טוען מידע מערכת...'
@@ -1021,6 +1031,16 @@ ICU:
                 STORAGE_KEY: 'מפתח אחסון'
                 TITLE: 'פרטי אובייקט'
             ADD: הוסף
+            DELETE_CONFIRM: 'האם ברצונך למחוק אובייקט זה? לא ניתן לבטל פעולה זו.'
+            DELETING: מוחק...
+            DISPLAYING_RECORDS: 'מציג {from} עד {to} מתוך {total} רשומות'
+            FAILED_TO_CREATE: 'יצירת האובייקט נכשלה'
+            FIRST: ראשון
+            ITEM_COUNT: '{count, plural, one {# פריט} other {# פריטים}}'
+            LAST: אחרון
+            NEXT: הבא
+            NO_ITEMS_FOUND: 'לא נמצאו פריטים'
+            NO_ITEMS_MATCH: 'אין פריטים התואמים לחיפוש שלך'
         FORGOT:
             UNABLE_TO_CONNECT_TO_SERVER: 'לא ניתן להתחבר לשרת.'
             FORGOT_PASSWORD_GRAV_ADMIN: 'שכחת סיסמה — Grav Admin'
@@ -1107,6 +1127,7 @@ ICU:
             UPDATE_ALL_CONFIRM_TITLE: 'לעדכן תוספים?'
             UPDATE_CONFIRM_MESSAGE: 'לעדכן את {name} לגרסה {version}?'
             UPDATE_CONFIRM_TITLE: 'לעדכן תוסף?'
+            OPEN_ADMIN_PAGE: 'פתח את {title}'
         RESET:
             PASSWORD_RESET_SUCCESSFULLY_PLEASE_SIGN: 'הסיסמה אופסה בהצלחה. אנא התחבר.'
             UNABLE_TO_CONNECT_TO_SERVER: 'לא ניתן להתחבר לשרת.'
@@ -1279,6 +1300,13 @@ ICU:
             SIDEBAR_LOGO_HEIGHT_DESC: 'מה הגובה שבו הלוגו שלך מופיע בראש סרגל הצד.'
             SHOW_CREDIT: 'הצגת קרדיט ל-Trilby Media'
             SHOW_CREDIT_DESC: 'הצגת השורה „Grav was coded with love by Trilby Media” בתחתית סרגל הצד.'
+            FAILED_TO_RESET_SITE_DEFAULTS: 'איפוס ברירות המחדל של האתר נכשל.'
+            PREFERENCES_RESET: 'ההעדפות שלך עוקבות כעת אחר ברירות המחדל של האתר.'
+            RESET_SITE_DEFAULTS: 'אפס ברירות מחדל של האתר'
+            RESET_SITE_DEFAULTS_MSG: 'האם להחזיר כל ברירת מחדל של האתר למצב שבו Admin2 מגיע, כולל קישורי סרגל התפריטים והגדרות השמירה האוטומטית? המיתוג יישאר כפי שהוא, וכך גם כל מה שאנשים שינו בהעדפות האישיות שלהם.'
+            RESET_TO_ADMIN2_DEFAULTS: 'אפס לברירות המחדל של Admin2'
+            RESET_TO_SITE_DEFAULTS_SHORT: 'אפס לברירות המחדל של האתר'
+            SITE_DEFAULTS_RESET: 'ברירות המחדל של האתר אופסו לברירות המחדל של Admin2.'
         CUSTOM: 'מותאם אישית'
         PREVIEW: 'תצוגה מקדימה'
         SETUP:

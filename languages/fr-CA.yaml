@@ -265,6 +265,8 @@ ICU:
                 RUN_ALL_HELP: 'Exécuter maintenant toutes les tâches activées, indépendamment de leur planification.'
                 RUN_NOW: 'Exécuter cette tâche maintenant'
                 RUN_PENDING: 'Exécuter les tâches en attente'
+                COMMANDS_UNAVAILABLE: "Les tâches de commande ne peuvent pas être exécutées à partir d'ici sur cet hôte, car la fonction proc_open de PHP est désactivée. Les tâches qui appellent PHP, comme les sauvegardes, le peuvent toujours, et chaque tâche s'exécute quand même lorsque votre planificateur est déclenché par cron ou un webhook."
+                RUN_NEEDS_PROCESS: "Cette tâche exécute une commande que cet hôte ne peut pas lancer à partir de l'admin. Elle s'exécute toujours lorsque votre planificateur est déclenché par cron ou un webhook."
             CUSTOM_FIELD_WRAPPER:
                 LOADING_CUSTOM_FIELD: 'Chargement du champ personnalisé...'
             DATE_FORMAT:
@@ -364,6 +366,16 @@ ICU:
                 STORAGE_KEY: 'Clé de stockage'
                 TITLE: "Informations de l'objet"
             ADD: Ajouter
+            DELETE_CONFIRM: 'Êtes-vous certain de vouloir supprimer cet objet? Cette action ne peut pas être annulée.'
+            DELETING: 'Suppression en cours...'
+            DISPLAYING_RECORDS: 'Affichage de {from} à {to} sur {total} enregistrements'
+            FAILED_TO_CREATE: "Échec lors de la création de l'objet"
+            FIRST: Premier
+            ITEM_COUNT: '{count, plural, one {# élément} other {# éléments}}'
+            LAST: Dernier
+            NEXT: Suivant
+            NO_ITEMS_FOUND: 'Aucun élément trouvé'
+            NO_ITEMS_MATCH: 'Aucun élément ne correspond à votre recherche'
         FLOATING_WIDGET_LOADER:
             CLOSE_WIDGETS_MENU: 'Fermer le menu des widgets'
         FORGOT:
@@ -532,6 +544,7 @@ ICU:
                 STORED: 'Métadonnées stockées'
                 TAGS_PLACEHOLDER: 'Ajouter une étiquette…'
                 TITLE: Métadonnées
+                PAGES_PLACEHOLDER: 'Rechercher des pages à ajouter…'
             FILE_DETAILS:
                 MARKDOWN: Markdown
                 MEDIA_PATH: 'Chemin des médias'
@@ -541,6 +554,8 @@ ICU:
                 TITLE: 'Détails du fichier'
                 TYPE: Type
                 URL: URL
+                RETINA: 'Versions Retina'
+                RETINA_HINT: 'Versions Retina pour les écrans haute densité : {scales}'
             PASTE_UPLOAD:
                 FAILED: 'Impossible de télécharger {filename} : {message}'
                 NO_PERMISSION: 'Vous n’avez pas la permission de télécharger des médias, l’image n’a donc pas été ajoutée.'
@@ -671,6 +686,7 @@ ICU:
                 STATUS_HELP: 'Les brouillons sont enregistrés mais ne sont pas visibles sur le site tant que vous ne les publiez pas'
                 MODULE_NEEDS_PARENT: "Un module s'insère dans une page modulaire; veuillez choisir la page à laquelle il appartient."
                 PICK_MODULAR_PAGE: 'Choisir une page modulaire'
+                PICK_PARENT_PAGE: 'Choisir une page parente'
             NO_PAGES: 'Aucune page trouvée'
             NO_SEARCH_RESULTS: 'Aucune page ne correspond à votre recherche'
             PAGES_GRAV_ADMIN: 'Pages — Grav Admin'
@@ -828,6 +844,7 @@ ICU:
             UPDATE_ALL_CONFIRM_TITLE: 'Mettre à jour les extensions ?'
             UPDATE_CONFIRM_MESSAGE: 'Mettre à jour {name} vers la version v{version} ?'
             UPDATE_CONFIRM_TITLE: "Mettre à jour l'extension ?"
+            OPEN_ADMIN_PAGE: 'Ouvrir {title}'
         PLUGIN_PAGE_COMPONENT:
             LOADING_PLUGIN_PAGE: "Chargement de la page de l'extension..."
         PLUGIN_WIDGET_LOADER:
@@ -1038,6 +1055,13 @@ ICU:
             SIDEBAR_LOGO_HEIGHT_DESC: 'La hauteur de votre logo en haut de la barre latérale.'
             SHOW_CREDIT: 'Afficher le crédit Trilby Media'
             SHOW_CREDIT_DESC: 'Afficher la ligne « Grav was coded with love by Trilby Media » au bas de la barre latérale.'
+            FAILED_TO_RESET_SITE_DEFAULTS: 'Échec lors de la réinitialisation des paramètres par défaut du site.'
+            PREFERENCES_RESET: 'Vos préférences suivent maintenant les paramètres par défaut du site.'
+            RESET_SITE_DEFAULTS: 'Réinitialiser les paramètres par défaut du site'
+            RESET_SITE_DEFAULTS_MSG: "Remettre tous les paramètres par défaut du site tels qu'ils sont fournis avec Admin2, incluant les liens de la barre de menu et les paramètres de sauvegarde automatique? L'image de marque reste telle quelle, tout comme ce que les utilisateurs ont modifié dans leurs propres préférences."
+            RESET_TO_ADMIN2_DEFAULTS: "Réinitialiser aux paramètres par défaut d'Admin2"
+            RESET_TO_SITE_DEFAULTS_SHORT: 'Réinitialiser aux paramètres par défaut du site'
+            SITE_DEFAULTS_RESET: "Les paramètres par défaut du site ont été réinitialisés aux paramètres par défaut d'Admin2."
         SETUP:
             3_64_CHARACTERS_LETTERS_NUMBERS_HYPHENS: "3 à 64 caractères : lettres, chiffres, traits d'union, tirets bas"
             ADMINISTRATOR_ACCOUNT_CREATED_WELCOME: 'Compte administrateur créé — bienvenue dans Grav'
@@ -1092,6 +1116,8 @@ ICU:
             UPGRADE_GRAV: 'Mettre à jour Grav'
             UPDATE_ALL_CONFIRM_MESSAGE: '{n, plural, one{# paquet sera mis à jour :} other{# paquets seront mis à jour :}}'
             UPDATE_ALL_CONFIRM_TITLE: 'Mettre à jour tous les paquets ?'
+            CACHE_AUTO: (auto)
+            CACHE_FALLBACK: '{configured} est défini mais indisponible, Grav utilise donc le cache {driver}. Les détails se trouvent dans logs/grav.log.'
         THEMES:
             ACTIVE_THEME: 'Thème actif'
             BACK_TO_THEMES: 'Retour aux thèmes'
@@ -1254,6 +1280,7 @@ ICU:
                 LAST_TRIGGERED: 'Dernier déclenchement'
                 PROCESS_UNAVAILABLE: "Cet hôte a la fonction PHP proc_open désactivée, les tâches ne peuvent donc pas être démarrées depuis l'administration. Elles s'exécutent toujours lorsque votre planificateur est déclenché par cron ou par un webhook."
                 STATUS_UNAVAILABLE: "L'état du planificateur n'a pas pu être lu sur cet hôte. Vos tâches sont toujours listées ci-dessous et peuvent être modifiées comme d'habitude."
+                COMMANDS_UNAVAILABLE: "Cet hôte a la fonction proc_open de PHP désactivée, les tâches de commande ne peuvent donc pas être lancées depuis l'admin. Les tâches qui appellent PHP, comme les sauvegardes, peuvent toujours être exécutées depuis le planificateur, et chaque tâche s'exécute toujours lorsque votre planificateur est déclenché par un cron ou un webhook."
             SYSTEM_INFO:
                 DISK_FREE_OF: '{free} libre sur {total}'
                 DISK_USAGE: 'Utilisation du disque'
@@ -1295,6 +1322,7 @@ ICU:
         TOP_BANNER:
             PREVIOUS: Précédent
             SITE_NOTIFICATION: 'Notification du site'
+            ACTION_FAILED: "Impossible d'appliquer ce changement"
         TOP_PAGES_WIDGET:
             NO_VIEW_DATA_YET: 'Pas encore de données de vue'
         TOP_PROGRESS_BAR:

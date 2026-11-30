@@ -188,6 +188,7 @@ ICU:
                 STATUS_HELP: 'يتم حفظ المسودات ولكنها لا تظهر على الموقع إلا بعد نشرها'
                 MODULE_NEEDS_PARENT: 'توضع الوحدة داخل صفحة نمطية (modular)، لذا اختر الصفحة التي تنتمي إليها.'
                 PICK_MODULAR_PAGE: 'اختر صفحة نمطية (modular)'
+                PICK_PARENT_PAGE: 'اختر صفحة رئيسية'
             PAGE_COUNT: '{n, plural, zero{لا صفحات} one{صفحة واحدة} two{صفحتان} few{# صفحات} many{# صفحة} other{# صفحة}}'
             SUBTITLE: 'إدارة محتوى موقعك وبنيته'
             CHUNK_SIZE: الكتلة
@@ -303,6 +304,8 @@ ICU:
                 RUN_ALL_HELP: 'تشغيل كل المهام الممكنة الآن، بغض النظر عما يمليه جدولها الزمني.'
                 RUN_NOW: 'تشغيل هذه المهمة الآن'
                 RUN_PENDING: 'تشغيل المعلق'
+                COMMANDS_UNAVAILABLE: 'لا يمكن تشغيل وظائف الأوامر من هنا على هذا المضيف، لأن دالة proc_open في PHP معطلة. الوظائف التي تستدعي PHP، مثل النسخ الاحتياطي، لا تزال تعمل، وتعمل كل وظيفة عندما يتم تشغيل المجدول الخاص بك عن طريق cron أو خطاف الويب (webhook).'
+                RUN_NEEDS_PROCESS: 'تقوم هذه الوظيفة بتشغيل أمر لا يمكن لهذا المضيف بدء تشغيله من لوحة التحكم. لا يزال يعمل في كل مرة يتم فيها تشغيل المجدول الخاص بك عن طريق cron أو خطاف الويب.'
             CUSTOM_FIELD_WRAPPER:
                 LOADING_CUSTOM_FIELD: 'جارٍ تحميل الحقل المخصص...'
             DATE_FORMAT:
@@ -532,6 +535,7 @@ ICU:
         TOP_BANNER:
             SITE_NOTIFICATION: 'إشعار الموقع'
             PREVIOUS: السابق
+            ACTION_FAILED: 'تعذر تطبيق ذلك التغيير'
         DISMISS: إغلاق
         BACKUPS_WIDGET:
             CREATE_A_NEW_BACKUP_NOW: 'إنشاء نسخة احتياطية جديدة الآن'
@@ -589,6 +593,8 @@ ICU:
             BYTES_FREE: '{size} متاح'
             UPDATE_ALL_CONFIRM_MESSAGE: '{n, plural, one{سيتم تحديث حزمة واحدة:} other{سيتم تحديث {n} حزم:}}'
             UPDATE_ALL_CONFIRM_TITLE: 'تحديث جميع الحزم؟'
+            CACHE_AUTO: (تلقائي)
+            CACHE_FALLBACK: '{configured} مضبوط ولكن غير متاح، لذا يستخدم Grav ذاكرة التخزين المؤقت {driver}. التفاصيل موجودة في logs/grav.log.'
         TOP_PAGES_WIDGET:
             NO_VIEW_DATA_YET: 'لا توجد بيانات مشاهدات بعد'
         MARKDOWN_EDITOR:
@@ -680,6 +686,7 @@ ICU:
                 STORED: 'البيانات الوصفية المخزنة'
                 TAGS_PLACEHOLDER: 'إضافة وسم...'
                 TITLE: 'البيانات الوصفية'
+                PAGES_PLACEHOLDER: 'البحث عن صفحات لإضافتها...'
             FILE_DETAILS:
                 MARKDOWN: Markdown
                 MEDIA_PATH: 'مسار الوسائط'
@@ -689,6 +696,8 @@ ICU:
                 TITLE: 'تفاصيل الملف'
                 TYPE: النوع
                 URL: 'رابط URL'
+                RETINA: 'نسخ Retina'
+                RETINA_HINT: 'نسخ Retina للشاشات عالية الدقة: {scales}'
             PASTE_UPLOAD:
                 FAILED: 'تعذر رفع {filename}: {message}'
                 NO_PERMISSION: 'ليس لديك إذن لرفع الوسائط، لذا لم تتم إضافة الصورة.'
@@ -839,6 +848,7 @@ ICU:
                 LAST_TRIGGERED: 'آخر مرة تم فيها التشغيل'
                 PROCESS_UNAVAILABLE: 'يحتوي هذا المضيف على دالة proc_open الخاصة بـ PHP معطلة، لذا لا يمكن بدء المهام من لوحة الإدارة. ستظل المهام تعمل كلما تم تشغيل المجدول بواسطة cron أو webhook.'
                 STATUS_UNAVAILABLE: 'تعذرت قراءة حالة المجدول على هذا المضيف. تظل مهامك مدرجة أدناه ويمكن تعديلها كالمعتاد.'
+                COMMANDS_UNAVAILABLE: 'هذا المضيف لديه دالة proc_open الخاصة بـ PHP معطلة، لذا لا يمكن بدء مهام الأوامر من لوحة الإدارة. المهام التي تستدعي PHP، مثل النسخ الاحتياطي، لا يزال يمكن تشغيلها من المجدول (Scheduler)، وتعمل كل مهمة عند تشغيل المجدول بواسطة cron أو webhook.'
             SYSTEM_INFO:
                 FAILED_TO_LOAD_SYSTEM_INFO: 'فشل تحميل معلومات النظام'
                 LOADING_SYSTEM_INFO: 'جارٍ تحميل معلومات النظام...'
@@ -1021,6 +1031,16 @@ ICU:
                 STORAGE_KEY: 'مفتاح التخزين'
                 TITLE: 'معلومات الكائن'
             ADD: إضافة
+            DELETE_CONFIRM: 'هل أنت متأكد أنك تريد حذف هذا الكائن؟ لا يمكن التراجع عن هذا الإجراء.'
+            DELETING: 'جاري الحذف...'
+            DISPLAYING_RECORDS: 'عرض {from} إلى {to} من أصل {total} سجلات'
+            FAILED_TO_CREATE: 'فشل في إنشاء الكائن'
+            FIRST: الأول
+            ITEM_COUNT: '{count, plural, one {# عنصر} few {# عناصر} many {# عنصراً} other {# عنصر}}'
+            LAST: الأخير
+            NEXT: التالي
+            NO_ITEMS_FOUND: 'لم يتم العثور على عناصر'
+            NO_ITEMS_MATCH: 'لا توجد عناصر تطابق بحثك'
         FORGOT:
             UNABLE_TO_CONNECT_TO_SERVER: 'تعذّر الاتصال بالخادم.'
             FORGOT_PASSWORD_GRAV_ADMIN: 'نسيت كلمة المرور — Grav Admin'
@@ -1107,6 +1127,7 @@ ICU:
             UPDATE_ALL_CONFIRM_TITLE: 'تحديث الإضافات؟'
             UPDATE_CONFIRM_MESSAGE: 'تحديث {name} إلى الإصدار {version}؟'
             UPDATE_CONFIRM_TITLE: 'تحديث الإضافة؟'
+            OPEN_ADMIN_PAGE: 'فتح {title}'
         RESET:
             PASSWORD_RESET_SUCCESSFULLY_PLEASE_SIGN: 'تمت إعادة تعيين كلمة المرور بنجاح. يُرجى تسجيل الدخول.'
             UNABLE_TO_CONNECT_TO_SERVER: 'تعذّر الاتصال بالخادم.'
@@ -1279,6 +1300,13 @@ ICU:
             SIDEBAR_LOGO_HEIGHT_DESC: 'ارتفاع ظهور شعارك في أعلى الشريط الجانبي.'
             SHOW_CREDIT: 'إظهار حقوق Trilby Media'
             SHOW_CREDIT_DESC: 'إظهار سطر «تمت برمجة Grav بحب بواسطة Trilby Media» أسفل الشريط الجانبي.'
+            FAILED_TO_RESET_SITE_DEFAULTS: 'فشل في إعادة تعيين إعدادات الموقع الافتراضية.'
+            PREFERENCES_RESET: 'تفضيلاتك تتبع الآن الإعدادات الافتراضية للموقع.'
+            RESET_SITE_DEFAULTS: 'إعادة تعيين إعدادات الموقع الافتراضية'
+            RESET_SITE_DEFAULTS_MSG: 'هل تريد إعادة كل إعدادات الموقع الافتراضية إلى ما كانت عليه عند تثبيت Admin2، بما في ذلك روابط شريط القائمة وإعدادات الحفظ التلقائي؟ ستظل العلامة التجارية كما هي، وكذلك أي شيء قام الأشخاص بتغييره في تفضيلاتهم الخاصة.'
+            RESET_TO_ADMIN2_DEFAULTS: 'إعادة التعيين إلى إعدادات Admin2 الافتراضية'
+            RESET_TO_SITE_DEFAULTS_SHORT: 'إعادة التعيين إلى إعدادات الموقع الافتراضية'
+            SITE_DEFAULTS_RESET: 'تمت إعادة تعيين إعدادات الموقع إلى إعدادات Admin2 الافتراضية.'
         CUSTOM: مخصص
         PREVIEW: معاينة
         SETUP:

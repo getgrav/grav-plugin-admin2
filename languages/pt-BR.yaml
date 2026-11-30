@@ -483,6 +483,8 @@ ICU:
                 RUN_ALL_HELP: 'Executar todos os trabalhos habilitados agora, independentemente do que seu agendamento diz.'
                 RUN_NOW: 'Executar este trabalho agora'
                 RUN_PENDING: 'Executar Pendentes'
+                COMMANDS_UNAVAILABLE: 'Tarefas de comando não podem ser executadas a partir daqui neste host, pois a função proc_open do PHP está desativada. Tarefas que chamam o PHP, como backups, ainda podem ser executadas, e todas as tarefas continuam rodando sempre que seu agendador for acionado pelo cron ou por um webhook.'
+                RUN_NEEDS_PROCESS: 'Esta tarefa executa um comando, que este host não pode iniciar a partir do admin. Ela ainda é executada sempre que seu agendador for acionado pelo cron ou por um webhook.'
             CUSTOM_FIELD_WRAPPER:
                 LOADING_CUSTOM_FIELD: 'Carregando campo personalizado...'
             DATE_FORMAT:
@@ -591,6 +593,16 @@ ICU:
                 STORAGE_KEY: 'Chave de armazenamento'
                 TITLE: 'Informações do objeto'
             ADD: Adicionar
+            DELETE_CONFIRM: 'Tem certeza de que deseja excluir este objeto? Esta ação não pode ser desfeita.'
+            DELETING: Excluindo...
+            DISPLAYING_RECORDS: 'Exibindo de {from} a {to} de {total} registros'
+            FAILED_TO_CREATE: 'Falha ao criar objeto'
+            FIRST: Primeiro
+            ITEM_COUNT: '{count, plural, one {# item} other {# itens}}'
+            LAST: Último
+            NEXT: Próximo
+            NO_ITEMS_FOUND: 'Nenhum item encontrado'
+            NO_ITEMS_MATCH: 'Nenhum item corresponde à sua pesquisa'
         FLEX_OBJECT_CACHE_ENABLED: 'Ativar cache de objeto'
         FLEX_OBJECT_CACHE_LIFETIME: 'Tempo de vida do cache de objeto (segundos)'
         FLEX_RENDER_CACHE_ENABLED: 'Ativar cache de renderização'
@@ -992,6 +1004,7 @@ ICU:
                 STORED: 'Metadados armazenados'
                 TAGS_PLACEHOLDER: 'Adicionar etiqueta…'
                 TITLE: Metadados
+                PAGES_PLACEHOLDER: 'Pesquisar páginas para adicionar…'
             FILE_DETAILS:
                 MARKDOWN: Markdown
                 MEDIA_PATH: 'Caminho da mídia'
@@ -1001,6 +1014,8 @@ ICU:
                 TITLE: 'Detalhes do arquivo'
                 TYPE: Tipo
                 URL: URL
+                RETINA: 'Versões retina'
+                RETINA_HINT: 'Versões retina para telas de alta densidade: {scales}'
             PASTE_UPLOAD:
                 FAILED: 'Não foi possível enviar {filename}: {message}'
                 NO_PERMISSION: 'Você não tem permissão para enviar mídia, portanto, a imagem não foi adicionada.'
@@ -1166,6 +1181,7 @@ ICU:
                 STATUS_HELP: 'Rascunhos são salvos, mas não ficam visíveis no site até que você os publique'
                 MODULE_NEEDS_PARENT: 'Um módulo fica dentro de uma página modular, então escolha a página à qual ele pertence.'
                 PICK_MODULAR_PAGE: 'Escolha uma página modular'
+                PICK_PARENT_PAGE: 'Escolha uma página pai'
             NO_MATCH: 'Nenhuma página corresponde à sua pesquisa'
             NO_PAGES: 'Nenhuma página encontrada'
             NO_SEARCH_RESULTS: 'Nenhuma página corresponde à sua pesquisa'
@@ -1348,6 +1364,7 @@ ICU:
             UPDATE_ALL_CONFIRM_TITLE: 'Atualizar plugins?'
             UPDATE_CONFIRM_MESSAGE: 'Atualizar {name} para a v{version}?'
             UPDATE_CONFIRM_TITLE: 'Atualizar plugin?'
+            OPEN_ADMIN_PAGE: 'Abrir {title}'
         PLUGINS_TABLE:
             NAME: Nome
             NO_PLUGINS: 'Nenhum plugin instalado'
@@ -1712,6 +1729,13 @@ ICU:
             SIDEBAR_LOGO_HEIGHT_DESC: 'Quão alto seu logotipo aparece no topo da barra lateral.'
             SHOW_CREDIT: 'Exibir crédito da Trilby Media'
             SHOW_CREDIT_DESC: 'Exibir a linha «Grav was coded with love by Trilby Media» na parte inferior da barra lateral.'
+            FAILED_TO_RESET_SITE_DEFAULTS: 'Falha ao redefinir os padrões do site.'
+            PREFERENCES_RESET: 'Suas preferências agora seguem os padrões do site.'
+            RESET_SITE_DEFAULTS: 'Redefinir padrões do site'
+            RESET_SITE_DEFAULTS_MSG: 'Restaurar todos os padrões do site para como o Admin2 é enviado, incluindo os links da barra de menu e as configurações de salvamento automático? A marca permanece como está, assim como tudo o que as pessoas alteraram em suas próprias preferências.'
+            RESET_TO_ADMIN2_DEFAULTS: 'Redefinir para os padrões do Admin2'
+            RESET_TO_SITE_DEFAULTS_SHORT: 'Redefinir para os padrões do site'
+            SITE_DEFAULTS_RESET: 'Padrões do site redefinidos para os padrões do Admin2.'
         SETUP:
             3_64_CHARACTERS_LETTERS_NUMBERS_HYPHENS: '3-64 caracteres: letras, números, hifens, sublinhados'
             ADMINISTRATOR_ACCOUNT_CREATED_WELCOME: 'Conta de administrador criada — bem-vindo ao Grav'
@@ -1803,6 +1827,8 @@ ICU:
             UPGRADE_GRAV: 'Atualizar Grav'
             UPDATE_ALL_CONFIRM_MESSAGE: '{n, plural, one{# pacote será atualizado:} other{# pacotes serão atualizados:}}'
             UPDATE_ALL_CONFIRM_TITLE: 'Atualizar todos os pacotes?'
+            CACHE_AUTO: (auto)
+            CACHE_FALLBACK: '{configured} está definido, mas indisponível, portanto o Grav está usando o cache {driver}. Detalhes estão em logs/grav.log.'
         TAXONOMIES: Taxonomias
         TAXONOMY: Taxonomia
         TAXONOMY_TYPES: 'Tipos de Taxonomia'
@@ -2051,6 +2077,7 @@ ICU:
                 LAST_TRIGGERED: 'Último acionamento'
                 PROCESS_UNAVAILABLE: 'Este host tem a função proc_open do PHP desabilitada, portanto as tarefas não podem ser iniciadas pelo admin. Elas ainda serão executadas sempre que seu agendador for acionado pelo cron ou por um webhook.'
                 STATUS_UNAVAILABLE: 'O status do agendador não pôde ser lido neste host. Suas tarefas ainda estão listadas abaixo e podem ser editadas como de costume.'
+                COMMANDS_UNAVAILABLE: 'Este host está com a função proc_open do PHP desabilitada, portanto, tarefas de comando não podem ser iniciadas pelo admin. Tarefas que chamam o PHP, como backups, ainda podem ser executadas pelo Agendador, e cada tarefa ainda será executada sempre que seu agendador for acionado pelo cron ou por um webhook.'
             SYSTEM_INFO:
                 DISK_FREE_OF: '{free} livre de {total}'
                 DISK_USAGE: 'Uso de Disco'
@@ -2092,6 +2119,7 @@ ICU:
         TOP_BANNER:
             PREVIOUS: Anterior
             SITE_NOTIFICATION: 'Notificação do site'
+            ACTION_FAILED: 'Não foi possível aplicar essa alteração'
         TOP_PAGES_WIDGET:
             NO_VIEW_DATA_YET: 'Nenhum dado de visualização ainda'
         TOP_PROGRESS_BAR:

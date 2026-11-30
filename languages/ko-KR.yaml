@@ -483,6 +483,8 @@ ICU:
                 RUN_ALL_HELP: '일정 여부와 관계없이 활성화된 모든 작업을 지금 실행합니다.'
                 RUN_NOW: '이 작업 지금 실행'
                 RUN_PENDING: '대기 중인 작업 실행'
+                COMMANDS_UNAVAILABLE: '이 호스트에서는 PHP의 proc_open 함수가 비활성화되어 있어 이곳에서 명령 작업을 실행할 수 없습니다. 백업과 같이 PHP를 호출하는 작업은 여전히 실행 가능하며, 모든 작업은 cron이나 웹훅에 의해 스케줄러가 트리거될 때마다 정상적으로 실행됩니다.'
+                RUN_NEEDS_PROCESS: '이 작업은 이 호스트의 관리자 페이지에서 시작할 수 없는 명령을 실행합니다. 작업은 cron이나 웹훅에 의해 스케줄러가 트리거될 때마다 여전히 실행됩니다.'
             CUSTOM_FIELD_WRAPPER:
                 LOADING_CUSTOM_FIELD: '사용자 지정 필드 로딩 중...'
             DATE_FORMAT:
@@ -591,6 +593,16 @@ ICU:
                 STORAGE_KEY: '스토리지 키'
                 TITLE: '객체 정보'
             ADD: 추가
+            DELETE_CONFIRM: '이 객체를 삭제하시겠습니까? 이 작업은 되돌릴 수 없습니다.'
+            DELETING: '삭제 중...'
+            DISPLAYING_RECORDS: '총 {total}개의 레코드 중 {from}에서 {to}까지 표시'
+            FAILED_TO_CREATE: '객체 생성 실패'
+            FIRST: 처음
+            ITEM_COUNT: '{count, plural, one {#개 항목} other {#개 항목}}'
+            LAST: 마지막
+            NEXT: 다음
+            NO_ITEMS_FOUND: '항목이 없습니다'
+            NO_ITEMS_MATCH: '검색 결과와 일치하는 항목이 없습니다'
         FLEX_OBJECT_CACHE_ENABLED: '객체 캐싱 활성화'
         FLEX_OBJECT_CACHE_LIFETIME: '객체 캐시 유지 시간(초)'
         FLEX_RENDER_CACHE_ENABLED: '렌더 캐싱 활성화'
@@ -992,6 +1004,7 @@ ICU:
                 STORED: '저장된 메타데이터'
                 TAGS_PLACEHOLDER: '태그 추가...'
                 TITLE: 메타데이터
+                PAGES_PLACEHOLDER: '추가할 페이지 검색...'
             FILE_DETAILS:
                 MARKDOWN: Markdown
                 MEDIA_PATH: '미디어 경로'
@@ -1001,6 +1014,8 @@ ICU:
                 TITLE: '파일 세부 정보'
                 TYPE: 유형
                 URL: URL
+                RETINA: 'Retina 버전'
+                RETINA_HINT: '고해상도 화면용 Retina 버전: {scales}'
             PASTE_UPLOAD:
                 FAILED: '{filename}을(를) 업로드할 수 없습니다: {message}'
                 NO_PERMISSION: '미디어 업로드 권한이 없으므로 이미지가 추가되지 않았습니다.'
@@ -1166,6 +1181,7 @@ ICU:
                 STATUS_HELP: '초안은 저장되지만 게시하기 전까지 사이트에는 표시되지 않습니다'
                 MODULE_NEEDS_PARENT: '모듈은 모듈식 페이지 안에 들어가므로, 속할 페이지를 선택하세요.'
                 PICK_MODULAR_PAGE: '모듈식 페이지 선택'
+                PICK_PARENT_PAGE: '상위 페이지 선택'
             NO_MATCH: '검색어와 일치하는 페이지가 없습니다'
             NO_PAGES: '페이지를 찾을 수 없습니다'
             NO_SEARCH_RESULTS: '검색어와 일치하는 페이지가 없습니다'
@@ -1348,6 +1364,7 @@ ICU:
             UPDATE_ALL_CONFIRM_TITLE: '플러그인을 업데이트할까요?'
             UPDATE_CONFIRM_MESSAGE: '{name}을(를) v{version}(으)로 업데이트할까요?'
             UPDATE_CONFIRM_TITLE: '플러그인을 업데이트할까요?'
+            OPEN_ADMIN_PAGE: '{title} 열기'
         PLUGINS_TABLE:
             NAME: 이름
             NO_PLUGINS: '설치된 플러그인 없음'
@@ -1712,6 +1729,13 @@ ICU:
             SIDEBAR_LOGO_HEIGHT_DESC: '사이드바 상단에 표시되는 로고의 높이입니다.'
             SHOW_CREDIT: 'Trilby Media 크레딧 표시'
             SHOW_CREDIT_DESC: '사이드바 하단에 「Grav was coded with love by Trilby Media」 문구를 표시합니다.'
+            FAILED_TO_RESET_SITE_DEFAULTS: '사이트 기본값 재설정에 실패했습니다.'
+            PREFERENCES_RESET: '이제 기본 설정이 사이트 기본값을 따릅니다.'
+            RESET_SITE_DEFAULTS: '사이트 기본값 재설정'
+            RESET_SITE_DEFAULTS_MSG: '메뉴 바 링크 및 자동 저장 설정을 포함하여 모든 사이트 기본값을 Admin2 기본 상태로 되돌리시겠습니까? 브랜딩 및 사용자가 개인 설정에서 변경한 항목은 유지됩니다.'
+            RESET_TO_ADMIN2_DEFAULTS: 'Admin2 기본값으로 재설정'
+            RESET_TO_SITE_DEFAULTS_SHORT: '사이트 기본값으로 재설정'
+            SITE_DEFAULTS_RESET: '사이트 기본값이 Admin2 기본값으로 재설정되었습니다.'
         SETUP:
             3_64_CHARACTERS_LETTERS_NUMBERS_HYPHENS: '3-64자: 영문, 숫자, 하이픈, 밑줄'
             ADMINISTRATOR_ACCOUNT_CREATED_WELCOME: '관리자 계정이 생성되었습니다 — Grav에 오신 것을 환영합니다'
@@ -1803,6 +1827,8 @@ ICU:
             UPGRADE_GRAV: 'Grav 업그레이드'
             UPDATE_ALL_CONFIRM_MESSAGE: '{n, plural, other{#개의 패키지가 업데이트됩니다:}}'
             UPDATE_ALL_CONFIRM_TITLE: '모든 패키지를 업데이트하시겠습니까?'
+            CACHE_AUTO: (자동)
+            CACHE_FALLBACK: '{configured} 설정이 활성화되어 있지만 사용할 수 없어 Grav이 {driver} 캐시를 사용합니다. 자세한 내용은 logs/grav.log에서 확인할 수 있습니다.'
         TAXONOMIES: 분류
         TAXONOMY: 분류
         TAXONOMY_TYPES: '분류 유형'
@@ -2051,6 +2077,7 @@ ICU:
                 LAST_TRIGGERED: '마지막 트리거'
                 PROCESS_UNAVAILABLE: '이 호스트는 PHP의 proc_open 함수가 비활성화되어 있어 관리자 페이지에서 작업을 시작할 수 없습니다. 작업은 cron 또는 웹훅에 의해 스케줄러가 트리거될 때 정상적으로 실행됩니다.'
                 STATUS_UNAVAILABLE: '이 호스트에서 스케줄러 상태를 읽을 수 없습니다. 작업은 아래에 계속 나열되며 평소와 같이 편집할 수 있습니다.'
+                COMMANDS_UNAVAILABLE: '이 호스트는 PHP의 proc_open 함수를 사용할 수 없으므로 관리자 페이지에서 명령 작업을 시작할 수 없습니다. 백업과 같이 PHP를 호출하는 작업은 스케줄러(Scheduler)에서 실행할 수 있으며, cron 또는 웹훅(webhook)에 의해 스케줄러가 트리거될 때마다 모든 작업이 정상적으로 실행됩니다.'
             SYSTEM_INFO:
                 DISK_FREE_OF: '{total} 중 {free} 사용 가능'
                 DISK_USAGE: '디스크 사용량'
@@ -2092,6 +2119,7 @@ ICU:
         TOP_BANNER:
             PREVIOUS: 이전
             SITE_NOTIFICATION: '사이트 알림'
+            ACTION_FAILED: '해당 변경 사항을 적용할 수 없습니다'
         TOP_PAGES_WIDGET:
             NO_VIEW_DATA_YET: '아직 조회된 데이터가 없습니다'
         TOP_PROGRESS_BAR:

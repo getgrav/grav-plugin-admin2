@@ -265,6 +265,8 @@ ICU:
                 RUN_ALL_HELP: 'Suorita kaikki käytössä olevat työt nyt, riippumatta niiden aikataulusta.'
                 RUN_NOW: 'Suorita tämä työ nyt'
                 RUN_PENDING: 'Suorita odottavat'
+                COMMANDS_UNAVAILABLE: 'Komentotehtäviä ei voi suorittaa täältä tällä palvelimella, koska PHP:n proc_open-funktio on poistettu käytöstä. PHP:tä kutsuvat tehtävät, kuten varmuuskopiot, toimivat edelleen, ja jokainen tehtävä suoritetaan aina, kun ajastimesi käynnistyy cronin tai webhookin kautta.'
+                RUN_NEEDS_PROCESS: 'Tämä tehtävä suorittaa komennon, jota tämä palvelin ei voi käynnistää ylläpidon kautta. Se suoritetaan edelleen aina, kun ajastimesi käynnistyy cronin tai webhookin kautta.'
             CUSTOM_FIELD_WRAPPER:
                 LOADING_CUSTOM_FIELD: 'Mukautettua kenttää ladataan...'
             DATE_FORMAT:
@@ -364,6 +366,16 @@ ICU:
                 STORAGE_KEY: Tallennusavain
                 TITLE: 'Objektin tiedot'
             ADD: Lisää
+            DELETE_CONFIRM: 'Oletko varma, että haluat poistaa tämän objektin? Tätä toimintoa ei voi kumota.'
+            DELETING: Poistetaan...
+            DISPLAYING_RECORDS: 'Näytetään {from} – {to} yhteensä {total} tietueesta'
+            FAILED_TO_CREATE: 'Objektin luominen epäonnistui'
+            FIRST: Ensimmäinen
+            ITEM_COUNT: '{count, plural, one {# kohde} other {# kohdetta}}'
+            LAST: Viimeinen
+            NEXT: Seuraava
+            NO_ITEMS_FOUND: 'Ei kohteita'
+            NO_ITEMS_MATCH: 'Ei hakua vastaavia kohteita'
         FLOATING_WIDGET_LOADER:
             CLOSE_WIDGETS_MENU: 'Sulje widgetien valikko'
         FORGOT:
@@ -532,6 +544,7 @@ ICU:
                 STORED: 'Tallennetut metatiedot'
                 TAGS_PLACEHOLDER: 'Lisää tunniste…'
                 TITLE: Metatiedot
+                PAGES_PLACEHOLDER: 'Etsi lisättäviä sivuja…'
             FILE_DETAILS:
                 MARKDOWN: Markdown
                 MEDIA_PATH: Mediapolku
@@ -541,6 +554,8 @@ ICU:
                 TITLE: 'Tiedoston tiedot'
                 TYPE: Tyyppi
                 URL: URL
+                RETINA: Retina-versiot
+                RETINA_HINT: 'Retina-versiot korkean resoluution näytöille: {scales}'
             PASTE_UPLOAD:
                 FAILED: 'Tiedostoa {filename} ei voitu ladata: {message}'
                 NO_PERMISSION: 'Sinulla ei ole lupaa ladata mediaa, joten kuvaa ei lisätty.'
@@ -671,6 +686,7 @@ ICU:
                 STATUS_HELP: 'Luonnokset tallennetaan, mutta ne eivät näy sivustolla ennen kuin julkaiset ne'
                 MODULE_NEEDS_PARENT: 'Moduuli sijoitetaan modulaarisen sivun sisään, joten valitse sivu, johon se kuuluu.'
                 PICK_MODULAR_PAGE: 'Valitse modulaarinen sivu'
+                PICK_PARENT_PAGE: 'Valitse ylätason sivu'
             NO_PAGES: 'Sivuja ei löytynyt'
             NO_SEARCH_RESULTS: 'Haullasi ei löytynyt sivuja'
             PAGES_GRAV_ADMIN: 'Sivut — Grav Admin'
@@ -828,6 +844,7 @@ ICU:
             UPDATE_ALL_CONFIRM_TITLE: 'Päivitetäänkö liitännäiset?'
             UPDATE_CONFIRM_MESSAGE: 'Päivitetäänkö {name} versioon v{version}?'
             UPDATE_CONFIRM_TITLE: 'Päivitetäänkö liitännäinen?'
+            OPEN_ADMIN_PAGE: 'Avaa {title}'
         PLUGIN_PAGE_COMPONENT:
             LOADING_PLUGIN_PAGE: 'Ladataan liitännäisen sivua...'
         PLUGIN_WIDGET_LOADER:
@@ -1038,6 +1055,13 @@ ICU:
             SIDEBAR_LOGO_HEIGHT_DESC: 'Kuinka korkeana logosi näkyy sivupalkin yläreunassa.'
             SHOW_CREDIT: 'Näytä Trilby Median maininta'
             SHOW_CREDIT_DESC: 'Näytä ”Grav was coded with love by Trilby Media” -rivi sivupalkin alareunassa.'
+            FAILED_TO_RESET_SITE_DEFAULTS: 'Sivuston oletusasetusten nollaus epäonnistui.'
+            PREFERENCES_RESET: 'Asetuksesi seuraavat nyt sivuston oletusasetuksia.'
+            RESET_SITE_DEFAULTS: 'Palauta sivuston oletukset'
+            RESET_SITE_DEFAULTS_MSG: 'Palautetaanko jokainen sivuston oletusasetus Admin2:n tehdasasetuksiin, mukaan lukien valikkopalkin linkit ja automaattisen tallennuksen asetukset? Brändäys ja käyttäjien omiin asetuksiinsa tekemät muutokset säilyvät ennallaan.'
+            RESET_TO_ADMIN2_DEFAULTS: 'Palauta Admin2-oletuksiin'
+            RESET_TO_SITE_DEFAULTS_SHORT: 'Palauta sivuston oletuksiin'
+            SITE_DEFAULTS_RESET: 'Sivuston oletukset palautettu Admin2-oletuksiin.'
         SETUP:
             3_64_CHARACTERS_LETTERS_NUMBERS_HYPHENS: '3–64 merkkiä: kirjaimet, numerot, väliviivat, alaviivat'
             ADMINISTRATOR_ACCOUNT_CREATED_WELCOME: 'Järjestelmänvalvojan tili luotu — tervetuloa Graviin'
@@ -1092,6 +1116,8 @@ ICU:
             UPGRADE_GRAV: 'Päivitä Grav'
             UPDATE_ALL_CONFIRM_MESSAGE: '{n, plural, one{# paketti päivitetään:} other{# pakettia päivitetään:}}'
             UPDATE_ALL_CONFIRM_TITLE: 'Päivitetäänkö kaikki paketit?'
+            CACHE_AUTO: (automaattinen)
+            CACHE_FALLBACK: '{configured} on asetettu, mutta se ei ole käytettävissä, joten Grav käyttää {driver}-välimuistia. Lisätietoja on tiedostossa logs/grav.log.'
         THEMES:
             ACTIVE_THEME: 'Aktiivinen teema'
             BACK_TO_THEMES: 'Takaisin teemoihin'
@@ -1254,6 +1280,7 @@ ICU:
                 LAST_TRIGGERED: 'Viimeksi käynnistetty'
                 PROCESS_UNAVAILABLE: 'Tämän isännän PHP:n proc_open-funktio on poistettu käytöstä, joten töitä ei voida aloittaa ylläpidon kautta. Ne suoritetaan edelleen aina, kun ajastimesi käynnistetään cronin tai webhookin kautta.'
                 STATUS_UNAVAILABLE: 'Ajastimen tilaa ei voitu lukea tällä isännällä. Työsi on kuitenkin listattu alla ja niitä voi muokata tavalliseen tapaan.'
+                COMMANDS_UNAVAILABLE: 'Tällä palvelimella PHP:n proc_open-funktio on poistettu käytöstä, joten komentotehtäviä ei voi käynnistää ylläpidon kautta. PHP-komentoja kutsuvat tehtävät, kuten varmuuskopiot, voidaan edelleen suorittaa ajastimen (Scheduler) kautta, ja jokainen tehtävä suoritetaan aina, kun ajastin käynnistyy cronin tai webhookin kautta.'
             SYSTEM_INFO:
                 DISK_FREE_OF: '{free} vapaata {total}:sta'
                 DISK_USAGE: 'Levyn käyttö'
@@ -1295,6 +1322,7 @@ ICU:
         TOP_BANNER:
             PREVIOUS: Edellinen
             SITE_NOTIFICATION: 'Sivun ilmoitus'
+            ACTION_FAILED: 'Kyseistä muutosta ei voitu ottaa käyttöön'
         TOP_PAGES_WIDGET:
             NO_VIEW_DATA_YET: 'Näkymätietoja ei vielä ole'
         TOP_PROGRESS_BAR:
@@ -2230,7 +2258,7 @@ ICU:
             FILTER_LANGUAGES: 'Suodata kielet'
             IMPORT_ACTION: 'Tuo ohitukset'
             IMPORT_ALREADY_DONE: 'Kaikki {count, plural, one {# ohitus on} other {# ohitusta ovat}} jo täällä'
-            IMPORT_BODY: '{count, plural, one {# ohitus on yhä tallennettuna Translation Strings -liitännäiseen. Tuo se hallitaksesi sitä täällä.} other {# ohitusta {languages, plural, one {# kielellä} other {# kielellä}}} on yhä tallennettuna Translation Strings -liitännäiseen. Tuo ne hallitaksesi niitä täällä.}'
+            IMPORT_BODY: '{count, plural, one {# ohitus on yhä tallennettuna Translation Strings -liitännäiseen. Tuo se hallitaksesi sitä täällä.} other {# ohitusta {languages, plural, one {# kielellä} other {# kielellä}} on yhä tallennettuna Translation Strings -liitännäiseen. Tuo ne hallitaksesi niitä täällä.}}'
             IMPORT_COL_ALREADY: 'Jo täällä'
             IMPORT_COL_CONFLICT: Ristiriitainen
             IMPORT_COL_LANGUAGE: Kieli
