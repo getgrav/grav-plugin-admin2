@@ -483,6 +483,8 @@ ICU:
                 RUN_ALL_HELP: 'Kør alle aktiverede jobs nu, uanset hvad deres tidsplan siger.'
                 RUN_NOW: 'Kør dette job nu'
                 RUN_PENDING: 'Kør afventende'
+                COMMANDS_UNAVAILABLE: "Kommandoposter kan ikke køres herfra på denne vært, da PHP's proc_open-funktion er deaktiveret. Opgaver der kalder PHP, såsom sikkerhedskopier, kan stadig køre, og enhver opgave kører stadig, når din scheduler udløses af cron eller en webhook."
+                RUN_NEEDS_PROCESS: 'Denne opgave kører en kommando, som denne vært ikke kan starte fra administratoren. Den kører stadig, når din scheduler udløses af cron eller en webhook.'
             CUSTOM_FIELD_WRAPPER:
                 LOADING_CUSTOM_FIELD: 'Indlæser brugerdefineret felt...'
             DATE_FORMAT:
@@ -591,6 +593,16 @@ ICU:
             PREVIOUS: Forrige
             SEARCH: Søg...
             ADD: Tilføj
+            DELETE_CONFIRM: 'Er du sikker på, at du vil slette dette objekt? Denne handling kan ikke fortrydes.'
+            DELETING: Sletter...
+            DISPLAYING_RECORDS: 'Viser {from} til {to} ud af {total} poster'
+            FAILED_TO_CREATE: 'Kunne ikke oprette objekt'
+            FIRST: Første
+            ITEM_COUNT: '{count, plural, one {# element} other {# elementer}}'
+            LAST: Sidste
+            NEXT: Næste
+            NO_ITEMS_FOUND: 'Ingen elementer fundet'
+            NO_ITEMS_MATCH: 'Ingen elementer matcher din søgning'
         FLEX_OBJECT_CACHE_ENABLED: 'Aktivér objektcaching'
         FLEX_OBJECT_CACHE_LIFETIME: 'Levetid for objekt-cache (sekunder)'
         FLEX_RENDER_CACHE_ENABLED: 'Aktivér rendering-cache'
@@ -992,6 +1004,7 @@ ICU:
                 STORED: 'Gemte metadata'
                 TAGS_PLACEHOLDER: 'Tilføj tag…'
                 TITLE: Metadata
+                PAGES_PLACEHOLDER: 'Søg efter sider der skal tilføjes...'
             FILE_DETAILS:
                 MARKDOWN: Markdown
                 MEDIA_PATH: Mediesti
@@ -1001,6 +1014,8 @@ ICU:
                 TITLE: Fildetaljer
                 TYPE: Type
                 URL: URL
+                RETINA: Retina-versioner
+                RETINA_HINT: 'Retina-versioner til skærme med høj tæthed: {scales}'
             PASTE_UPLOAD:
                 FAILED: 'Kunne ikke uploade {filename}: {message}'
                 NO_PERMISSION: 'Du har ikke tilladelse til at uploade medier, så billedet blev ikke tilføjet.'
@@ -1166,6 +1181,7 @@ ICU:
                 STATUS_HELP: 'Kladder gemmes, men er ikke synlige på siden, før du publicerer dem'
                 MODULE_NEEDS_PARENT: 'Et modul placeres inde i en modulær side, så vælg den side, det tilhører.'
                 PICK_MODULAR_PAGE: 'Vælg en modulær side'
+                PICK_PARENT_PAGE: 'Vælg en overordnet side'
             NO_MATCH: 'Ingen sider matcher din søgning'
             NO_PAGES: 'Ingen sider fundet'
             NO_SEARCH_RESULTS: 'Ingen sider matcher din søgning'
@@ -1348,6 +1364,7 @@ ICU:
             UPDATE_ALL_CONFIRM_TITLE: 'Opdater plugins?'
             UPDATE_CONFIRM_MESSAGE: 'Opdater {name} til v{version}?'
             UPDATE_CONFIRM_TITLE: 'Opdater plugin?'
+            OPEN_ADMIN_PAGE: 'Åbn {title}'
         PLUGINS_TABLE:
             NAME: Navn
             NO_PLUGINS: 'Ingen plugins installeret'
@@ -1712,6 +1729,13 @@ ICU:
             SIDEBAR_LOGO_HEIGHT_DESC: 'Hvor højt dit logo vises øverst i sidebaren.'
             SHOW_CREDIT: 'Vis Trilby Media-kreditering'
             SHOW_CREDIT_DESC: 'Vis linjen »Grav was coded with love by Trilby Media« i bunden af sidepanelet.'
+            FAILED_TO_RESET_SITE_DEFAULTS: 'Kunne ikke nulstille webstedets standardindstillinger.'
+            PREFERENCES_RESET: 'Dine præferencer følger nu webstedets standardindstillinger.'
+            RESET_SITE_DEFAULTS: 'Nulstil webstedets standardindstillinger'
+            RESET_SITE_DEFAULTS_MSG: 'Gendan alle webstedets standardindstillinger til hvordan Admin2 leveres, inklusive menulinjelinks og indstillinger for auto-gem? Branding forbliver som den er, og det samme gør alt, hvad folk har ændret i deres egne præferencer.'
+            RESET_TO_ADMIN2_DEFAULTS: 'Nulstil til Admin2-standarder'
+            RESET_TO_SITE_DEFAULTS_SHORT: 'Nulstil til webstedets standarder'
+            SITE_DEFAULTS_RESET: 'Webstedets standardindstillinger er nulstillet til Admin2-standarderne.'
         SETUP:
             3_64_CHARACTERS_LETTERS_NUMBERS_HYPHENS: '3-64 tegn: bogstaver, tal, bindestreger, understregninger'
             ADMINISTRATOR_ACCOUNT_CREATED_WELCOME: 'Administratorkonto oprettet — velkommen til Grav'
@@ -1803,6 +1827,8 @@ ICU:
             UPGRADE_GRAV: 'Opgrader Grav'
             UPDATE_ALL_CONFIRM_MESSAGE: '{n, plural, one{# pakke vil blive opdateret:} other{# pakker vil blive opdateret:}}'
             UPDATE_ALL_CONFIRM_TITLE: 'Opdatér alle pakker?'
+            CACHE_AUTO: (auto)
+            CACHE_FALLBACK: '{configured} er indstillet, men er ikke tilgængelig, så Grav bruger {driver}-cachen. Detaljer kan findes i logs/grav.log.'
         TAXONOMIES: Taksonomier
         TAXONOMY: Taksonomi
         TAXONOMY_TYPES: Taksonomityper
@@ -2051,6 +2077,7 @@ ICU:
                 LAST_TRIGGERED: 'Sidst udløst'
                 PROCESS_UNAVAILABLE: "Denne vært har PHP's proc_open-funktion deaktiveret, så jobs kan ikke startes fra admin. De kører stadig, hver gang din planlægger udløses af cron eller et webhook."
                 STATUS_UNAVAILABLE: 'Planlæggerens status kunne ikke læses på denne vært. Dine jobs er stadig listet nedenfor og kan redigeres som sædvanlig.'
+                COMMANDS_UNAVAILABLE: "Denne vært har PHP's proc_open-funktion deaktiveret, så kommandojobs kan ikke startes fra administratoren. Jobs der kalder PHP, såsom sikkerhedskopier, kan stadig køres fra planlæggeren, og hvert job køres stadig, når din planlægger udløses af cron eller et webhook."
             SYSTEM_INFO:
                 DISK_FREE_OF: '{free} ledig af {total}'
                 DISK_USAGE: Diskforbrug
@@ -2092,6 +2119,7 @@ ICU:
         TOP_BANNER:
             PREVIOUS: Forrige
             SITE_NOTIFICATION: Webstedsnotifikation
+            ACTION_FAILED: 'Kunne ikke anvende den ændring'
         TOP_PAGES_WIDGET:
             NO_VIEW_DATA_YET: 'Ingen visningsdata endnu'
         TOP_PROGRESS_BAR:

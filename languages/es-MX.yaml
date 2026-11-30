@@ -265,6 +265,8 @@ ICU:
                 RUN_ALL_HELP: 'Ejecutar todos los trabajos habilitados ahora, independientemente de lo que diga su programación.'
                 RUN_NOW: 'Ejecutar este trabajo ahora'
                 RUN_PENDING: 'Ejecutar pendientes'
+                COMMANDS_UNAVAILABLE: 'Los trabajos de comando no se pueden ejecutar desde aquí en este host, debido a que la función proc_open de PHP está deshabilitada. Los trabajos que llaman a PHP, como las copias de seguridad, aún pueden hacerlo, y cada trabajo se sigue ejecutando siempre que el programador sea activado por cron o un webhook.'
+                RUN_NEEDS_PROCESS: 'Este trabajo ejecuta un comando que este host no puede iniciar desde la administración. Aún se ejecuta siempre que el programador sea activado por cron o un webhook.'
             CUSTOM_FIELD_WRAPPER:
                 LOADING_CUSTOM_FIELD: 'Cargando campo personalizado...'
             DATE_FORMAT:
@@ -364,6 +366,16 @@ ICU:
                 STORAGE_KEY: 'Clave de almacenamiento'
                 TITLE: 'Información del objeto'
             ADD: Agregar
+            DELETE_CONFIRM: '¿Estás seguro de que deseas eliminar este objeto? Esta acción no se puede deshacer.'
+            DELETING: Eliminando...
+            DISPLAYING_RECORDS: 'Mostrando del {from} al {to} de {total} registros'
+            FAILED_TO_CREATE: 'Error al crear el objeto'
+            FIRST: Primero
+            ITEM_COUNT: '{count, plural, one {# elemento} other {# elementos}}'
+            LAST: Último
+            NEXT: Siguiente
+            NO_ITEMS_FOUND: 'No se encontraron elementos'
+            NO_ITEMS_MATCH: 'No hay elementos que coincidan con tu búsqueda'
         FLOATING_WIDGET_LOADER:
             CLOSE_WIDGETS_MENU: 'Cerrar menú de widgets'
         FORGOT:
@@ -532,6 +544,7 @@ ICU:
                 STORED: 'Metadatos almacenados'
                 TAGS_PLACEHOLDER: 'Agregar etiqueta…'
                 TITLE: Metadatos
+                PAGES_PLACEHOLDER: 'Buscar páginas para añadir...'
             FILE_DETAILS:
                 MARKDOWN: Markdown
                 MEDIA_PATH: 'Ruta de medios'
@@ -541,6 +554,8 @@ ICU:
                 TITLE: 'Detalles del archivo'
                 TYPE: Tipo
                 URL: URL
+                RETINA: 'Versiones Retina'
+                RETINA_HINT: 'Versiones Retina para pantallas de alta densidad: {scales}'
             PASTE_UPLOAD:
                 FAILED: 'No se pudo subir {filename}: {message}'
                 NO_PERMISSION: 'No tienes permiso para subir archivos multimedia, por lo que la imagen no fue añadida.'
@@ -671,6 +686,7 @@ ICU:
                 STATUS_HELP: 'Los borradores se guardan pero no son visibles en el sitio hasta que los publiques'
                 MODULE_NEEDS_PARENT: 'Un módulo va dentro de una página modular, así que elige la página a la que pertenece.'
                 PICK_MODULAR_PAGE: 'Elige una página modular'
+                PICK_PARENT_PAGE: 'Elige una página padre'
             NO_PAGES: 'No se encontraron páginas'
             NO_SEARCH_RESULTS: 'Ninguna página coincide con tu búsqueda'
             PAGES_GRAV_ADMIN: 'Páginas — Grav Admin'
@@ -828,6 +844,7 @@ ICU:
             UPDATE_ALL_CONFIRM_TITLE: '¿Actualizar plugins?'
             UPDATE_CONFIRM_MESSAGE: '¿Actualizar {name} a la v{version}?'
             UPDATE_CONFIRM_TITLE: '¿Actualizar plugin?'
+            OPEN_ADMIN_PAGE: 'Abrir {title}'
         PLUGIN_PAGE_COMPONENT:
             LOADING_PLUGIN_PAGE: 'Cargando página del complemento...'
         PLUGIN_WIDGET_LOADER:
@@ -1038,6 +1055,13 @@ ICU:
             SIDEBAR_LOGO_HEIGHT_DESC: 'Qué tan alto aparece tu logotipo en la parte superior de la barra lateral.'
             SHOW_CREDIT: 'Mostrar crédito de Trilby Media'
             SHOW_CREDIT_DESC: 'Mostrar la línea «Grav was coded with love by Trilby Media» al pie de la barra lateral.'
+            FAILED_TO_RESET_SITE_DEFAULTS: 'Error al restablecer los valores predeterminados del sitio.'
+            PREFERENCES_RESET: 'Tus preferencias ahora siguen los valores predeterminados del sitio.'
+            RESET_SITE_DEFAULTS: 'Restablecer valores predeterminados del sitio'
+            RESET_SITE_DEFAULTS_MSG: '¿Restablecer todos los valores predeterminados del sitio a como viene Admin2, incluyendo los enlaces de la barra de menú y los ajustes de guardado automático? La personalización de marca permanece igual, al igual que cualquier cambio que los usuarios hayan realizado en sus propias preferencias.'
+            RESET_TO_ADMIN2_DEFAULTS: 'Restablecer a valores predeterminados de Admin2'
+            RESET_TO_SITE_DEFAULTS_SHORT: 'Restablecer a valores predeterminados del sitio'
+            SITE_DEFAULTS_RESET: 'Valores predeterminados del sitio restablecidos a los valores de Admin2.'
         SETUP:
             3_64_CHARACTERS_LETTERS_NUMBERS_HYPHENS: '3-64 caracteres: letras, números, guiones, guiones bajos'
             ADMINISTRATOR_ACCOUNT_CREATED_WELCOME: 'Cuenta de administrador creada — bienvenido a Grav'
@@ -1092,6 +1116,8 @@ ICU:
             UPGRADE_GRAV: 'Actualizar Grav'
             UPDATE_ALL_CONFIRM_MESSAGE: '{n, plural, one{# paquete se actualizará:} other{# paquetes se actualizarán:}}'
             UPDATE_ALL_CONFIRM_TITLE: '¿Actualizar todos los paquetes?'
+            CACHE_AUTO: (automático)
+            CACHE_FALLBACK: '{configured} está configurado pero no está disponible, por lo que Grav está usando la caché {driver}. Los detalles se encuentran en logs/grav.log.'
         THEMES:
             ACTIVE_THEME: 'Tema Activo'
             BACK_TO_THEMES: 'Volver a Temas'
@@ -1254,6 +1280,7 @@ ICU:
                 LAST_TRIGGERED: 'Última activación'
                 PROCESS_UNAVAILABLE: 'Este host tiene deshabilitada la función proc_open de PHP, por lo que los trabajos no pueden iniciarse desde el administrador. Aún así, se ejecutan cuando tu programador es activado por cron o un webhook.'
                 STATUS_UNAVAILABLE: 'No se pudo leer el estado del programador en este host. Tus trabajos aún aparecen listados a continuación y pueden editarse como de costumbre.'
+                COMMANDS_UNAVAILABLE: 'Este host tiene deshabilitada la función proc_open de PHP, por lo que los trabajos de comando no pueden iniciarse desde el panel de administración. Los trabajos que invocan PHP, como las copias de seguridad, aún pueden ejecutarse desde el Programador, y cada trabajo se ejecutará siempre que el programador sea activado mediante cron o un webhook.'
             SYSTEM_INFO:
                 DISK_FREE_OF: '{free} libre de {total}'
                 DISK_USAGE: 'Uso de Disco'
@@ -1295,6 +1322,7 @@ ICU:
         TOP_BANNER:
             PREVIOUS: Anterior
             SITE_NOTIFICATION: 'Notificación del sitio'
+            ACTION_FAILED: 'No se pudo aplicar ese cambio'
         TOP_PAGES_WIDGET:
             NO_VIEW_DATA_YET: 'Sin datos de vista aún'
         TOP_PROGRESS_BAR:

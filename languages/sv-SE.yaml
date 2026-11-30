@@ -265,6 +265,8 @@ ICU:
                 RUN_ALL_HELP: 'Kör alla aktiverade jobb nu, oavsett vad schemat säger.'
                 RUN_NOW: 'Kör detta jobb nu'
                 RUN_PENDING: 'Kör väntande'
+                COMMANDS_UNAVAILABLE: 'Kommandojobb kan inte köras härifrån på denna värd eftersom PHP-funktionen proc_open är inaktiverad. Jobb som anropar PHP, såsom säkerhetskopieringar, fungerar fortfarande, och alla jobb körs fortfarande när din schemaläggare utlöses av cron eller en webhook.'
+                RUN_NEEDS_PROCESS: 'Detta jobb kör ett kommando som denna värd inte kan starta från administratörspanelen. Det körs fortfarande när din schemaläggare utlöses av cron eller en webhook.'
             CUSTOM_FIELD_WRAPPER:
                 LOADING_CUSTOM_FIELD: 'Laddar anpassat fält...'
             DATE_FORMAT:
@@ -364,6 +366,16 @@ ICU:
                 STORAGE_KEY: Lagringsnyckel
                 TITLE: Objektinformation
             ADD: 'Lägg till'
+            DELETE_CONFIRM: 'Är du säker på att du vill ta bort detta objekt? Denna åtgärd kan inte ångras.'
+            DELETING: 'Tar bort...'
+            DISPLAYING_RECORDS: 'Visar {from} till {to} av {total} poster'
+            FAILED_TO_CREATE: 'Det gick inte att skapa objektet'
+            FIRST: Första
+            ITEM_COUNT: '{count, plural, one {# objekt} other {# objekt}}'
+            LAST: Sista
+            NEXT: Nästa
+            NO_ITEMS_FOUND: 'Inga objekt hittades'
+            NO_ITEMS_MATCH: 'Inga objekt matchar din sökning'
         FLOATING_WIDGET_LOADER:
             CLOSE_WIDGETS_MENU: 'Stäng widgetmeny'
         FORGOT:
@@ -532,6 +544,7 @@ ICU:
                 STORED: 'Lagrad metadata'
                 TAGS_PLACEHOLDER: 'Lägg till tagg…'
                 TITLE: Metadata
+                PAGES_PLACEHOLDER: 'Sök efter sidor att lägga till...'
             FILE_DETAILS:
                 MARKDOWN: Markdown
                 MEDIA_PATH: Mediesökväg
@@ -541,6 +554,8 @@ ICU:
                 TITLE: Fildetaljer
                 TYPE: Typ
                 URL: URL
+                RETINA: Retina-versioner
+                RETINA_HINT: 'Retina-versioner för skärmar med hög pixeltäthet: {scales}'
             PASTE_UPLOAD:
                 FAILED: 'Kunde inte ladda upp {filename}: {message}'
                 NO_PERMISSION: 'Du har inte behörighet att ladda upp media, så bilden lades inte till.'
@@ -671,6 +686,7 @@ ICU:
                 STATUS_HELP: 'Utkast sparas men syns inte på webbplatsen förrän du publicerar dem'
                 MODULE_NEEDS_PARENT: 'En modul hamnar inuti en modulär sida, så välj den sida den tillhör.'
                 PICK_MODULAR_PAGE: 'Välj en modulär sida'
+                PICK_PARENT_PAGE: 'Välj en föräldrasida'
             NO_PAGES: 'Inga sidor hittades'
             NO_SEARCH_RESULTS: 'Inga sidor matchar din sökning'
             PAGES_GRAV_ADMIN: 'Sidor — Grav Admin'
@@ -828,6 +844,7 @@ ICU:
             UPDATE_ALL_CONFIRM_TITLE: 'Uppdatera plugins?'
             UPDATE_CONFIRM_MESSAGE: 'Uppdatera {name} till v{version}?'
             UPDATE_CONFIRM_TITLE: 'Uppdatera plugin?'
+            OPEN_ADMIN_PAGE: 'Öppna {title}'
         PLUGIN_PAGE_COMPONENT:
             LOADING_PLUGIN_PAGE: 'Läser in plugin-sida...'
         PLUGIN_WIDGET_LOADER:
@@ -1038,6 +1055,13 @@ ICU:
             SIDEBAR_LOGO_HEIGHT_DESC: 'Hur hög din logotyp visas högst upp i sidomenyn.'
             SHOW_CREDIT: 'Visa Trilby Media-kreditering'
             SHOW_CREDIT_DESC: 'Visa raden ”Grav was coded with love by Trilby Media” längst ner i sidomenyn.'
+            FAILED_TO_RESET_SITE_DEFAULTS: 'Det gick inte att återställa webbplatsens standardinställningar.'
+            PREFERENCES_RESET: 'Dina inställningar följer nu webbplatsens standard.'
+            RESET_SITE_DEFAULTS: 'Återställ webbplatsens standardinställningar'
+            RESET_SITE_DEFAULTS_MSG: 'Vill du återställa alla webbplatsens standardinställningar till hur Admin2 levereras, inklusive länkar i menyfältet och inställningar för autospara? Varumärkesprofileringen förblir oförändrad, liksom allt som användare har ändrat i sina egna inställningar.'
+            RESET_TO_ADMIN2_DEFAULTS: 'Återställ till Admin2-standard'
+            RESET_TO_SITE_DEFAULTS_SHORT: 'Återställ till webbplatsens standard'
+            SITE_DEFAULTS_RESET: 'Webbplatsens standardinställningar har återställts till Admin2-standard.'
         SETUP:
             3_64_CHARACTERS_LETTERS_NUMBERS_HYPHENS: '3-64 tecken: bokstäver, siffror, bindestreck, understreck'
             ADMINISTRATOR_ACCOUNT_CREATED_WELCOME: 'Administratörkonto skapat — välkommen till Grav'
@@ -1092,6 +1116,8 @@ ICU:
             UPGRADE_GRAV: 'Uppgradera Grav'
             UPDATE_ALL_CONFIRM_MESSAGE: '{n, plural, one{# paket kommer att uppdateras:} other{# paket kommer att uppdateras:}}'
             UPDATE_ALL_CONFIRM_TITLE: 'Uppdatera alla paket?'
+            CACHE_AUTO: (auto)
+            CACHE_FALLBACK: '{configured} är inställt men inte tillgängligt, så Grav använder {driver}-cachen. Detaljer finns i logs/grav.log.'
         THEMES:
             ACTIVE_THEME: 'Aktivt tema'
             BACK_TO_THEMES: 'Tillbaka till teman'
@@ -1254,6 +1280,7 @@ ICU:
                 LAST_TRIGGERED: 'Senast triggad'
                 PROCESS_UNAVAILABLE: 'Den här värden har PHP-funktionen proc_open inaktiverad, så jobb kan inte startas från admin. De körs fortfarande när din schemaläggare triggas av cron eller en webhook.'
                 STATUS_UNAVAILABLE: 'Schemaläggarstatus kunde inte läsas på den här värden. Dina jobb listas fortfarande nedan och kan redigeras som vanligt.'
+                COMMANDS_UNAVAILABLE: 'Den här värden har PHP-funktionen proc_open inaktiverad, så kommandjobb kan inte startas från admin. Jobb som anropar PHP, såsom säkerhetskopieringar, kan fortfarande köras från schemaläggaren, och varje jobb körs fortfarande när din schemaläggare utlöses av cron eller en webhook.'
             SYSTEM_INFO:
                 DISK_FREE_OF: '{free} ledigt av {total}'
                 DISK_USAGE: Diskutrymme
@@ -1295,6 +1322,7 @@ ICU:
         TOP_BANNER:
             PREVIOUS: Föregående
             SITE_NOTIFICATION: Webbplatsnotifiering
+            ACTION_FAILED: 'Det gick inte att tillämpa ändringen'
         TOP_PAGES_WIDGET:
             NO_VIEW_DATA_YET: 'Ingen vydata ännu'
         TOP_PROGRESS_BAR:

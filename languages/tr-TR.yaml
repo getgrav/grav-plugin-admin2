@@ -251,6 +251,7 @@ ICU:
                 STATUS_HELP: 'Taslaklar kaydedilir ancak yayınlayana kadar sitede görünmezler'
                 MODULE_NEEDS_PARENT: 'Bir modül modüler bir sayfanın içine yerleştirilir, bu yüzden ait olduğu sayfayı seçin.'
                 PICK_MODULAR_PAGE: 'Modüler bir sayfa seçin'
+                PICK_PARENT_PAGE: 'Bir üst sayfa seçin'
             PAGE_COUNT: '{n, plural, one{# sayfa} other{# sayfa}}'
             SUBTITLE: 'Site içeriğinizi ve yapınızı yönetin'
             COLUMN_EMPTY: Boş
@@ -337,6 +338,8 @@ ICU:
                 RUN_ALL_HELP: 'Zamanlaması ne olursa olsun tüm etkin işleri şimdi çalıştırın.'
                 RUN_NOW: 'Bu işi şimdi çalıştır'
                 RUN_PENDING: 'Bekleyenleri Çalıştır'
+                COMMANDS_UNAVAILABLE: "PHP'nin proc_open işlevi devre dışı bırakıldığı için komut işleri bu ana bilgisayarda buradan çalıştırılamaz. Yedekleme gibi PHP'yi çağıran işler yine de çalışabilir ve her iş, zamanlayıcınız cron veya bir web kancası tarafından tetiklendiğinde çalışmaya devam eder."
+                RUN_NEEDS_PROCESS: 'Bu iş, bu ana bilgisayarın yönetici panelinden başlatamayacağı bir komut çalıştırıyor. Zamanlayıcınız cron veya bir web kancası tarafından tetiklendiğinde yine de çalışır.'
             CUSTOM_FIELD_WRAPPER:
                 LOADING_CUSTOM_FIELD: 'Özel alan yükleniyor...'
             DATE_FORMAT:
@@ -565,6 +568,7 @@ ICU:
         TOP_BANNER:
             SITE_NOTIFICATION: 'Site Bildirimi'
             PREVIOUS: Önceki
+            ACTION_FAILED: 'Bu değişiklik uygulanamadı'
         DISMISS: Kapat
         BACKUPS_WIDGET:
             CREATE_A_NEW_BACKUP_NOW: 'Şimdi yeni bir yedek oluştur'
@@ -627,6 +631,8 @@ ICU:
             DISK: Disk
             BYTES_USED: '{size} kullanıldı'
             BYTES_FREE: '{size} boş'
+            CACHE_AUTO: (otomatik)
+            CACHE_FALLBACK: '{configured} ayarlı ancak kullanılamıyor, bu yüzden Grav {driver} önbelleğini kullanıyor. Ayrıntılar logs/grav.log dosyasındadır.'
         TOP_PAGES_WIDGET:
             NO_VIEW_DATA_YET: 'Henüz görüntüleme verisi yok'
         MARKDOWN_EDITOR:
@@ -718,6 +724,7 @@ ICU:
                 APPLY_TO_N: '{n} dosyaya uygula'
                 BATCH_SAVED: '{n} dosya güncellendi'
                 BATCH_PARTIAL: '{saved} dosya güncellendi, {failed} başarısız'
+                PAGES_PLACEHOLDER: 'Eklenecek sayfaları ara...'
             FILE_DETAILS:
                 MARKDOWN: Markdown
                 MEDIA_PATH: 'Medya yolu'
@@ -727,6 +734,8 @@ ICU:
                 TITLE: 'Dosya detayları'
                 TYPE: Tür
                 URL: URL
+                RETINA: 'Retina sürümleri'
+                RETINA_HINT: 'Yüksek yoğunluklu ekranlar için Retina sürümleri: {scales}'
             PASTE_UPLOAD:
                 FAILED: '{filename} yüklenemedi: {message}'
                 NO_PERMISSION: 'Medya yükleme izniniz yok, bu nedenle görsel eklenmedi.'
@@ -1013,6 +1022,7 @@ ICU:
                 SECURITY_WARNING: 'Yalnızca ileri düzey kullanıcılar özel zamanlayıcı işleri yapılandırmalıdır. Yanlış yapılandırma performans sorunlarına veya güvenlik açıklarına neden olabilir.'
                 ENVIRONMENT_MISMATCH: "Zamanlayıcı en son **{last}** ortamında çalıştı, ancak bu site **{current}** ortamını kullanıyor; bu ortamın user/env/{current}/config içinde kendi yapılandırması bulunur. Sadece orada tanımlanan özel görevler ve ayarlar o tetikleyiciden asla çalışmaz. Crontab'ınızdaki bin/grav zamanlayıcı satırını aşağıdaki komutla güncelleyin (--env={current} değerini iletir) veya çalışmadan önce GRAV_ENVIRONMENT={current} değişkenini dışa aktarın."
                 LAST_MANUAL_RUN: 'Son çalıştırma manuel yapıldı'
+                COMMANDS_UNAVAILABLE: "Bu sunucuda PHP'nin proc_open işlevi devre dışı bırakılmış, bu nedenle komut işleri yönetim panelinden başlatılamaz. Yedekleme gibi PHP çağıran işler Zamanlayıcı üzerinden yine de çalıştırılabilir ve her iş, zamanlayıcınız bir cron veya webhook tarafından tetiklendiğinde çalışmaya devam eder."
             SYSTEM_INFO:
                 FAILED_TO_LOAD_SYSTEM_INFO: 'Sistem bilgisi yüklenemedi'
                 LOADING_SYSTEM_INFO: 'Sistem bilgisi yükleniyor...'
@@ -1171,6 +1181,16 @@ ICU:
                 OBJECT_CREATED: 'Nesne oluşturuldu'
                 BACK_TO_LIST: 'Listeye Geri Dön'
                 CREATE: Oluştur
+            DELETE_CONFIRM: 'Bu nesneyi silmek istediğinizden emin misiniz? Bu işlem geri alınamaz.'
+            DELETING: Siliniyor...
+            DISPLAYING_RECORDS: '{total} kayıttan {from} ile {to} arası gösteriliyor'
+            FAILED_TO_CREATE: 'Nesne oluşturulamadı'
+            FIRST: İlk
+            ITEM_COUNT: '{count, plural, one {# öğe} other {# öğe}}'
+            LAST: Son
+            NEXT: Sonraki
+            NO_ITEMS_FOUND: 'Öğe bulunamadı'
+            NO_ITEMS_MATCH: 'Aramanızla eşleşen öğe yok'
         FORGOT:
             UNABLE_TO_CONNECT_TO_SERVER: 'Sunucuya bağlanılamadı.'
             FORGOT_PASSWORD_GRAV_ADMIN: 'Şifremi unuttum — Grav Yönetim'
@@ -1257,6 +1277,7 @@ ICU:
             UPDATE_ALL_CONFIRM_MESSAGE: '{n, plural, one {# eklenti güncellenecek:} other {# eklenti güncellenecek:}}'
             UPDATE_ALL: 'Tümünü Güncelle'
             TITLE: Eklentiler
+            OPEN_ADMIN_PAGE: '{title} öğesini aç'
         RESET:
             PASSWORD_RESET_SUCCESSFULLY_PLEASE_SIGN: 'Şifre başarıyla sıfırlandı. Lütfen oturum açın.'
             UNABLE_TO_CONNECT_TO_SERVER: 'Sunucuya bağlanılamadı.'
@@ -1429,6 +1450,13 @@ ICU:
             SIDEBAR_LOGO_HEIGHT_DESC: 'Logonuzun kenar çubuğunun en üstünde ne kadar uzun görüneceği.'
             SHOW_CREDIT: 'Trilby Media katkısını göster'
             SHOW_CREDIT_DESC: 'Kenar çubuğunun alt kısmındaki „Grav was coded with love by Trilby Media“ satırını göster.'
+            FAILED_TO_RESET_SITE_DEFAULTS: 'Site varsayılanları sıfırlanamadı.'
+            PREFERENCES_RESET: 'Tercihleriniz artık site varsayılanlarını takip ediyor.'
+            RESET_SITE_DEFAULTS: 'Site varsayılanlarını sıfırla'
+            RESET_SITE_DEFAULTS_MSG: "Menü çubuğu bağlantıları ve otomatik kaydetme ayarları dahil olmak üzere her site varsayılanını Admin2'nin ilk geldiği hale döndürmek istiyor musunuz? Marka kimliği ve kullanıcıların kendi tercihlerinde değiştirdiği ayarlar olduğu gibi kalır."
+            RESET_TO_ADMIN2_DEFAULTS: 'Admin2 varsayılanlarına sıfırla'
+            RESET_TO_SITE_DEFAULTS_SHORT: 'Site varsayılanlarına sıfırla'
+            SITE_DEFAULTS_RESET: 'Site varsayılanları Admin2 varsayılanlarına döndürüldü.'
         CUSTOM: Özel
         PREVIEW: Önizleme
         SETUP:

@@ -202,6 +202,7 @@ ICU:
                 STATUS_HELP: 下書きは保存されますが、公開するまでサイトには表示されません
                 MODULE_NEEDS_PARENT: モジュールはモジュラーページ内に配置されるため、所属するページを選択してください。
                 PICK_MODULAR_PAGE: モジュラーページを選択
+                PICK_PARENT_PAGE: 親ページを選択
             PAGE_COUNT: '{n, plural, one{# ページ} other{# ページ}}'
             SUBTITLE: サイトのコンテンツと構造を管理
             PUBLISH: 公開
@@ -304,6 +305,8 @@ ICU:
                 RUN_ALL_HELP: スケジュールに関係なく、有効なすべてのジョブを今すぐ実行します。
                 RUN_NOW: このジョブを今すぐ実行
                 RUN_PENDING: 保留中のジョブを実行
+                COMMANDS_UNAVAILABLE: このホストではPHPのproc_open関数が無効になっているため、ここからコマンドジョブを実行することはできません。バックアップのようにPHPを呼び出すジョブは引き続き実行可能であり、cronやwebhookによってスケジューラーがトリガーされるたびにすべてのジョブが実行されます。
+                RUN_NEEDS_PROCESS: このジョブはコマンドを実行しますが、このホストでは管理画面から開始できません。cronやwebhookによってスケジューラーがトリガーされるたびに、引き続き実行されます。
             CUSTOM_FIELD_WRAPPER:
                 LOADING_CUSTOM_FIELD: カスタムフィールドを読み込み中...
             DATE_FORMAT:
@@ -533,6 +536,7 @@ ICU:
         TOP_BANNER:
             SITE_NOTIFICATION: サイト通知
             PREVIOUS: 前へ
+            ACTION_FAILED: その変更を適用できませんでした
         DISMISS: 閉じる
         BACKUPS_WIDGET:
             CREATE_A_NEW_BACKUP_NOW: 今すぐ新しいバックアップを作成
@@ -590,6 +594,8 @@ ICU:
             BYTES_FREE: '{size} 空き'
             UPDATE_ALL_CONFIRM_MESSAGE: '{n, plural, other{# 個のパッケージが更新されます：}}'
             UPDATE_ALL_CONFIRM_TITLE: すべてのパッケージを更新しますか？
+            CACHE_AUTO: （自動）
+            CACHE_FALLBACK: '{configured} が設定されていますが利用できないため、Grav は {driver} キャッシュを使用しています。詳細は logs/grav.log を確認してください。'
         TOP_PAGES_WIDGET:
             NO_VIEW_DATA_YET: ビューデータがまだありません
         MARKDOWN_EDITOR:
@@ -681,6 +687,7 @@ ICU:
                 STORED: 保存されたメタデータ
                 TAGS_PLACEHOLDER: タグを追加…
                 TITLE: メタデータ
+                PAGES_PLACEHOLDER: 追加するページを検索...
             FILE_DETAILS:
                 MARKDOWN: Markdown
                 MEDIA_PATH: メディアパス
@@ -690,6 +697,8 @@ ICU:
                 TITLE: ファイル詳細
                 TYPE: タイプ
                 URL: URL
+                RETINA: Retina用バージョン
+                RETINA_HINT: '高密度スクリーン用Retinaバージョン: {scales}'
             PASTE_UPLOAD:
                 FAILED: '{filename} をアップロードできませんでした: {message}'
                 NO_PERMISSION: メディアをアップロードする権限がないため、画像は追加されませんでした。
@@ -840,6 +849,7 @@ ICU:
                 LAST_TRIGGERED: 最後にトリガー
                 PROCESS_UNAVAILABLE: 'このホストではPHPの proc_open 関数が無効になっているため、管理画面からジョブを開始できません。cronやWebhookによってスケジューラーがトリガーされる際は、通常通り実行されます。'
                 STATUS_UNAVAILABLE: このホストではスケジューラーのステータスを読み取れませんでした。ジョブは以下に一覧表示されており、通常通り編集可能です。
+                COMMANDS_UNAVAILABLE: 'このホストでは PHP の proc_open 関数が無効になっているため、管理画面からコマンドジョブを開始できません。バックアップなどの PHP を呼び出すジョブは引き続きスケジューラーから実行可能であり、cron または Webhook によってスケジューラーがトリガーされるたびにすべてのジョブが実行されます。'
             SYSTEM_INFO:
                 FAILED_TO_LOAD_SYSTEM_INFO: システム情報の読み込みに失敗しました
                 LOADING_SYSTEM_INFO: システム情報を読み込み中...
@@ -1022,6 +1032,16 @@ ICU:
                 STORAGE_KEY: ストレージキー
                 TITLE: オブジェクト情報
             ADD: 追加
+            DELETE_CONFIRM: このオブジェクトを削除してもよろしいですか？この操作は取り消せません。
+            DELETING: 削除中...
+            DISPLAYING_RECORDS: '{total}件中 {from} から {to} を表示しています'
+            FAILED_TO_CREATE: オブジェクトの作成に失敗しました
+            FIRST: 最初
+            ITEM_COUNT: '{count, plural, one {# 件} other {# 件}}'
+            LAST: 最後
+            NEXT: 次
+            NO_ITEMS_FOUND: アイテムが見つかりません
+            NO_ITEMS_MATCH: 検索条件に一致するアイテムはありません
         FORGOT:
             UNABLE_TO_CONNECT_TO_SERVER: サーバーに接続できません。
             FORGOT_PASSWORD_GRAV_ADMIN: 'パスワードをお忘れの方 — Grav Admin'
@@ -1108,6 +1128,7 @@ ICU:
             UPDATE_ALL_CONFIRM_TITLE: プラグインを更新しますか？
             UPDATE_CONFIRM_MESSAGE: '{name} を v{version} に更新しますか？'
             UPDATE_CONFIRM_TITLE: プラグインを更新しますか？
+            OPEN_ADMIN_PAGE: '{title} を開く'
         RESET:
             PASSWORD_RESET_SUCCESSFULLY_PLEASE_SIGN: パスワードを正常にリセットしました。サインインしてください。
             UNABLE_TO_CONNECT_TO_SERVER: サーバーに接続できません。
@@ -1280,6 +1301,13 @@ ICU:
             SIDEBAR_LOGO_HEIGHT_DESC: サイドバー上部に表示されるロゴの高さです。
             SHOW_CREDIT: 'Trilby Mediaのクレジットを表示'
             SHOW_CREDIT_DESC: 'サイドバーの下部に「Grav was coded with love by Trilby Media」を表示します。'
+            FAILED_TO_RESET_SITE_DEFAULTS: サイトのデフォルト設定のリセットに失敗しました。
+            PREFERENCES_RESET: 環境設定がサイトのデフォルト設定に同期されました。
+            RESET_SITE_DEFAULTS: サイトのデフォルト設定をリセット
+            RESET_SITE_DEFAULTS_MSG: メニューバーのリンクや自動保存設定を含め、すべてのサイトデフォルト設定をAdmin2の出荷時の状態に戻しますか？ブランディング設定および各ユーザーが個別に変更した環境設定は維持されます。
+            RESET_TO_ADMIN2_DEFAULTS: Admin2のデフォルトに戻す
+            RESET_TO_SITE_DEFAULTS_SHORT: サイトのデフォルトに戻す
+            SITE_DEFAULTS_RESET: サイトのデフォルト設定をAdmin2のデフォルトにリセットしました。
         CUSTOM: カスタム
         PREVIEW: プレビュー
         SETUP:

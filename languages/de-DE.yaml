@@ -265,6 +265,8 @@ ICU:
                 RUN_ALL_HELP: 'Alle aktivierten Jobs jetzt ausführen, ungeachtet ihres Zeitplans.'
                 RUN_NOW: 'Diesen Job jetzt ausführen'
                 RUN_PENDING: 'Ausstehende ausführen'
+                COMMANDS_UNAVAILABLE: 'Befehls-Jobs können auf diesem Host nicht von hier aus ausgeführt werden, da die PHP-Funktion proc_open deaktiviert ist. Jobs, die PHP aufrufen, wie z. B. Backups, können dies weiterhin, und jeder Job wird weiterhin ausgeführt, sobald Ihr Scheduler durch einen Cronjob oder einen Webhook ausgelöst wird.'
+                RUN_NEEDS_PROCESS: 'Dieser Job führt einen Befehl aus, den dieser Host nicht über das Admin-Panel starten kann. Er wird weiterhin ausgeführt, sobald Ihr Scheduler durch einen Cronjob oder einen Webhook ausgelöst wird.'
             CUSTOM_FIELD_WRAPPER:
                 LOADING_CUSTOM_FIELD: 'Benutzerdefinierten Feldwert wird geladen...'
             DATE_FORMAT:
@@ -364,6 +366,16 @@ ICU:
                 STORAGE_KEY: Speicherschlüssel
                 TITLE: Objektinformationen
             ADD: Hinzufügen
+            DELETE_CONFIRM: 'Sind Sie sicher, dass Sie dieses Objekt löschen möchten? Diese Aktion kann nicht rückgängig gemacht werden.'
+            DELETING: Löschen...
+            DISPLAYING_RECORDS: 'Zeige {from} bis {to} von {total} Einträgen'
+            FAILED_TO_CREATE: 'Fehler beim Erstellen des Objekts'
+            FIRST: Erste
+            ITEM_COUNT: '{count, plural, one {# Element} other {# Elemente}}'
+            LAST: Letzte
+            NEXT: Nächste
+            NO_ITEMS_FOUND: 'Keine Elemente gefunden'
+            NO_ITEMS_MATCH: 'Keine Elemente entsprechen Ihrer Suche'
         FLOATING_WIDGET_LOADER:
             CLOSE_WIDGETS_MENU: 'Widget-Menü schließen'
         FORGOT:
@@ -532,6 +544,7 @@ ICU:
                 STORED: 'Gespeicherte Metadaten'
                 TAGS_PLACEHOLDER: 'Tag hinzufügen...'
                 TITLE: Metadaten
+                PAGES_PLACEHOLDER: 'Seiten zum Hinzufügen suchen...'
             FILE_DETAILS:
                 MARKDOWN: Markdown
                 MEDIA_PATH: Medienpfad
@@ -541,6 +554,8 @@ ICU:
                 TITLE: Dateidetails
                 TYPE: Typ
                 URL: URL
+                RETINA: Retina-Versionen
+                RETINA_HINT: 'Retina-Versionen für hochauflösende Bildschirme: {scales}'
             PASTE_UPLOAD:
                 FAILED: '{filename} konnte nicht hochgeladen werden: {message}'
                 NO_PERMISSION: 'Sie haben keine Berechtigung, Medien hochzuladen, daher wurde das Bild nicht hinzugefügt.'
@@ -671,6 +686,7 @@ ICU:
                 STATUS_HELP: 'Entwürfe werden gespeichert, sind aber erst sichtbar, wenn Sie sie veröffentlichen'
                 MODULE_NEEDS_PARENT: 'Ein Modul gehört in eine modulare Seite, wählen Sie also die Seite aus, zu der es gehört.'
                 PICK_MODULAR_PAGE: 'Wählen Sie eine modulare Seite'
+                PICK_PARENT_PAGE: 'Wählen Sie eine übergeordnete Seite'
             NO_PAGES: 'Keine Seiten gefunden'
             NO_SEARCH_RESULTS: 'Keine Seiten entsprechen Ihrer Suche'
             PAGES_GRAV_ADMIN: 'Seiten — Grav Admin'
@@ -828,6 +844,7 @@ ICU:
             UPDATE_ALL_CONFIRM_TITLE: 'Plugins aktualisieren?'
             UPDATE_CONFIRM_MESSAGE: '{name} auf v{version} aktualisieren?'
             UPDATE_CONFIRM_TITLE: 'Plugin aktualisieren?'
+            OPEN_ADMIN_PAGE: '{title} öffnen'
         PLUGIN_PAGE_COMPONENT:
             LOADING_PLUGIN_PAGE: 'Plugin-Seite wird geladen...'
         PLUGIN_WIDGET_LOADER:
@@ -1038,6 +1055,13 @@ ICU:
             SIDEBAR_LOGO_HEIGHT_DESC: 'Wie hoch Ihr Logo am oberen Rand der Seitenleiste erscheint.'
             SHOW_CREDIT: 'Trilby Media-Hinweis anzeigen'
             SHOW_CREDIT_DESC: 'Zeige die Zeile „Grav was coded with love by Trilby Media“ am unteren Rand der Seitenleiste.'
+            FAILED_TO_RESET_SITE_DEFAULTS: 'Das Zurücksetzen auf die Website-Standardeinstellungen ist fehlgeschlagen.'
+            PREFERENCES_RESET: 'Ihre Einstellungen folgen nun wieder den Website-Standardeinstellungen.'
+            RESET_SITE_DEFAULTS: 'Website-Standardeinstellungen zurücksetzen'
+            RESET_SITE_DEFAULTS_MSG: 'Möchten Sie alle Website-Standardeinstellungen auf den Auslieferungszustand von Admin2 zurücksetzen, einschließlich der Menüleisten-Links und der automatischen Speichereinstellungen? Das Branding sowie Änderungen, die Benutzer in ihren eigenen Präferenzen vorgenommen haben, bleiben erhalten.'
+            RESET_TO_ADMIN2_DEFAULTS: 'Auf Admin2-Standardeinstellungen zurücksetzen'
+            RESET_TO_SITE_DEFAULTS_SHORT: 'Auf Website-Standardeinstellungen zurücksetzen'
+            SITE_DEFAULTS_RESET: 'Website-Standardeinstellungen wurden auf die Admin2-Standardwerte zurückgesetzt.'
         SETUP:
             3_64_CHARACTERS_LETTERS_NUMBERS_HYPHENS: '3–64 Zeichen: Buchstaben, Zahlen, Bindestriche, Unterstriche'
             ADMINISTRATOR_ACCOUNT_CREATED_WELCOME: 'Administratorkonto erstellt – willkommen bei Grav'
@@ -1092,6 +1116,8 @@ ICU:
             UPGRADE_GRAV: 'Grav aktualisieren'
             UPDATE_ALL_CONFIRM_MESSAGE: '{n, plural, one{# Paket wird aktualisiert:} other{# Pakete werden aktualisiert:}}'
             UPDATE_ALL_CONFIRM_TITLE: 'Alle Pakete aktualisieren?'
+            CACHE_AUTO: (automatisch)
+            CACHE_FALLBACK: '{configured} ist eingestellt, aber nicht verfügbar. Daher verwendet Grav den {driver}-Cache. Details finden Sie in logs/grav.log.'
         THEMES:
             ACTIVE_THEME: 'Aktives Design'
             BACK_TO_THEMES: 'Zurück zu Designs'
@@ -1254,6 +1280,7 @@ ICU:
                 LAST_TRIGGERED: 'Zuletzt ausgelöst'
                 PROCESS_UNAVAILABLE: 'Auf diesem Host ist die PHP-Funktion proc_open deaktiviert, daher können Jobs nicht über das Admin-Panel gestartet werden. Sie werden weiterhin ausgeführt, sobald Ihr Scheduler durch Cron oder einen Webhook ausgelöst wird.'
                 STATUS_UNAVAILABLE: 'Der Status des Schedulers konnte auf diesem Host nicht gelesen werden. Ihre Jobs sind unten weiterhin aufgelistet und können wie gewohnt bearbeitet werden.'
+                COMMANDS_UNAVAILABLE: 'Auf diesem Host ist die PHP-Funktion proc_open deaktiviert, sodass Befehls-Jobs nicht über das Admin-Panel gestartet werden können. Jobs, die PHP aufrufen (wie z. B. Backups), können weiterhin über den Scheduler ausgeführt werden, und jeder Job läuft wie gewohnt, sobald Ihr Scheduler durch einen Cron-Job oder Webhook ausgelöst wird.'
             SYSTEM_INFO:
                 DISK_FREE_OF: '{free} frei von {total}'
                 DISK_USAGE: Speichernutzung
@@ -1295,6 +1322,7 @@ ICU:
         TOP_BANNER:
             PREVIOUS: Zurück
             SITE_NOTIFICATION: Website-Benachrichtigung
+            ACTION_FAILED: 'Diese Änderung konnte nicht angewendet werden'
         TOP_PAGES_WIDGET:
             NO_VIEW_DATA_YET: 'Noch keine Anzeigedaten'
         TOP_PROGRESS_BAR:

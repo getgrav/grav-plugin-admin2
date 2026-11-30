@@ -483,6 +483,8 @@ ICU:
                 RUN_ALL_HELP: 'Uruchom teraz wszystkie włączone zadania, bez względu na ich harmonogram.'
                 RUN_NOW: 'Uruchom to zadanie teraz'
                 RUN_PENDING: 'Uruchom oczekujące'
+                COMMANDS_UNAVAILABLE: 'Zadania poleceń nie mogą być uruchamiane z tego miejsca na tym hoście, ponieważ funkcja PHP proc_open jest wyłączona. Zadania wywołujące PHP, takie jak kopie zapasowe, nadal mogą być uruchamiane, a każde zadanie nadal działa, gdy harmonogram jest wyzwalany przez cron lub webhook.'
+                RUN_NEEDS_PROCESS: 'To zadanie uruchamia polecenie, którego ten host nie może zainicjować z poziomu panelu administracyjnego. Nadal uruchamia się ono zawsze, gdy harmonogram jest wyzwalany przez cron lub webhook.'
             CUSTOM_FIELD_WRAPPER:
                 LOADING_CUSTOM_FIELD: 'Wczytywanie pola niestandardowego...'
             DATE_FORMAT:
@@ -591,6 +593,16 @@ ICU:
                 STORAGE_KEY: 'Klucz pamięci'
                 TITLE: 'Informacje o obiekcie'
             ADD: Dodaj
+            DELETE_CONFIRM: 'Czy na pewno chcesz usunąć ten obiekt? Tej akcji nie można cofnąć.'
+            DELETING: Usuwanie...
+            DISPLAYING_RECORDS: 'Wyświetlanie od {from} do {to} z {total} rekordów'
+            FAILED_TO_CREATE: 'Nie udało się utworzyć obiektu'
+            FIRST: Pierwsza
+            ITEM_COUNT: '{count, plural, one {# element} few {# elementy} many {# elementów} other {# elementu}}'
+            LAST: Ostatnia
+            NEXT: Następna
+            NO_ITEMS_FOUND: 'Nie znaleziono elementów'
+            NO_ITEMS_MATCH: 'Brak elementów pasujących do wyszukiwania'
         FLEX_OBJECT_CACHE_ENABLED: 'Włącz buforowanie obiektów'
         FLEX_OBJECT_CACHE_LIFETIME: 'Czas życia pamięci podręcznej obiektów (sekundy)'
         FLEX_RENDER_CACHE_ENABLED: 'Włącz buforowanie renderowania'
@@ -992,6 +1004,7 @@ ICU:
                 STORED: 'Zapisane metadane'
                 TAGS_PLACEHOLDER: 'Dodaj tag…'
                 TITLE: Metadane
+                PAGES_PLACEHOLDER: 'Wyszukaj strony do dodania…'
             FILE_DETAILS:
                 MARKDOWN: Markdown
                 MEDIA_PATH: 'Ścieżka do mediów'
@@ -1001,6 +1014,8 @@ ICU:
                 TITLE: 'Szczegóły pliku'
                 TYPE: Typ
                 URL: URL
+                RETINA: 'Wersje Retina'
+                RETINA_HINT: 'Wersje Retina dla ekranów o wysokiej gęstości pikseli: {scales}'
             PASTE_UPLOAD:
                 FAILED: 'Nie udało się przesłać {filename}: {message}'
                 NO_PERMISSION: 'Nie masz uprawnień do przesyłania mediów, więc obraz nie został dodany.'
@@ -1166,6 +1181,7 @@ ICU:
                 STATUS_HELP: 'Wersje robocze są zapisywane, ale nie są widoczne w witrynie, dopóki ich nie opublikujesz'
                 MODULE_NEEDS_PARENT: 'Moduł umieszcza się wewnątrz strony modułowej, więc wybierz stronę, do której należy.'
                 PICK_MODULAR_PAGE: 'Wybierz stronę modułową'
+                PICK_PARENT_PAGE: 'Wybierz stronę nadrzędną'
             NO_MATCH: 'Brak stron pasujących do wyszukiwania'
             NO_PAGES: 'Nie znaleziono stron'
             NO_SEARCH_RESULTS: 'Brak stron pasujących do wyszukiwania'
@@ -1348,6 +1364,7 @@ ICU:
             UPDATE_ALL_CONFIRM_TITLE: 'Aktualizować wtyczki?'
             UPDATE_CONFIRM_MESSAGE: 'Zaktualizować {name} do wersji v{version}?'
             UPDATE_CONFIRM_TITLE: 'Aktualizować wtyczkę?'
+            OPEN_ADMIN_PAGE: 'Otwórz {title}'
         PLUGINS_TABLE:
             NAME: Nazwa
             NO_PLUGINS: 'Brak zainstalowanych wtyczek'
@@ -1712,6 +1729,13 @@ ICU:
             SIDEBAR_LOGO_HEIGHT_DESC: 'Jak wysokie ma być logo na górze paska bocznego.'
             SHOW_CREDIT: 'Pokaż informację o autorze Trilby Media'
             SHOW_CREDIT_DESC: 'Pokaż wiersz „Grav was coded with love by Trilby Media” na dole paska bocznego.'
+            FAILED_TO_RESET_SITE_DEFAULTS: 'Nie udało się zresetować ustawień domyślnych witryny.'
+            PREFERENCES_RESET: 'Twoje preferencje są teraz zgodne z ustawieniami domyślnymi witryny.'
+            RESET_SITE_DEFAULTS: 'Resetuj ustawienia domyślne witryny'
+            RESET_SITE_DEFAULTS_MSG: 'Przywrócić wszystkie domyślne ustawienia witryny do stanu fabrycznego Admin2, w tym linki na pasku menu i ustawienia automatycznego zapisywania? Branding pozostanie bez zmian, podobnie jak wszystko, co użytkownicy zmienili w swoich własnych preferencjach.'
+            RESET_TO_ADMIN2_DEFAULTS: 'Resetuj do ustawień domyślnych Admin2'
+            RESET_TO_SITE_DEFAULTS_SHORT: 'Resetuj do ustawień domyślnych witryny'
+            SITE_DEFAULTS_RESET: 'Ustawienia domyślne witryny zostały zresetowane do ustawień domyślnych Admin2.'
         SETUP:
             3_64_CHARACTERS_LETTERS_NUMBERS_HYPHENS: '3-64 znaki: litery, cyfry, myślniki, podkreślenia'
             ADMINISTRATOR_ACCOUNT_CREATED_WELCOME: 'Konto administratora utworzone — witaj w Grav'
@@ -1803,6 +1827,8 @@ ICU:
             UPGRADE_GRAV: 'Aktualizuj Grav'
             UPDATE_ALL_CONFIRM_MESSAGE: '{n, plural, one{# pakiet zostanie zaktualizowany:} few{# pakiety zostaną zaktualizowane:} other{# pakietów zostanie zaktualizowanych:}}'
             UPDATE_ALL_CONFIRM_TITLE: 'Zaktualizować wszystkie pakiety?'
+            CACHE_AUTO: (automatycznie)
+            CACHE_FALLBACK: '{configured} jest ustawione, ale niedostępne, więc Grav używa pamięci podręcznej {driver}. Szczegóły znajdują się w logs/grav.log.'
         TAXONOMIES: Taksonomie
         TAXONOMY: Taksonomia
         TAXONOMY_TYPES: 'Typy taksonomii'
@@ -2051,6 +2077,7 @@ ICU:
                 LAST_TRIGGERED: 'Ostatnio wyzwolono'
                 PROCESS_UNAVAILABLE: 'Ten host ma wyłączoną funkcję PHP proc_open, więc zadania nie mogą być uruchamiane z poziomu panelu administratora. Nadal będą się jednak wykonywać, gdy harmonogram zostanie wyzwolony przez crona lub webhook.'
                 STATUS_UNAVAILABLE: 'Nie można odczytać statusu harmonogramu na tym hoście. Twoje zadania są nadal wymienione poniżej i można je edytować w zwykły sposób.'
+                COMMANDS_UNAVAILABLE: 'Ten host ma wyłączoną funkcję PHP proc_open, więc zadania poleceń nie mogą być uruchamiane z poziomu panelu administracyjnego. Zadania wywołujące PHP, takie jak kopie zapasowe, nadal mogą być uruchamiane z Harmonogramu, a każde zadanie nadal działa, gdy harmonogram jest wyzwalany przez cron lub webhook.'
             SYSTEM_INFO:
                 DISK_FREE_OF: '{free} wolnego z {total}'
                 DISK_USAGE: 'Użycie dysku'
@@ -2092,6 +2119,7 @@ ICU:
         TOP_BANNER:
             PREVIOUS: Poprzedni
             SITE_NOTIFICATION: 'Powiadomienie witryny'
+            ACTION_FAILED: 'Nie można było zastosować tej zmiany'
         TOP_PAGES_WIDGET:
             NO_VIEW_DATA_YET: 'Brak danych widoku'
         TOP_PROGRESS_BAR:

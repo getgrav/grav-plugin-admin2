@@ -265,6 +265,8 @@ ICU:
                 RUN_ALL_HELP: 立即运行所有已启用的作业，无论其调度时间如何。
                 RUN_NOW: 立即运行此作业
                 RUN_PENDING: 运行待办任务
+                COMMANDS_UNAVAILABLE: '由于 PHP 的 proc_open 函数已被禁用，此主机无法在此处运行命令作业。调用 PHP 的作业（如备份）仍然可以运行，并且只要您的调度程序由 cron 或 webhook 触发，每个作业仍会照常运行。'
+                RUN_NEEDS_PROCESS: '此作业运行一个命令，但此主机无法在管理面板中启动它。只要您的调度程序由 cron 或 webhook 触发，它仍会照常运行。'
             CUSTOM_FIELD_WRAPPER:
                 LOADING_CUSTOM_FIELD: 正在加载自定义字段...
             DATE_FORMAT:
@@ -364,6 +366,16 @@ ICU:
                 STORAGE_KEY: 存储键
                 TITLE: 对象信息
             ADD: 添加
+            DELETE_CONFIRM: 确定要删除此对象吗？此操作无法撤销。
+            DELETING: 正在删除…
+            DISPLAYING_RECORDS: '正在显示第 {from} 到 {to} 条记录，共 {total} 条'
+            FAILED_TO_CREATE: 创建对象失败
+            FIRST: 首页
+            ITEM_COUNT: '{count, plural, one {# 项} other {# 项}}'
+            LAST: 尾页
+            NEXT: 下一页
+            NO_ITEMS_FOUND: 未找到任何项目
+            NO_ITEMS_MATCH: 没有与您的搜索匹配的项目
         FLOATING_WIDGET_LOADER:
             CLOSE_WIDGETS_MENU: 关闭小部件菜单
         FORGOT:
@@ -532,6 +544,7 @@ ICU:
                 STORED: 已存储的元数据
                 TAGS_PLACEHOLDER: 添加标签…
                 TITLE: 元数据
+                PAGES_PLACEHOLDER: 搜索要添加的页面…
             FILE_DETAILS:
                 MARKDOWN: Markdown
                 MEDIA_PATH: 媒体路径
@@ -541,6 +554,8 @@ ICU:
                 TITLE: 文件详情
                 TYPE: 类型
                 URL: URL
+                RETINA: 'Retina 版本'
+                RETINA_HINT: '针对高密度屏幕的 Retina 版本：{scales}'
             PASTE_UPLOAD:
                 FAILED: '无法上传 {filename}：{message}'
                 NO_PERMISSION: 您没有上传媒体的权限，因此未添加图像。
@@ -671,6 +686,7 @@ ICU:
                 STATUS_HELP: 草稿已保存，但在发布之前不会在网站上显示
                 MODULE_NEEDS_PARENT: 模块属于模块化页面，请选择它所属的页面。
                 PICK_MODULAR_PAGE: 选择一个模块化页面
+                PICK_PARENT_PAGE: 选择一个父页面
             NO_PAGES: 未找到页面
             NO_SEARCH_RESULTS: 没有页面与您的搜索相符
             PAGES_GRAV_ADMIN: '页面 — Grav Admin'
@@ -828,6 +844,7 @@ ICU:
             UPDATE_ALL_CONFIRM_TITLE: 更新插件？
             UPDATE_CONFIRM_MESSAGE: '将 {name} 更新至 v{version}？'
             UPDATE_CONFIRM_TITLE: 更新插件？
+            OPEN_ADMIN_PAGE: '打开 {title}'
         PLUGIN_PAGE_COMPONENT:
             LOADING_PLUGIN_PAGE: 正在加载插件页面...
         PLUGIN_WIDGET_LOADER:
@@ -1038,6 +1055,13 @@ ICU:
             SIDEBAR_LOGO_HEIGHT_DESC: 'Logo 在侧边栏顶部显示的垂直高度。'
             SHOW_CREDIT: '显示 Trilby Media 版权信息'
             SHOW_CREDIT_DESC: '在侧边栏底部显示「Grav was coded with love by Trilby Media」字样。'
+            FAILED_TO_RESET_SITE_DEFAULTS: 重置站点默认设置失败。
+            PREFERENCES_RESET: 您的偏好设置现已遵循站点默认设置。
+            RESET_SITE_DEFAULTS: 重置站点默认设置
+            RESET_SITE_DEFAULTS_MSG: '将所有站点默认设置恢复为 Admin2 的初始状态，包括菜单栏链接和自动保存设置吗？品牌标识将保持不变，用户在个人偏好设置中更改的内容也不会受到影响。'
+            RESET_TO_ADMIN2_DEFAULTS: '重置为 Admin2 默认设置'
+            RESET_TO_SITE_DEFAULTS_SHORT: 重置为站点默认设置
+            SITE_DEFAULTS_RESET: '站点默认设置已重置为 Admin2 默认设置。'
         SETUP:
             3_64_CHARACTERS_LETTERS_NUMBERS_HYPHENS: '3-64 个字符：字母、数字、连字符、下划线'
             ADMINISTRATOR_ACCOUNT_CREATED_WELCOME: '管理员账户已创建 — 欢迎使用 Grav'
@@ -1092,6 +1116,8 @@ ICU:
             UPGRADE_GRAV: 升级Grav
             UPDATE_ALL_CONFIRM_MESSAGE: '{n, plural, one{# 个包将被更新：} other{# 个包将被更新：}}'
             UPDATE_ALL_CONFIRM_TITLE: 更新所有包？
+            CACHE_AUTO: （自动）
+            CACHE_FALLBACK: '{configured} 已设置但不可用，因此 Grav 正在使用 {driver} 缓存。详情请参阅 logs/grav.log。'
         THEMES:
             ACTIVE_THEME: 活跃主题
             BACK_TO_THEMES: 返回主题
@@ -1254,6 +1280,7 @@ ICU:
                 LAST_TRIGGERED: 上次触发
                 PROCESS_UNAVAILABLE: '此主机禁用了 PHP 的 proc_open 函数，因此无法从管理后台启动作业。当您的调度程序通过 cron 或 webhook 触发时，它们仍会正常运行。'
                 STATUS_UNAVAILABLE: 无法在此主机上读取调度程序状态。您的作业仍列在下方，并可照常编辑。
+                COMMANDS_UNAVAILABLE: '此主机已禁用 PHP 的 proc_open 函数，因此无法从后台启动命令任务。调用 PHP 的任务（例如备份）仍可从调度程序（Scheduler）运行，并且每个任务仍会在您的调度程序通过 cron 或 webhook 触发时运行。'
             SYSTEM_INFO:
                 DISK_FREE_OF: '{free} 可用（共 {total}）'
                 DISK_USAGE: 磁盘使用情况
@@ -1295,6 +1322,7 @@ ICU:
         TOP_BANNER:
             PREVIOUS: 上一页
             SITE_NOTIFICATION: 站点通知
+            ACTION_FAILED: 无法应用该更改
         TOP_PAGES_WIDGET:
             NO_VIEW_DATA_YET: 还没有浏览数据
         TOP_PROGRESS_BAR:
