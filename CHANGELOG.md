@@ -3,7 +3,7 @@
 
 1. [](#bugfix)
     * Relative times ("5m ago", "2d ago") on the dashboard, the Pages list and tree, Backups and the scheduler's last run, the taxonomy fields' "Add tag..." placeholder, and a few labels in Backups, Logs and new Flex Objects follow the admin language instead of always showing English [#228](https://github.com/getgrav/grav-plugin-admin2/issues/228)
-    * Searching in the markdown editor with Ctrl+F scrolls down to a match further in the page, and a match found higher up is no longer hidden behind the toolbar. The cursor stays on screen when moving with the arrow keys too [getgrav/grav-plugin-admin#2525](https://github.com/getgrav/grav-plugin-admin/issues/2525)
+    * Searching in the markdown editor with Ctrl+F scrolls down to a match further in the page, and a match found higher up is no longer hidden behind the toolbar. The cursor stays on screen when moving with the arrow keys too [#231](https://github.com/getgrav/grav-plugin-admin2/issues/231)
 
 # v2.2.23
 ## 11/30/2026
