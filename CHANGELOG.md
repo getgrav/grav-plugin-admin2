@@ -1,3 +1,9 @@
+# v2.2.23
+## 11/29/2026
+
+1. [](#bugfix)
+    * More of Admin2 follows the admin language instead of always showing English: the page editor's side panel, page info, Expert mode tabs and page navigator, the markdown toolbar, the code editors' fold markers and search panel, the Media manager's counts, dialogs and messages, the Add buttons and the notification area's screen reader labels [#228](https://github.com/getgrav/grav-plugin-admin2/issues/228)
+
 # v2.2.22
 ## 11/28/2026
 
