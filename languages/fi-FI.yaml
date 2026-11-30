@@ -2258,7 +2258,7 @@ ICU:
             FILTER_LANGUAGES: 'Suodata kielet'
             IMPORT_ACTION: 'Tuo ohitukset'
             IMPORT_ALREADY_DONE: 'Kaikki {count, plural, one {# ohitus on} other {# ohitusta ovat}} jo täällä'
-            IMPORT_BODY: '{count, plural, one {# ohitus on yhä tallennettuna Translation Strings -liitännäiseen. Tuo se hallitaksesi sitä täällä.} other {# ohitusta {languages, plural, one {# kielellä} other {# kielellä}}} on yhä tallennettuna Translation Strings -liitännäiseen. Tuo ne hallitaksesi niitä täällä.}'
+            IMPORT_BODY: '{count, plural, one {# ohitus on yhä tallennettuna Translation Strings -liitännäiseen. Tuo se hallitaksesi sitä täällä.} other {# ohitusta {languages, plural, one {# kielellä} other {# kielellä}} on yhä tallennettuna Translation Strings -liitännäiseen. Tuo ne hallitaksesi niitä täällä.}}'
             IMPORT_COL_ALREADY: 'Jo täällä'
             IMPORT_COL_CONFLICT: Ristiriitainen
             IMPORT_COL_LANGUAGE: Kieli
