@@ -1,0 +1,1 @@
+var e=6e4,t=60*e,n=24*t;function r(r,i,a=Date.now()){let o=new Date(r),s=a-o.getTime();return s<e?i(`ADMIN_NEXT.TIME.JUST_NOW`):s<t?i(`ADMIN_NEXT.TIME.MINUTES_AGO`,{n:Math.floor(s/e)}):s<n?i(`ADMIN_NEXT.TIME.HOURS_AGO`,{n:Math.floor(s/t)}):s<7*n?i(`ADMIN_NEXT.TIME.DAYS_AGO`,{n:Math.floor(s/n)}):o.toLocaleDateString()}export{r as t};

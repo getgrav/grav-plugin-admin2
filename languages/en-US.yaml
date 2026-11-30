@@ -343,6 +343,8 @@ ICU:
       KEY_PLACEHOLDER: Key
       VALUE_PLACEHOLDER: Value
       SELECTIZE_PLACEHOLDER: Type and press Enter...
+      # Taxonomy fields on the page Options tab; {name} is the taxonomy type as the site names it (category, tag).
+      TAXONOMY_PLACEHOLDER: Add {name}...
       SELECT_A_PAGE: Select a page...
       SELECT_AN_ICON: Select an icon...
       NO_TAXONOMY_TYPES: No taxonomy types configured
@@ -474,6 +476,7 @@ ICU:
       DELETE_TRANSLATION: Delete {language} translation
       CURRENT: current
       DEFAULT: default
+    # Relative times (dashboard, Pages list, backups, scheduler), through utils/time-ago.ts.
     TIME:
       JUST_NOW: just now
       MINUTES_AGO: "{n}m ago"
@@ -948,6 +951,7 @@ ICU:
       EXTRA: Extra Policy Sources
       EXTRA_HELP: "Sources to add to the policy, one directive per line, such as <code>connect-src https://hub.example.com</code> for a Mercure hub on another host or <code>img-src https://cdn.example.com</code>. A directive the policy already has gets these sources added; any other directive is added as written. Only used while the policy is on."
     SYNC:
+      COLLABORATORS: "{count, plural, one {# collaborator} other {# collaborators}}"
       EDITOR_LOCK_NOTICE:
         SWITCH_YOUR_EDITOR_PREFERENCE: switch your editor preference
         TO_COLLABORATE_LIVE: to collaborate live.
@@ -1069,12 +1073,16 @@ ICU:
     TOOLS:
       BACKUPS:
         DELETE_BACKUP: Delete Backup
+        DELETE_CONFIRM: 'Delete backup "{name}"? This cannot be undone.'
         FAILED_TO_LOAD_BACKUPS: Failed to load backups
         BACKUP_CREATED_SUCCESSFULLY: Backup created successfully
         FAILED_TO_CREATE_BACKUP: Failed to create backup
         BACKUP_DELETED: Backup deleted
         FAILED_TO_DELETE_BACKUP: Failed to delete backup
         BACKUP_STATISTICS: Backup Statistics
+        USAGE_SPACE: Using {used} of {max} GB
+        USAGE_COUNT: "{count} of {max, plural, one {# backup} other {# backups}}"
+        USAGE_TIME: "Keeping the last {days, plural, one {# day} other {# days}}"
         NUMBER_OF_BACKUPS: Number of Backups
         NUMBER_OF_PROFILES: Number of Profiles
         NEWEST_BACKUP: Newest Backup
@@ -1109,6 +1117,10 @@ ICU:
         200_LINES: 200 lines
         REFRESH: Refresh
         LOADING_LOGS: Loading logs...
+        ENTRY_COUNT: "{count, plural, one {# entry} other {# entries}}"
+        ENTRY_COUNT_MATCHING: "{count, plural, one {# entry} other {# entries}} matching \"{search}\""
+        NO_ENTRIES: No log entries found.
+        NO_ENTRIES_MATCHING: 'No log entries matching "{search}".'
         MESSAGE: Message
         CLEAR_LOG: Clear log
         CLEAR_LOG_CONFIRM: 'Permanently delete every entry in {file}? This cannot be undone, and any record of what went wrong before now goes with it.'
@@ -1378,6 +1390,7 @@ ICU:
         LOCATION: Location
         SHOW_INFO: Show object info
       NEW:
+        TITLE: New {type}
         OBJECT_CREATED: Object created
         BACK_TO_LIST: Back to List
         CREATE: Create

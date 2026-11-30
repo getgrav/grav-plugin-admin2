@@ -1,3 +1,9 @@
+# v2.2.24
+## 11/30/2026
+
+1. [](#bugfix)
+    * Relative times ("5m ago", "2d ago") on the dashboard, the Pages list and tree, Backups and the scheduler's last run, the taxonomy fields' "Add tag..." placeholder, and a few labels in Backups, Logs and new Flex Objects follow the admin language instead of always showing English [#228](https://github.com/getgrav/grav-plugin-admin2/issues/228)
+
 # v2.2.23
 ## 11/30/2026
 
