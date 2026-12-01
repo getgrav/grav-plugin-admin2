@@ -65,6 +65,8 @@ ICU:
       STORAGE_EXPOSED_TMP: 'Test files in tmp/ could be downloaded, while the other folders were blocked. Your server rules probably date from before Grav 2.1.7, which added tmp/ to the list of blocked folders. Add tmp to that list in your .htaccess, or in your nginx, Caddy or IIS configuration, to match the rules Grav ships.'
       STORAGE_EXPOSED_BY_TYPE: 'Some file types were blocked in these folders while others could be downloaded. That usually means something in front of Grav''s rules, such as nginx serving static files ahead of Apache, answers for common file types like .zip before the rules are checked. Block these folders in that layer''s configuration as well.'
       STORAGE_EXPOSED_ALL: 'Every test file could be downloaded, so your web server is not applying Grav''s access rules at all. On Apache, check that AllowOverride lets the site''s .htaccess take effect. On nginx, Caddy or IIS, add the security rules from Grav''s webserver-configs folder.'
+      STORAGE_UNVERIFIED_TITLE: 'Couldn''t check whether private files are blocked'
+      STORAGE_UNVERIFIED_BODY: 'The test files in these folders came back as something other than the file itself or a "blocked" answer, such as a bot-check page from Anubis or Cloudflare, a login prompt or a network error. That doesn''t prove they are protected. Open one of them in a private browser window, for example /user/data/grav-security-probe.txt on your site: a 403 or 404 means it is blocked, a page of random letters and numbers means it can be downloaded.'
       STORAGE_EXPOSED_CDN: 'If the site is behind a CDN such as Cloudflare, purge its cache after fixing this. Copies it already stored stay downloadable until you do.'
       COLLAPSE: Collapse
       SHOW_DETAILS: Show details
