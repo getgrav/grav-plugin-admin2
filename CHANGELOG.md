@@ -1,3 +1,9 @@
+# v2.2.25
+## 12/03/2026
+
+1. [](#bugfix)
+    * The dashboard's check for downloadable private files now works when Grav sees a different address than the browser, such as http behind a proxy that handles https (Caddy with Anubis, a load balancer). The check runs on the address the admin is open on, so a bot-check proxy's cookie goes along with it [getgrav/grav#4433](https://github.com/getgrav/grav/issues/4433)
+
 # v2.2.24
 ## 12/01/2026
 
