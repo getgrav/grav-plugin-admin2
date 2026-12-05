@@ -275,6 +275,8 @@ ICU:
         TEMPLATE_MISSING_NOTICE: The template **{template}** for this module wasn't found in the theme, so the page it belongs to shows a "template not found" error. Pick a template under **Page Template** on the Advanced tab, or add the template to the theme.
         HIDDEN_BY_PARENT_NOTICE: "This page isn't live: **{parent}** is unpublished, and it hides every page below it. This page keeps its own Published setting, which applies again once **{parent}** is published."
         OPEN_PARENT_PAGE: Open parent page
+        PUBLISH_DATES_OVERRIDDEN_NOTICE: "**Published** is set, so this page ignores its **Published Date** and **Unpublished Date** and stays {state, select, live {live} other {hidden}}. To publish and unpublish by date, leave Published unset."
+        PUBLISH_BY_DATE: Publish by date
         PUBLISH_ON: Publish on
         UNPUBLISH_ON: Unpublish on
         RESET_FROM: Reset from {language}
@@ -946,6 +948,14 @@ ICU:
       VIEW_SITE: View site
     PLUGIN_PAGE_COMPONENT:
       LOADING_PLUGIN_PAGE: Loading plugin page...
+    NOTIFICATION_SETTINGS:
+      TITLE: Notifications from getgrav.org
+      DASHBOARD_BANNER: Dashboard Banner
+      DASHBOARD_BANNER_HELP: "The rotating banner under the dashboard's stats, with offers for Grav Premium, Grav Guard and KahunaCart. Turned off, it's hidden for every user, and editors' browsers no longer load its images from getgrav.org and kahunacart.com."
+      DASHBOARD: Dashboard Notices
+      DASHBOARD_HELP: "Notices from getgrav.org meant for the dashboard, listed in the Notifications widget."
+      FEED: News Notices
+      FEED_HELP: "News from getgrav.org, such as new releases, listed in the Notifications widget. With all three switches off, the site no longer asks getgrav.org for notifications. The News Feed widget is separate: hide it with Customize on the dashboard."
     CSP:
       TITLE: Content Security Policy
       ENABLED: Strict Content Security Policy

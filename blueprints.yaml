@@ -1,7 +1,7 @@
 name: Admin2
 slug: admin2
 type: plugin
-version: 2.2.25
+version: 2.2.26
 description: Modern administration panel for Grav CMS. A redesigned admin experience.
 icon: black-tie
 author:
@@ -18,7 +18,7 @@ compatibility:
 
 dependencies:
   - { name: grav, version: ">=2.2.35" }
-  - { name: api, version: ">=1.1.28" }
+  - { name: api, version: ">=1.1.33" }
 
 form:
   validation: loose
@@ -50,6 +50,47 @@ form:
       options:
         1: Enabled
         0: Disabled
+      validate:
+        type: bool
+
+    notifications_section:
+      type: section
+      title: ADMIN_NEXT.NOTIFICATION_SETTINGS.TITLE
+      underline: true
+
+    notifications.dashboard_banner:
+      type: toggle
+      label: ADMIN_NEXT.NOTIFICATION_SETTINGS.DASHBOARD_BANNER
+      help: ADMIN_NEXT.NOTIFICATION_SETTINGS.DASHBOARD_BANNER_HELP
+      highlight: 1
+      default: 1
+      options:
+        1: PLUGIN_ADMIN.ENABLED
+        0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool
+
+    notifications.dashboard:
+      type: toggle
+      label: ADMIN_NEXT.NOTIFICATION_SETTINGS.DASHBOARD
+      help: ADMIN_NEXT.NOTIFICATION_SETTINGS.DASHBOARD_HELP
+      highlight: 1
+      default: 1
+      options:
+        1: PLUGIN_ADMIN.ENABLED
+        0: PLUGIN_ADMIN.DISABLED
+      validate:
+        type: bool
+
+    notifications.feed:
+      type: toggle
+      label: ADMIN_NEXT.NOTIFICATION_SETTINGS.FEED
+      help: ADMIN_NEXT.NOTIFICATION_SETTINGS.FEED_HELP
+      highlight: 1
+      default: 1
+      options:
+        1: PLUGIN_ADMIN.ENABLED
+        0: PLUGIN_ADMIN.DISABLED
       validate:
         type: bool
 
