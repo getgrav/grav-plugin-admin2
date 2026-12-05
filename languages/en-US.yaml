@@ -946,6 +946,14 @@ ICU:
       VIEW_SITE: View site
     PLUGIN_PAGE_COMPONENT:
       LOADING_PLUGIN_PAGE: Loading plugin page...
+    NOTIFICATION_SETTINGS:
+      TITLE: Notifications from getgrav.org
+      DASHBOARD_BANNER: Dashboard Banner
+      DASHBOARD_BANNER_HELP: "The rotating banner under the dashboard's stats, with offers for Grav Premium, Grav Guard and KahunaCart. Turned off, it's hidden for every user, and editors' browsers no longer load its images from getgrav.org and kahunacart.com."
+      DASHBOARD: Dashboard Notices
+      DASHBOARD_HELP: "Notices from getgrav.org meant for the dashboard, listed in the Notifications widget."
+      FEED: News Notices
+      FEED_HELP: "News from getgrav.org, such as new releases, listed in the Notifications widget. With all three switches off, the site no longer asks getgrav.org for notifications. The News Feed widget is separate: hide it with Customize on the dashboard."
     CSP:
       TITLE: Content Security Policy
       ENABLED: Strict Content Security Policy

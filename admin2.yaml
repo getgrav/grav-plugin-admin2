@@ -2,6 +2,12 @@ enabled: true
 route: /admin
 pages:
   only_editable: false
+# Notifications from getgrav.org on the dashboard (admin2#234), one switch per
+# place they show. With all three off the site never asks getgrav.org for them.
+notifications:
+  dashboard_banner: true
+  dashboard: true
+  feed: true
 # Send a strict Content-Security-Policy with the admin page (admin2#212).
 # `extra` adds sources, one directive per line, e.g. `connect-src https://hub.example.com`.
 csp:
