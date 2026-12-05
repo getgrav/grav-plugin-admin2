@@ -275,6 +275,8 @@ ICU:
         TEMPLATE_MISSING_NOTICE: The template **{template}** for this module wasn't found in the theme, so the page it belongs to shows a "template not found" error. Pick a template under **Page Template** on the Advanced tab, or add the template to the theme.
         HIDDEN_BY_PARENT_NOTICE: "This page isn't live: **{parent}** is unpublished, and it hides every page below it. This page keeps its own Published setting, which applies again once **{parent}** is published."
         OPEN_PARENT_PAGE: Open parent page
+        PUBLISH_DATES_OVERRIDDEN_NOTICE: "**Published** is set, so this page ignores its **Published Date** and **Unpublished Date** and stays {state, select, live {live} other {hidden}}. To publish and unpublish by date, leave Published unset."
+        PUBLISH_BY_DATE: Publish by date
         PUBLISH_ON: Publish on
         UNPUBLISH_ON: Unpublish on
         RESET_FROM: Reset from {language}

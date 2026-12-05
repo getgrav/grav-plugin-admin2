@@ -2,7 +2,9 @@
 ## 12/05/2026
 
 1. [](#new)
-    * New settings under Notifications from getgrav.org turn off the dashboard banner, dashboard notices and news notices for the whole site, like classic admin's `notifications` switches. With all three off the site no longer asks getgrav.org for them. Needs API 1.1.33 [#234](https://github.com/getgrav/grav-plugin-admin2/issues/234)
+    * New settings under Notifications from getgrav.org turn off the dashboard banner, dashboard notices and news notices for the whole site, like classic admin's `notifications` switches. With all three off the site no longer asks getgrav.org for them. Needs API 1.1.33. Thanks @slalabs [#234](https://github.com/getgrav/grav-plugin-admin2/issues/234)
+2. [](#improved)
+    * The page editor warns when a page's Published setting stops its Published Date or Unpublished Date from working, for example a draft with a publish date that would never go live, and a Publish by date button clears the setting so the dates take over. Thanks @slalabs [#233](https://github.com/getgrav/grav-plugin-admin2/issues/233)
 
 # v2.2.25
 ## 12/03/2026
