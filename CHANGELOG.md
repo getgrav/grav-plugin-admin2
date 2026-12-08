@@ -1,3 +1,9 @@
+# v2.2.29
+## 12/08/2026
+
+1. [](#bugfix)
+    * Update All on the Plugins page updates only plugins and on the Themes page only themes, matching the list in its dialog. The dashboard's Update All still updates both. Needs API 1.1.35 [#236](https://github.com/getgrav/grav-plugin-admin2/issues/236)
+
 # v2.2.28
 ## 12/07/2026
 
