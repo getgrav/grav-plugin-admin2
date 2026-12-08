@@ -1,3 +1,10 @@
+# v2.2.27
+## 12/07/2026
+
+1. [](#bugfix)
+    * Taxonomy and tag suggestions in the page editor come from the language being edited, so a translation is offered the tags already used in that language [getgrav/grav#4448](https://github.com/getgrav/grav/issues/4448)
+    * The markdown editor pastes cells from Excel, Word, PowerPoint or LibreOffice as text instead of uploading the picture of them those apps put on the clipboard. Screenshots, files copied in Finder and a browser's Copy Image still upload [grav-premium-issues#642](https://github.com/getgrav/grav-premium-issues/issues/642)
+
 # v2.2.26
 ## 12/05/2026
 
