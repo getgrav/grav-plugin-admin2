@@ -1,3 +1,9 @@
+# v2.2.28
+## 12/07/2026
+
+1. [](#new)
+    * Flex Objects lists show a thumbnail for image columns, with a `+N` count when the field holds more than one file. Needs Flex Objects 1.4.21 [#235](https://github.com/getgrav/grav-plugin-admin2/issues/235)
+
 # v2.2.27
 ## 12/07/2026
 
