@@ -1,3 +1,13 @@
+# v2.2.30
+## 12/09/2026
+
+1. [](#improved)
+    * When the dashboard can't tell whether private folders are blocked, it now lists each test file as a link with what came back, such as an HTTP status, a redirect, a timeout or a page that isn't the file, instead of just the folder names [getgrav/grav#4454](https://github.com/getgrav/grav/issues/4454)
+    * A failed backup on the Tools page shows the reason it failed. Needs API 1.1.36 [getgrav/grav#4455](https://github.com/getgrav/grav/issues/4455)
+1. [](#bugfix)
+    * Opening the admin with a language prefix, such as `/en/admin` on a multi-language site, redirects to `/admin` and keeps the rest of the address, instead of reloading the page forever [#237](https://github.com/getgrav/grav-plugin-admin2/issues/237)
+    * The last fields of a long form can be scrolled into view again. The header shrinking as you scroll made the page shorter, so the browser pulled the scroll position back up, and with the debugger on the Debug button covered the bottom of the page [#238](https://github.com/getgrav/grav-plugin-admin2/issues/238)
+
 # v2.2.29
 ## 12/08/2026
 

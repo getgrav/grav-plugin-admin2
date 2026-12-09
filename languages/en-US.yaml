@@ -66,7 +66,12 @@ ICU:
       STORAGE_EXPOSED_BY_TYPE: 'Some file types were blocked in these folders while others could be downloaded. That usually means something in front of Grav''s rules, such as nginx serving static files ahead of Apache, answers for common file types like .zip before the rules are checked. Block these folders in that layer''s configuration as well.'
       STORAGE_EXPOSED_ALL: 'Every test file could be downloaded, so your web server is not applying Grav''s access rules at all. On Apache, check that AllowOverride lets the site''s .htaccess take effect. On nginx, Caddy or IIS, add the security rules from Grav''s webserver-configs folder.'
       STORAGE_UNVERIFIED_TITLE: 'Couldn''t check whether private files are blocked'
-      STORAGE_UNVERIFIED_BODY: 'The test files in these folders came back as something other than the file itself or a "blocked" answer, such as a bot-check page from Anubis or Cloudflare, a login prompt or a network error. That doesn''t prove they are protected. Open one of them in a private browser window, for example /user/data/grav-security-probe.txt on your site: a 403 or 404 means it is blocked, a page of random letters and numbers means it can be downloaded.'
+      STORAGE_UNVERIFIED_BODY: 'The test files below came back as something other than the file itself or a "blocked" answer (403 or 404), so the check can''t tell whether they are protected. What each one returned is shown next to it. Open one in a private browser window: a 403 or 404 means it is blocked, a page of random letters and numbers means it can be downloaded.'
+      PROBE_STATUS: 'answered HTTP {status}'
+      PROBE_NOT_FILE: 'answered HTTP {status} with a page that isn''t the test file, such as a bot check, a login or an error page sent as 200'
+      PROBE_REDIRECTED: 'was redirected to {url}, which answered HTTP {status}'
+      PROBE_TIMEOUT: 'no answer within {seconds} seconds'
+      PROBE_NETWORK: 'the browser couldn''t complete the request (a redirect to another site, a blocked request or a network error)'
       STORAGE_EXPOSED_CDN: 'If the site is behind a CDN such as Cloudflare, purge its cache after fixing this. Copies it already stored stay downloadable until you do.'
       COLLAPSE: Collapse
       SHOW_DETAILS: Show details
