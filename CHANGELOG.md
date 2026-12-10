@@ -9,7 +9,7 @@
     * A Columns button picks which fields a Flex Objects list shows and in what order, remembered per account in this browser
     * Export in a Flex Objects list offers CSV, JSON and YAML and downloads what the list shows: the same search, filters and sort, or only the ticked rows. Needs Flex Objects 2.0.0
     * File fields on a Flex Objects create screen upload before the first save, and the files move to the new item when it's created. Needs Flex Objects 2.0.0
-    * The Columns button in a Flex Objects list can show any field of the collection, not only its list columns. Needs Flex Objects 2.0.0
+    * The Columns button in a Flex Objects list can show any field of the collection that holds a plain value, not only its list columns and not only fields that can be filtered. Files, editors, lists and passwords are left out. Needs Flex Objects 2.0.0
 2. [](#improved)
     * A Flex Objects list keeps its page, page size, sort, search and filters in the address, so Back returns to the same view and the link can be shared
     * Flex Objects lists show nested detail rows (`admin.list.detail`) the way the Users list does
@@ -22,6 +22,15 @@
     * Ticking a row in a Flex Objects list no longer pushes the table down: the selection bar takes the place of the search row, so a second click lands on the row you aimed at
     * The Blueprint check box in a Flex Objects list and the badge on the Collections page count only errors and warnings, and a collection with only notes shows no box
     * Date columns in Flex Objects lists show the stored day instead of the day before in timezones west of UTC
+    * A URL column in any Flex Objects list is only a link when its value starts with `http://` or `https://`. Any other stored value, such as one starting with `javascript:`, shows as plain text
+    * After Create & Add Another on a Flex Objects create screen, files uploaded for the next item go to that item instead of the one just created. Needs Flex Objects 2.0.0
+    * A file uploaded on a Flex Objects create screen to a field with `random_name` or `avoid_overwriting` is stored, shown and removed under the name the server gave it. Needs Flex Objects 2.0.0
+    * Flex Objects lists no longer show a slow answer for an earlier search, filter or collection over a newer one, and keep refreshing live after you switch from one collection to another
+    * Clearing the search or the filters in a Flex Objects list cancels what you were still typing, so the old text doesn't come back a moment later
+    * A Flex Objects list that is empty on a page past the end goes back to page 1 instead of keeping the page number in the address
+    * A Flex Objects list with an invalid `sort` in the address keeps the collection's own sort order
+    * The address of a Flex Objects list follows every change of search, filter, sort and page, including a change back to the address the page was opened with
+    * A Flex Objects collection's sidebar count also refreshes right after you create an item. Needs Flex Objects 2.0.0 for the live count
 
 # v2.2.30
 ## 12/09/2026
