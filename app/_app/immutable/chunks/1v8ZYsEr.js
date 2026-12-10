@@ -1,0 +1,1 @@
+function e(e,r,i,a=``,o=!1){let s=n(r),c=n(e);return o||s===n(i)?c===s&&t(r,a):c!==s&&!c.startsWith(s+`/`)?!1:t(r,a)}function t(e,t){let n=new URLSearchParams(e.split(`#`)[0].split(`?`)[1]??``),r=new URLSearchParams(t);for(let[e,t]of n)if(r.get(e)!==t)return!1;return!0}function n(e){return e.split(/[?#]/)[0].replace(/\/+$/,``)}export{e as t};

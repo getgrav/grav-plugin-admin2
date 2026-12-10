@@ -1,3 +1,30 @@
+# v2.2.32
+## 12/10/2026
+
+1. [](#new)
+    * Flex Objects Collections page: a card for each collection with its item count and last change. Super admins also see blueprint problems and can enable installed collections
+    * Flex Objects lists: a Filter button built from the collection's fields, filter chips, a Columns button, one-click toggles, bulk delete and bulk edit of ticked rows, and export as CSV, JSON or YAML of what the list shows
+    * Relation fields use a picker that searches the related collection, with chips you can drag to reorder; a related item that no longer exists shows as "Deleted item". An item lists what points at it in panels under its editor, with an Add button that links the new item to it
+    * The account editor picks groups with the relation picker when Flex Objects 2.0 is installed
+    * Deleting an item first lists everything else the delete changes, and a blocked delete shows which items block it, with links
+    * Collection builder for super admins: create a collection and edit its fields without YAML, with a review of the changes before anything is written
+    * Trash page for collections with a trash: search, restore a batch or one item, delete permanently, empty the trash, and Undo after a delete
+    * Files can be uploaded on a create screen before the first save
+    * Most of these need Flex Objects 2.0.0
+2. [](#improved)
+    * A Flex Objects list keeps its page, sort, search and filters in the address, so Back and shared links return to the same view
+    * Nested detail rows show the way the Users list does, and empty collections and searches offer a next step
+3. [](#bugfix)
+    * Add Folder: the Ordering toggle no longer snaps back to None, and the success message names the folder [#239](https://github.com/getgrav/grav-plugin-admin2/issues/239)
+    * A collection that doesn't exist or isn't enabled shows a not found message instead of a blank page
+    * Sidebar counts update after adding or deleting items
+    * Date columns show the stored day in timezones west of UTC, and yes/no columns read `0` as off
+    * Lists no longer show a slow answer to an older search over a newer one, and an invalid sort or page in the address falls back cleanly
+    * Uploads on create screens: previews, removed files, renamed files and Create & Add Another all behave
+    * Ticking a row no longer moves the table under the cursor
+    * Export shows only when the collection allows it, and the Columns button offers only columns your account may see
+    * The audit log diff labels its collapsed lines in the admin language
+
 # v2.2.31
 ## 12/10/2026
 

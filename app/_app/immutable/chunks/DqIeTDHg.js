@@ -1,0 +1,1 @@
+import{Ii as e,Qr as t,di as n,ui as r}from"./3p2r9n7l.js";function i(i,a){var o=n(),s=e(o);t(s,()=>a.children),r(i,o)}export{i as t};
