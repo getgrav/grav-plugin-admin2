@@ -1484,6 +1484,31 @@ ICU:
         ERROR: Error
         WARNING: Warning
         INFO: Note
+      RELATIONS:
+        SEARCH_PLACEHOLDER: Type to search...
+        SHOW_CHOICES: Show choices
+        NONE: None
+        NO_MATCHES: No matches
+        ALL_CHOSEN: Everything is already chosen
+        SHOWING_FIRST: Showing {shown} of {total}, type to narrow the list
+        CLEAR: Clear
+        REMOVE: Remove {label}
+        MISSING: 'Not found: {key}'
+        MORE: '{count, plural, one {and # more} other {and # more}}'
+        NO_ACCESS: You can't browse {title}, so this field can't be changed here.
+        ADD_TO: Add to {title}
+        ALSO_DELETES: '{count, plural, one {Also deletes # item in {title}} other {Also deletes # items in {title}}}'
+        CLEARS: '{count, plural, one {Clears {field} on # item in {title}} other {Clears {field} on # items in {title}}}'
+        BLOCKED_TITLE: Can't delete {label}
+        BLOCKED_MESSAGE: Other items still point to it. Change or remove them first.
+        BLOCKED_BATCH_MESSAGE: Other items still point to them. Change or remove those first.
+        BLOCKED_BATCH_TITLE: '{count, plural, one {# item can''t be deleted} other {# items can''t be deleted}}'
+        BLOCKER: '{count, plural, one {{title}: # item} other {{title}: # items}}'
+        SHOW_WHY: Show why
+        TOO_LARGE: '{count, plural, one {This delete would change # item, more than can be done at once.} other {This delete would change # items, more than can be done at once.}}'
+        TOO_LARGE_PLAIN: This delete would change more items than can be done at once.
+        FORBIDDEN_MESSAGE: Deleting it also changes items in other collections, and you don't have permission for all of them.
+        FORBIDDEN_DIRECTORY: '{action, select, delete {Delete items in {title}} other {Change items in {title}}}'
     FORGOT:
       UNABLE_TO_CONNECT_TO_SERVER: Unable to connect to server.
       FORGOT_PASSWORD_GRAV_ADMIN: Forgot password — Grav Admin

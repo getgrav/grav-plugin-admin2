@@ -10,6 +10,10 @@
     * Export in a Flex Objects list offers CSV, JSON and YAML and downloads what the list shows: the same search, filters and sort, or only the ticked rows. Needs Flex Objects 2.0.0
     * File fields on a Flex Objects create screen upload before the first save, and the files move to the new item when it's created. Needs Flex Objects 2.0.0
     * The Columns button in a Flex Objects list can show any field of the collection that holds a plain value, not only its list columns and not only fields that can be filtered. Files, editors, lists and passwords are left out. Needs Flex Objects 2.0.0
+    * Relation fields use a picker that searches the related collection by name. Several picks show as chips you can drag, or move with Alt and the arrow keys, and related items that no longer exist are flagged. Searching needs Flex Objects 2.0.0; a relation field with a fixed list of choices, such as a user's groups, works without it
+    * An item that other collections point to lists those items in panels under its editor, with an Add button that starts a new item already linked to it. Needs Flex Objects 2.0.0
+    * The Filter button in a Flex Objects list can filter by a relation field, picking the related items by name. Needs Flex Objects 2.0.0
+    * Deleting a Flex Objects item first lists what else the delete changes. A delete that other items block shows which items they are, with links, and a bulk delete offers Show why for the items it couldn't delete. Needs Flex Objects 2.0.0
 2. [](#improved)
     * A Flex Objects list keeps its page, page size, sort, search and filters in the address, so Back returns to the same view and the link can be shared
     * Flex Objects lists show nested detail rows (`admin.list.detail`) the way the Users list does
