@@ -1409,8 +1409,455 @@ ICU:
       NEW:
         TITLE: New {type}
         OBJECT_CREATED: Object created
+        MEDIA_NOT_MOVED: '{count, plural, one {The file couldn''t be moved to the new item and was kept in the draft: {files}} other {The files couldn''t be moved to the new item and were kept in the draft: {files}}}'
         BACK_TO_LIST: Back to List
         CREATE: Create
+        FAILED_TO_LOAD_BLUEPRINT: Failed to load the blueprint for “{type}”.
+      PER_PAGE: Items per page
+      TOGGLE_FIELD: Switch {field}
+      TOGGLE_FAILED: "{field} could not be changed"
+      OVERVIEW:
+        TITLE: Collections
+        COUNT: '{count, plural, =0 {No collections} one {# collection} other {# collections}}'
+        UPDATED: Updated {when}
+        FAILED_TO_LOAD: Failed to load collections
+        EMPTY_TITLE: No collections yet
+        EMPTY_ENABLE: Switch on one of the available collections below to start adding items.
+        EMPTY_CREATE: "Create one with `bin/plugin flex-objects new <type>`, or drop a blueprint into user/blueprints/flex-objects/."
+        AVAILABLE: Available
+        AVAILABLE_HELP: Installed blueprints that aren't switched on yet.
+        ENABLE: Enable
+        ENABLING: Enabling...
+        ENABLE_TITLE: Enable {title}?
+        ENABLE_CONFIRM: "{title} is added to the Flex Objects settings and its permissions become available. You can switch it off again in the Flex Objects plugin settings."
+        ENABLED: "{title} is enabled"
+        ENABLE_FAILED: The collection could not be enabled
+      NOT_FOUND:
+        TITLE: Collection not found
+        MESSAGE: There is no enabled collection called “{type}”. It may have been switched off or renamed.
+        ALL_COLLECTIONS: All collections
+      EMPTY:
+        TITLE: No {title} yet
+        ADD_FIRST: Add the first one
+        NO_MATCH_TITLE: Nothing matches
+        NO_MATCH_MESSAGE: No items match the search and filters in use.
+      FILTER:
+        TITLE: Filter by
+        ANY: Any
+        FROM: From
+        TO: To
+        CONTAINS: Contains
+        CONTAINS_VALUE: contains “{value}”
+        RANGE: '{from} to {to}'
+        AT_LEAST: from {value}
+        AT_MOST: up to {value}
+        NO_OPTIONS: No options to filter by
+        CLEAR_ALL: Clear all
+        CLEAR_FILTERS: Clear filters
+        EDIT_FILTER: Change the {field} filter
+        REMOVE_FILTER: Remove the {field} filter
+      COLUMNS:
+        BUTTON: Columns
+        TITLE: Show columns
+        RESET: Reset
+        MOVE_UP: Move {column} up
+        MOVE_DOWN: Move {column} down
+      BULK:
+        TOOLBAR: Selected items
+        SELECTED: '{count, plural, one {# selected} other {# selected}}'
+        CLEAR_SELECTION: Clear selection
+        SELECT_PAGE: Select all on this page
+        SELECT_ROW: Select item
+        SET: Set
+        DELETE_TITLE: '{count, plural, one {Delete # item?} other {Delete # items?}}'
+        DELETE_CONFIRM: '{count, plural, one {The selected item will be deleted.} other {The # selected items will be deleted.}} This cannot be undone.'
+        DELETED: '{count, plural, one {# item deleted} other {# items deleted}}'
+        UPDATED: '{count, plural, one {{field} set to {value} for # item} other {{field} set to {value} for # items}}'
+        PARTIAL: '{ok} done, {failed} failed'
+      EXPORT_MENU:
+        CURRENT_VIEW: Exports the items in the current view
+        SELECTED: '{count, plural, one {Exports the selected item} other {Exports the # selected items}}'
+        AS: Download as {format}
+      DOCTOR:
+        SUMMARY: 'Blueprint check: {errors, plural, one {# error} other {# errors}}, {warnings, plural, one {# warning} other {# warnings}}'
+        SHOW: Show
+        ERROR: Error
+        WARNING: Warning
+        INFO: Note
+      RELATIONS:
+        SEARCH_PLACEHOLDER: Type to search...
+        SHOW_CHOICES: Show choices
+        NONE: None
+        NO_MATCHES: No matches
+        ALL_CHOSEN: Everything is already chosen
+        SHOWING_FIRST: Showing {shown} of {total}, type to narrow the list
+        CLEAR: Clear
+        REMOVE: Remove {label}
+        MISSING: 'Not found: {key}'
+        DELETED: Deleted item
+        MORE: '{count, plural, one {and # more} other {and # more}}'
+        NO_ACCESS: You can't browse {title}, so this field can't be changed here.
+        ADD_TO: Add to {title}
+        PANEL_TITLE_FIELD: '{title} ({field})'
+        ALSO_DELETES: '{count, plural, one {Also deletes # item in {title}} other {Also deletes # items in {title}}}'
+        CLEARS: '{count, plural, one {Clears {field} on # item in {title}} other {Clears {field} on # items in {title}}}'
+        BLOCKED_TITLE: Can't delete {label}
+        BLOCKED_MESSAGE: Other items still point to it. Change or remove them first.
+        BLOCKED_BATCH_MESSAGE: Other items still point to them. Change or remove those first.
+        BLOCKED_BATCH_TITLE: '{count, plural, one {# item can''t be deleted} other {# items can''t be deleted}}'
+        BLOCKER: '{count, plural, one {{title}: # item} other {{title}: # items}}'
+        SHOW_WHY: Show why
+        TOO_LARGE: '{count, plural, one {This delete would change # item, more than can be done at once.} other {This delete would change # items, more than can be done at once.}}'
+        TOO_LARGE_PLAIN: This delete would change more items than can be done at once.
+        FORBIDDEN_MESSAGE: Deleting it also changes items in other collections, and you don't have permission for all of them.
+        FORBIDDEN_DIRECTORY: '{action, select, delete {Delete items in {title}} other {Change items in {title}}}'
+      TRASH:
+        TITLE: Trash
+        PAGE_TITLE: 'Trash: {title}'
+        OPEN: '{count, plural, =0 {Open the trash} one {Open the trash, # item} other {Open the trash, # items}}'
+        BACK_TO: Back to {title}
+        KEPT_FOR: '{days, plural, =0 {Deleted items stay here until the trash is emptied.} one {Deleted items stay here for # day.} other {Deleted items stay here for # days.}}'
+        EMPTY_STATE_TITLE: Nothing in the trash
+        OFF_TITLE: This collection has no trash
+        OFF_MESSAGE: 'Items deleted from {title} are removed for good. Add trash: true to its blueprint to keep them in a trash for a while.'
+        OFF_OLD_SERVER: The trash needs Flex Objects 2.0 or newer on the server.
+        FORBIDDEN: You need permission to delete items in {title} to see its trash.
+        LOAD_FAILED: Failed to load the trash
+        DETAIL_FAILED: Failed to load this item
+        SEARCH: Search the trash
+        NO_MATCH: 'Nothing in the trash matches “{search}”.'
+        COL_ITEM: Item
+        COL_DELETED: Deleted
+        COL_BY: Deleted by
+        COL_BATCH: Deleted with
+        WITH_OTHERS: '{count, plural, one {# other item} other {# other items}}'
+        WITH_ROOT: '{label}'
+        ROW_ACTIONS: Actions for {label}
+        VIEW: View details
+        RESTORE: Restore
+        RESTORE_ALL: '{count, plural, one {Restore} other {Restore all #}}'
+        RESTORE_ENTRY: Restore only this item
+        DELETE_PERMANENTLY: Delete permanently
+        EMPTY_TRASH: Empty trash
+        DELETED_BY: Deleted {when} by {user}
+        DELETED_WHEN: Deleted {when}
+        DELETED_ALONG: Deleted along with {label} ({title})
+        KEPT: Kept
+        KEPT_UNTIL: Kept until {date}
+        KEPT_FOREVER: Kept until the trash is emptied
+        FILES: Files
+        WITH_FILES: Its files are kept too
+        THIS_ITEM: This item
+        IN_TRASH_WITH_BATCH: '{key} is in the trash too, and comes back with this batch.'
+        BRINGS_BACK: '{count, plural, one {Restoring brings back # item} other {Restoring brings back # items}}'
+        HIDDEN: '{count, plural, one {and # item in a collection you can''t see} other {and # items in collections you can''t see}}'
+        RELINKS: References put back
+        RELINKS_HELP: The delete cleared these references. Restoring puts them back where the field is still empty.
+        RELINK_LINE: '{field} gets back {values}'
+        RELINK_GONE: This item is gone, so nothing is put back here.
+        LOST: Can't be brought back
+        LOST_NOTE: '{count, plural, one {# item in {title} was deleted for good, because {title} has no trash.} other {# items in {title} were deleted for good, because {title} has no trash.}}'
+        DATA: Data
+        NO_DATA: No fields to show.
+        RESTORE_TITLE: Restore {label}?
+        RESTORE_MESSAGE: '{count, plural, one {It comes back as it was, with the references it had.} other {These # items were deleted together and come back together, with the references they had.}}'
+        RESTORE_ITEM: '{label} ({title})'
+        RESTORE_ITEMS: '{count, plural, one {# item in {title}} other {# items in {title}}}'
+        RELINK_ITEM: '{count, plural, one {Puts back {field} on # item in {title}} other {Puts back {field} on # items in {title}}}'
+        LOST_ITEM: '{count, plural, one {# item in {title} can''t be brought back} other {# items in {title} can''t be brought back}}'
+        RESTORED_TOAST: Restored {label}
+        RESTORED_WITH_OTHERS: '{count, plural, one {Restored {label} and # other item} other {Restored {label} and # other items}}'
+        RESTORED_COUNT: '{count, plural, one {Restored # item} other {Restored # items}}'
+        OPEN_ITEM: Open
+        RESULT_TITLE: Restored
+        RESULT_MESSAGE: Everything below is back.
+        RESULT_MESSAGE_WARN: The items are back, but some references couldn't be put back as they were.
+        RESULT_RESTORED: '{count, plural, one {# item restored} other {# items restored}}'
+        RESULT_RELINKED: '{count, plural, one {# reference put back} other {# references put back}}'
+        RESULT_SKIPPED: '{count, plural, one {# reference left as it is} other {# references left as they are}}'
+        RESULT_DANGLING: '{count, plural, one {# item points at items that aren''t there} other {# items point at items that aren''t there}}'
+        RESULT_LOST: Not brought back
+        FIELD_IN: '{field} in {title}'
+        SKIPPED_REASON: '{reason, select, changed {it holds another value now} missing {the item is gone} forbidden {you may not change items there} other {saving it failed}}'
+        DANGLING_LINE: '{field}: {keys}'
+        CONFLICT_TITLE: Can't restore yet
+        CONFLICT_MESSAGE: '{count, plural, one {An item with the same key exists again. Delete or rename it first, then restore.} other {# items with the same keys exist again. Delete or rename them first, then restore.}}'
+        CONFLICT_LIVE: In the way
+        DANGLING_TITLE: Can't restore this item on its own
+        DANGLING_MESSAGE: It belongs to items that aren't there any more. Restore the whole batch instead.
+        DANGLING_MISSING: Missing
+        RESTORE_BATCH_INSTEAD: Restore the whole batch
+        CANT_RESTORE: Can't restore
+        UNAVAILABLE_MESSAGE: 'Some of these items belong to collections that aren''t available now: {titles}.'
+        FORBIDDEN_TITLE: You don't have permission
+        FORBIDDEN_RESTORE: 'Restoring needs permission to create items in: {titles}.'
+        FORBIDDEN_PURGE: 'Deleting these items permanently needs permission to delete items in: {titles}.'
+        FAILED_TITLE: Restoring stopped partway
+        FAILED_MESSAGE: '{count, plural, =0 {Nothing was restored.} one {# item was restored before it stopped.} other {# items were restored before it stopped.}} The rest is still in the trash, and restoring again finishes the job.'
+        RETRY: Restore again
+        NOTHING_CHANGED: Nothing was changed.
+        MIGRATING: This collection is being moved to another storage. Try again in a moment.
+        GONE: This item isn't in the trash any more.
+        RESTORE_FAILED: Failed to restore
+        PURGE_FAILED: Failed to delete permanently
+        PERMANENT_TITLE: Delete {label} permanently?
+        PERMANENT_BULK_TITLE: '{count, plural, one {Delete # item permanently?} other {Delete # items permanently?}}'
+        PERMANENT_MESSAGE: This skips the trash, so it can't be undone.
+        PURGE_MESSAGE: '{count, plural, =0 {It is deleted for good. This can''t be undone.} one {It and the item deleted with it are deleted for good. This can''t be undone.} other {It and the # items deleted with it are deleted for good. This can''t be undone.}}'
+        PURGED: '{count, plural, one {Deleted # item permanently} other {Deleted # items permanently}}'
+        EMPTY_TITLE: Empty the trash of {title}?
+        EMPTY_MESSAGE: '{count, plural, one {# item is deleted for good. This can''t be undone.} other {# items are deleted for good. This can''t be undone.}}'
+        MOVE_TO_TRASH: Move to trash
+        MOVE_TITLE: Move {label} to the trash?
+        MOVE_MESSAGE: '{days, plural, =0 {You can restore it from the trash until the trash is emptied.} one {You can restore it from the trash for # day.} other {You can restore it from the trash for # days.}}'
+        MOVE_BULK_TITLE: '{count, plural, one {Move # item to the trash?} other {Move # items to the trash?}}'
+        MOVE_BULK_MESSAGE: '{days, plural, =0 {Items in the trash can be restored until the trash is emptied.} one {Items in the trash can be restored for # day.} other {Items in the trash can be restored for # days.}}'
+        CASCADES_TOO: Items deleted along with them move to the trash too.
+        ALSO_TRASHES: '{count, plural, one {Also moves # item in {title} to the trash} other {Also moves # items in {title} to the trash}}'
+        ALSO_DELETES_FOREVER: '{count, plural, one {Also deletes # item in {title} for good ({title} has no trash)} other {Also deletes # items in {title} for good ({title} has no trash)}}'
+        MOVED: Moved {label} to the trash
+        MOVED_BULK: '{count, plural, one {Moved # item to the trash} other {Moved # items to the trash}}'
+        UNDO: Undo
+      BUILDER:
+        NEW_COLLECTION: New collection
+        NEW_TITLE: New collection
+        NEW_SUBTITLE: Set up the collection, add its fields, then review and create it
+        EDIT_SUBTITLE: Fields and collection settings
+        EDIT_FIELDS: Edit fields
+        EDIT_FIELDS_FOR: Edit the fields of {title}
+        REFUSED_TOOLTIP: "Can't be edited here: {reason}"
+        EMPTY_OVERVIEW: Create your first collection with New collection, or drop a blueprint into user/blueprints/flex-objects/.
+        BACK: Back
+        OPEN_COLLECTION: Open collection
+        KEEP_EDITING: Keep editing fields
+        LOAD_FAILED: Failed to load the collection builder
+        UNAVAILABLE: The collection builder isn't available
+        UNAVAILABLE_OLD: It needs Flex Objects 2.0 or newer on the server.
+        UNAVAILABLE_FORBIDDEN: Only super admins who may change plugin settings can build collections.
+        NOT_FOUND: There is no collection called “{type}”.
+        READONLY_TITLE: This collection can't be edited here
+        READONLY_YAML: Blueprint file
+        REASON:
+          BUILTIN: Accounts, groups and pages have their own screens.
+          NOT_USER_BLUEPRINT: Its blueprint belongs to a plugin, a theme or Grav itself. The builder only edits blueprints in user/blueprints/flex-objects/.
+          FULL_FORM: Its blueprint uses the full form (a config block or @ directives), so it is edited in the YAML file.
+          LAYOUT: Its form uses tabs, sections, columns or dotted field names, so it is edited in the YAML file.
+          UNREADABLE: Its blueprint file can't be read or isn't valid YAML.
+          OTHER: The builder can't edit this blueprint.
+        NOTE_DISABLED: This collection isn't enabled yet, so it has no list or sidebar entry. Enable it on
+        NOTE_CONFIG_OVERRIDE: user/config/flex/{type}.yaml overrides settings of this collection. The builder doesn't change that file.
+        SETTINGS: Collection settings
+        TITLE: Title
+        TITLE_PLACEHOLDER: Books
+        ICON_KEPT: The icon is kept as written in the YAML file.
+        TYPE: Type
+        TYPE_PLACEHOLDER: books
+        TYPE_HELP: Used in addresses and file names. Lower case letters, numbers and dashes, starting with a letter. It can't be changed later.
+        TYPE_INVALID: Use 2 to 48 lower case letters, numbers and dashes, starting with a letter.
+        EXISTS: A collection called “{type}” already exists. Pick another type.
+        DESCRIPTION: Description
+        LABEL: Item label
+        LABEL_HELP: How an item is named in lists, pickers and page titles. Insert fields to build it.
+        INSERT_FIELD: Insert field
+        EXPORT: Export
+        EXPORT_HELP: Offer CSV, JSON and YAML downloads of the list.
+        TRASH: Trash
+        TRASH_HELP: Deleted items go to the trash first and can be restored from there.
+        TRASH_DAYS: '{days, plural, =0 {kept until the trash is emptied} one {day in the trash} other {days in the trash}}'
+        TRASH_DAYS_HELP: 0 keeps deleted items until the trash is emptied.
+        STORAGE: Storage
+        STORAGE_FILES: Files
+        STORAGE_DATABASE: Database
+        STORAGE_NEW_HELP: Where items are kept. It can be moved later from the command line.
+        STORAGE_ONLY: Items are kept in {storage}.
+        STORAGE_CURRENT: Items are kept in {storage}.
+        STORAGE_MOVE: 'To move them, run:'
+        COPY: Copy
+        KEPT: Kept as written in the YAML file
+        FIELDS: Fields
+        FIELD_COUNT: '{count, plural, =0 {No fields yet} one {# field} other {# fields}}'
+        ADD_FIELD: Add field
+        ADD_FIRST_FIELD: Add the first field
+        EMPTY_TITLE: No fields yet
+        EMPTY_MESSAGE: Each field becomes an input on the item form. Pick its kind of value, give it a label, and choose how it shows in the list.
+        REORDER: Move {name}
+        REORDER_HINT: Drag to move, or press Alt with the up and down arrows
+        REORDER_HELP: Drag a row by its handle to move it, or focus the handle and press Alt with the up and down arrows.
+        FIELD_ACTIONS: Actions for {name}
+        VIEW: View
+        MOVE_UP: Move up
+        MOVE_DOWN: Move down
+        DUPLICATE: Duplicate
+        REMOVE: Remove
+        REMOVED: Removed {name}
+        REMOVED_SAVED: Values already stored in items stay there.
+        LOCKED_ROW: '{type}, edit it in the YAML file'
+        STATUS_NEW: New
+        STATUS_CHANGED: Changed
+        THIS_COLLECTION: '{title} (this collection)'
+        CHIP:
+          REQUIRED: Required
+          LINK: Link
+          LINK_TITLE: A list column that opens the item
+          COLUMN: Column
+          COLUMN_TITLE: A list column
+          SEARCH: Search
+          SEARCH_TITLE: The list's search box looks in this field
+          FILTER: Filter
+          NO_FILTER_TITLE: Not offered in the list's Filter menu
+          INDEX: Index
+          INDEX_TITLE: Kept in the collection index
+          MULTIPLE: Several
+          RELATION: → {title}
+        CHOOSER:
+          TITLE: Add a field
+          HELP: What kind of value does the field hold?
+        TYPES:
+          TEXT: Text
+          TEXT_HELP: A single line, such as a name or a title.
+          TEXTAREA: Long text
+          TEXTAREA_HELP: Several lines of plain text.
+          MARKDOWN: Markdown
+          MARKDOWN_HELP: Formatted text with the Markdown editor.
+          EMAIL: Email
+          EMAIL_HELP: An email address, checked when saved.
+          URL: Web address
+          URL_HELP: A link to a page or a site.
+          TEL: Phone
+          TEL_HELP: A phone number.
+          NUMBER: Number
+          NUMBER_HELP: A whole or decimal number.
+          TOGGLE: Yes or no
+          TOGGLE_HELP: A switch that is on or off.
+          SELECT: Dropdown
+          SELECT_HELP: One choice from a list you set.
+          RADIO: Choice buttons
+          RADIO_HELP: One choice from a short list, all shown at once.
+          DATE: Date
+          DATE_HELP: A day, picked from a calendar.
+          DATETIME: Date and time
+          DATETIME_HELP: A day and a time of day.
+          COLOR: Color
+          COLOR_HELP: A color, picked or typed.
+          SELECTIZE: Tags
+          SELECTIZE_HELP: Any number of short words or phrases.
+          RELATION: Relation
+          RELATION_HELP: Points at one or more items in another collection.
+          FILE: File
+          FILE_HELP: Uploaded files or images, kept with the item.
+        SHEET:
+          ADD_TITLE: New {type} field
+          EDIT_TITLE: Edit {name}
+          LOCKED_TITLE: '{name} (locked)'
+          LOCKED_EXPLAIN: This field's type ({type}) isn't one the builder edits. It is kept exactly as written. You can move or remove it here, or edit it in the YAML file.
+          TYPE: Kind of value
+          TYPE_CHANGED: Values already stored in items aren't converted to the new kind.
+          LABEL: Label
+          NAME: Name
+          NAME_HELP: The key each item stores the value under. Lower case letters, numbers and _.
+          NAME_FIXED: The name can't change once saved, because stored values stay under it. To rename, remove this field and add a new one.
+          REQUIRED: Required
+          REQUIRED_HELP: An item can't be saved without a value.
+          DEFAULT: Default value
+          DEFAULT_NONE: No default
+          DEFAULT_ON: 'On'
+          DEFAULT_OFF: 'Off'
+          PLACEHOLDER: Placeholder
+          HELP: Help text
+          HELP_HELP: Shown with the field on the item form.
+          OPTIONS: Options
+          OPTIONS_HELP: Press Alt with the up and down arrows in an option to move it.
+          ADD_OPTION: Add option
+          OPTION_LABEL: Label
+          OPTION_VALUE: Stored value
+          REMOVE_OPTION: Remove option {label}
+          RELATION: Relation
+          RELATION_TO: Points at
+          RELATION_PICK: Choose a collection
+          MULTIPLE: Several items
+          MULTIPLE_HELP: Hold a list of items instead of one.
+          ON_DELETE: When the item it points at is deleted
+          ON_DELETE_FOR: When an item in {title} is deleted
+          ADVANCED: Advanced
+          INVERSE_HIDE: Hide the reverse list
+          INVERSE_HIDE_HELP: Items in {title} don't list the items here that point at them.
+          INVERSE: Reverse list name
+          INVERSE_DEFAULT: Name of this collection
+          INVERSE_HELP: The name the other collection uses for its list of items here. Change it when two fields point at the same collection.
+          HINTS: In the list
+          OTHER_SETTINGS: Other settings, kept as they are
+          OTHER_SETTINGS_HELP: The builder doesn't edit these. They are written back exactly as read.
+          FIX_FIRST: '{count, plural, one {Fix # problem first} other {Fix # problems first}}'
+        HINT:
+          LIST: Show in the list
+          LIST_OFF: 'Off'
+          LIST_COLUMN: Column
+          LIST_LINK: Link
+          LIST_HELP: A column shows the value in the collection list. Link also opens the item when clicked.
+          SEARCH: Searchable
+          SEARCH_HELP: The list's search box looks in this field.
+          SEARCH_RELATION_HELP: The list's search box matches the keys this field stores.
+          FILTER: Filterable
+          FILTER_HELP: The list's Filter button offers this field.
+          INDEX: Indexed
+          INDEX_HELP: Values are kept in the collection index, so filtering and sorting by this field stay fast with many items.
+        ON_DELETE:
+          RESTRICT: Restrict
+          RESTRICT_HELP: It can't be deleted while items here point at it.
+          NULLIFY: Clear the reference
+          NULLIFY_HELP: Items here stay and lose the link to the deleted item.
+          CASCADE: Delete these too
+          CASCADE_HELP: Items here that point at it are deleted with it.
+        PROBLEM:
+          NAME_EMPTY: Enter a name.
+          NAME_INVALID: Start with a letter or _, then use lower case letters, numbers or _ (64 at most).
+          NAME_RESERVED: '{name} is used by every item. Pick another name.'
+          NAME_TAKEN: Another field is already called {name}.
+          OPTIONS_EMPTY: Add at least one option.
+          OPTION_NO_VALUE: Every option needs a stored value.
+          OPTION_TWICE: The value {value} is used twice.
+          DEFAULT_NOT_OPTION: The default must be one of the options.
+          RELATION_NO_TARGET: Choose the collection this field points at.
+          RELATION_REQUIRED_NULLIFY: A required field can't be cleared when its item is deleted. Choose Restrict or Delete these too.
+          RELATION_INVERSE_INVALID: Use lower case letters, numbers, dots, dashes and _.
+        REVIEW:
+          BUTTON: Review changes
+          TITLE: Review changes to {title}
+          NEW_TITLE: Create {title}
+          CHECKING: Checking the blueprint...
+          PREVIEW_FAILED: The changes could not be checked.
+          ERRORS: '{count, plural, one {# problem to fix before saving} other {# problems to fix before saving}}'
+          WARNINGS: '{count, plural, one {# thing to check} other {# things to check}}'
+          NOTES: '{count, plural, one {# note} other {# notes}}'
+          UNCHANGED: The file stays the same.
+          ENABLE_NOW: Enable it now
+          ENABLE_NOW_HELP: Adds it to the sidebar and the Flex Objects settings, so you can add items right away.
+          BLOCKED: Fix the problems above to save.
+          BACK: Keep editing
+          CREATE: Create collection
+          CREATING: Creating...
+        WARN:
+          FIELD_REMOVED: '{field} is removed from the form. Values already stored in items stay there.'
+          TYPE_CHANGED: '{field} changes its kind of value. Values already stored aren''t converted.'
+          COMMENTS: The file has comments. Saving rewrites it without them; the backup keeps them.
+          LABEL_FIELD: 'The item label names {field}, which isn''t a field of this collection.'
+          QUERY_VALUES: 'Changing which fields are listed, searched, filtered or indexed rebuilds the stored query values of {type}. For a large collection, finish it by running bin/plugin flex-objects db reindex {type}.'
+        CONFLICT:
+          TITLE: The blueprint file changed
+          MESSAGE: '{path} changed since you opened it, so nothing was saved. Your changes are still here: copy them as YAML, or reload the file and start again from it.'
+          COPY_YAML: Copy my YAML
+          RELOAD: Reload the file
+          RELOAD_CONFIRM: Your changes here are lost.
+          RELOAD_YES: Discard and reload
+        SAVED: The fields of {title} are saved
+        SAVE_FAILED: The blueprint could not be saved
+        RELOADED: Reloaded the blueprint file
+        CREATED: '{title} is created'
+        CREATED_TITLE: '{title} is ready'
+        CREATED_ENABLED: It is enabled and in the sidebar. Add the first item, or keep adjusting its fields.
+        CREATED_DISABLED: It isn't enabled yet. Enable it on the Collections page when you're ready.
+    LINE_DIFF:
+      UNCHANGED: '{count, plural, one {# unchanged line} other {# unchanged lines}}'
     FORGOT:
       UNABLE_TO_CONNECT_TO_SERVER: Unable to connect to server.
       FORGOT_PASSWORD_GRAV_ADMIN: Forgot password — Grav Admin

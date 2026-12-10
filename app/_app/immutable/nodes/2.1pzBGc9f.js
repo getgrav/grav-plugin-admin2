@@ -1,1 +1,0 @@
-import{n as e}from"../chunks/XKyaHtl9.js";import{t}from"../chunks/BhaDrB1c.js";var n=e({ssr:()=>!1});export{t as component,n as universal};

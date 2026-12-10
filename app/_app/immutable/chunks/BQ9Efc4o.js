@@ -1,0 +1,1 @@
+function e(e=Date.now){let t=new Map;return{get(n,r,i){let a=t.get(n);if(a&&e()-a.at<i)return a.promise;let o={at:e(),promise:r()};return t.set(n,o),o.promise.catch(()=>{t.get(n)===o&&t.delete(n)}),o.promise},clear(){t.clear()}}}export{e as t};
