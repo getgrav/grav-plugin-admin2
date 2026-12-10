@@ -1482,6 +1482,7 @@ ICU:
         SHOW: Show
         ERROR: Error
         WARNING: Warning
+        INFO: Note
     FORGOT:
       UNABLE_TO_CONNECT_TO_SERVER: Unable to connect to server.
       FORGOT_PASSWORD_GRAV_ADMIN: Forgot password — Grav Admin
