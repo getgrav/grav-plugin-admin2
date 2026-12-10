@@ -1411,7 +1411,7 @@ ICU:
         OBJECT_CREATED: Object created
         BACK_TO_LIST: Back to List
         CREATE: Create
-        FAILED_TO_LOAD_BLUEPRINT: "Failed to load the blueprint for '{type}'."
+        FAILED_TO_LOAD_BLUEPRINT: Failed to load the blueprint for “{type}”.
       PER_PAGE: Items per page
       TOGGLE_FIELD: Switch {field}
       TOGGLE_FAILED: "{field} could not be changed"
@@ -1433,7 +1433,7 @@ ICU:
         ENABLE_FAILED: The collection could not be enabled
       NOT_FOUND:
         TITLE: Collection not found
-        MESSAGE: "There is no enabled collection called '{type}'. It may have been switched off or renamed."
+        MESSAGE: There is no enabled collection called “{type}”. It may have been switched off or renamed.
         ALL_COLLECTIONS: All collections
       EMPTY:
         TITLE: No {title} yet
@@ -1469,7 +1469,7 @@ ICU:
         SELECT_ROW: Select item
         SET: Set
         DELETE_TITLE: '{count, plural, one {Delete # item?} other {Delete # items?}}'
-        DELETE_CONFIRM: '{count, plural, one {The selected item is deleted.} other {The # selected items are deleted.}} This cannot be undone.'
+        DELETE_CONFIRM: '{count, plural, one {The selected item will be deleted.} other {The # selected items will be deleted.}} This cannot be undone.'
         DELETED: '{count, plural, one {# item deleted} other {# items deleted}}'
         UPDATED: '{count, plural, one {{field} set to {value} for # item} other {{field} set to {value} for # items}}'
         PARTIAL: '{ok} done, {failed} failed'
