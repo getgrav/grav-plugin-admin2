@@ -1,5 +1,5 @@
 # v2.2.31
-## 12/09/2026
+## 12/10/2026
 
 1. [](#bugfix)
     * Links in Flex Objects list columns open only for web addresses (http or https); any other value shows as text
