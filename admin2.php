@@ -357,14 +357,21 @@ class Admin2Plugin extends Plugin
             return;
         }
 
-        // Core collapses doubled slashes when it matches the route, so `//admin`
-        // lands here too, but the browser keeps the raw path. The SPA router then
-        // sees a path outside its base and reloads the page forever (#177). Send
-        // the browser to the clean URL instead.
+        // Core matches the route after collapsing doubled slashes (`//admin`,
+        // #177) and after stripping a language prefix (`/en/admin`, #237), so
+        // those requests land here too, but the browser keeps the raw path. The
+        // SPA router then sees a path outside its base and reloads the page
+        // forever. Send the browser to the address the SPA expects instead,
+        // keeping the rest of the path and the query string.
         $requested = (string) $this->grav['uri']->uri(false);
         [$path, $query] = array_pad(explode('?', $requested, 2), 2, null);
-        if (str_contains($path, '//')) {
-            $this->grav->redirect(Uri::cleanPath($path) . ($query !== null ? '?' . $query : ''));
+        $clean = Uri::cleanPath($path);
+        if ($clean !== $this->base && !str_starts_with($clean, $this->base . '/')) {
+            $at = strpos($clean . '/', $this->base . '/');
+            $clean = $at === false ? $this->base : substr($clean, $at);
+        }
+        if ($clean !== $path) {
+            $this->grav->redirect($clean . ($query !== null ? '?' . $query : ''));
         }
 
         $this->enable([
