@@ -1409,6 +1409,7 @@ ICU:
       NEW:
         TITLE: New {type}
         OBJECT_CREATED: Object created
+        MEDIA_NOT_MOVED: '{count, plural, one {The file couldn''t be moved to the new item and was kept in the draft: {files}} other {The files couldn''t be moved to the new item and were kept in the draft: {files}}}'
         BACK_TO_LIST: Back to List
         CREATE: Create
         FAILED_TO_LOAD_BLUEPRINT: Failed to load the blueprint for “{type}”.

@@ -32,6 +32,8 @@
     * A Flex Objects list with an invalid `sort` in the address keeps the collection's own sort order
     * The address of a Flex Objects list follows every change of search, filter, sort and page, including a change back to the address the page was opened with
     * A Flex Objects collection's sidebar count also refreshes right after you create an item. Needs Flex Objects 2.0.0 for the live count
+    * The Flex Objects Columns button offers only columns your account may show, and one column the server leaves out is hidden on its own instead of hiding every extra column. Needs Flex Objects 2.0.0
+    * If files uploaded on a Flex Objects create screen can't be moved to the new item, a warning names them and they stay in the draft. Needs Flex Objects 2.0.0
 
 # v2.2.30
 ## 12/09/2026
