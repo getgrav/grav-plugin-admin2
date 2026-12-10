@@ -1411,6 +1411,77 @@ ICU:
         OBJECT_CREATED: Object created
         BACK_TO_LIST: Back to List
         CREATE: Create
+        FAILED_TO_LOAD_BLUEPRINT: "Failed to load the blueprint for '{type}'."
+      PER_PAGE: Items per page
+      TOGGLE_FIELD: Switch {field}
+      TOGGLE_FAILED: "{field} could not be changed"
+      OVERVIEW:
+        TITLE: Collections
+        COUNT: '{count, plural, =0 {No collections} one {# collection} other {# collections}}'
+        UPDATED: Updated {when}
+        FAILED_TO_LOAD: Failed to load collections
+        EMPTY_TITLE: No collections yet
+        EMPTY_ENABLE: Switch on one of the available collections below to start adding items.
+        EMPTY_CREATE: "Create one with `bin/plugin flex-objects new <type>`, or drop a blueprint into user/blueprints/flex-objects/."
+        AVAILABLE: Available
+        AVAILABLE_HELP: Installed blueprints that aren't switched on yet.
+        ENABLE: Enable
+        ENABLING: Enabling...
+        ENABLE_TITLE: Enable {title}?
+        ENABLE_CONFIRM: "{title} is added to the Flex Objects settings and its permissions become available. You can switch it off again in the Flex Objects plugin settings."
+        ENABLED: "{title} is enabled"
+        ENABLE_FAILED: The collection could not be enabled
+      NOT_FOUND:
+        TITLE: Collection not found
+        MESSAGE: "There is no enabled collection called '{type}'. It may have been switched off or renamed."
+        ALL_COLLECTIONS: All collections
+      EMPTY:
+        TITLE: No {title} yet
+        ADD_FIRST: Add the first one
+        NO_MATCH_TITLE: Nothing matches
+        NO_MATCH_MESSAGE: No items match the search and filters in use.
+      FILTER:
+        TITLE: Filter by
+        ANY: Any
+        FROM: From
+        TO: To
+        CONTAINS: Contains
+        CONTAINS_VALUE: contains “{value}”
+        RANGE: '{from} to {to}'
+        AT_LEAST: from {value}
+        AT_MOST: up to {value}
+        NO_OPTIONS: No options to filter by
+        CLEAR_ALL: Clear all
+        CLEAR_FILTERS: Clear filters
+        EDIT_FILTER: Change the {field} filter
+        REMOVE_FILTER: Remove the {field} filter
+      COLUMNS:
+        BUTTON: Columns
+        TITLE: Show columns
+        RESET: Reset
+        MOVE_UP: Move {column} up
+        MOVE_DOWN: Move {column} down
+      BULK:
+        TOOLBAR: Selected items
+        SELECTED: '{count, plural, one {# selected} other {# selected}}'
+        CLEAR_SELECTION: Clear selection
+        SELECT_PAGE: Select all on this page
+        SELECT_ROW: Select item
+        SET: Set
+        DELETE_TITLE: '{count, plural, one {Delete # item?} other {Delete # items?}}'
+        DELETE_CONFIRM: '{count, plural, one {The selected item is deleted.} other {The # selected items are deleted.}} This cannot be undone.'
+        DELETED: '{count, plural, one {# item deleted} other {# items deleted}}'
+        UPDATED: '{count, plural, one {{field} set to {value} for # item} other {{field} set to {value} for # items}}'
+        PARTIAL: '{ok} done, {failed} failed'
+      EXPORT_MENU:
+        CURRENT_VIEW: Exports the items in the current view
+        SELECTED: '{count, plural, one {Exports the selected item} other {Exports the # selected items}}'
+        AS: Download as {format}
+      DOCTOR:
+        SUMMARY: 'Blueprint check: {errors, plural, one {# error} other {# errors}}, {warnings, plural, one {# warning} other {# warnings}}'
+        SHOW: Show
+        ERROR: Error
+        WARNING: Warning
     FORGOT:
       UNABLE_TO_CONNECT_TO_SERVER: Unable to connect to server.
       FORGOT_PASSWORD_GRAV_ADMIN: Forgot password — Grav Admin
