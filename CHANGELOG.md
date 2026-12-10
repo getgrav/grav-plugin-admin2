@@ -1,3 +1,9 @@
+# v2.2.32
+## 12/10/2026
+
+1. [](#bugfix)
+    * Add Folder: the Ordering toggle no longer snaps back to None, and the success message names the folder [#239](https://github.com/getgrav/grav-plugin-admin2/issues/239)
+
 # v2.2.31
 ## 12/10/2026
 
