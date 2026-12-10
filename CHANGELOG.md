@@ -1,5 +1,5 @@
-# v2.2.31
-## 12/09/2026
+# v2.2.32
+## 12/10/2026
 
 1. [](#new)
     * Flex Objects has a Collections page at `/admin/flex-objects` with a card for each collection showing its item count and when it last changed. Super admins see collections whose blueprint has problems, and can switch on installed collections that aren't enabled yet. Counts, last change, problems and enabling need Flex Objects 2.0.0
@@ -23,7 +23,6 @@
     * Ticking a row in a Flex Objects list no longer pushes the table down: the selection bar takes the place of the search row, so a second click lands on the row you aimed at
     * The Blueprint check box in a Flex Objects list and the badge on the Collections page count only errors and warnings, and a collection with only notes shows no box
     * Date columns in Flex Objects lists show the stored day instead of the day before in timezones west of UTC
-    * A URL column in any Flex Objects list is only a link when its value starts with `http://` or `https://`. Any other stored value, such as one starting with `javascript:`, shows as plain text
     * After Create & Add Another on a Flex Objects create screen, files uploaded for the next item go to that item instead of the one just created. Needs Flex Objects 2.0.0
     * A file uploaded on a Flex Objects create screen to a field with `random_name` or `avoid_overwriting` is stored, shown and removed under the name the server gave it. Needs Flex Objects 2.0.0
     * Flex Objects lists no longer show a slow answer for an earlier search, filter or collection over a newer one, and keep refreshing live after you switch from one collection to another
@@ -34,6 +33,12 @@
     * A Flex Objects collection's sidebar count also refreshes right after you create an item. Needs Flex Objects 2.0.0 for the live count
     * The Flex Objects Columns button offers only columns your account may show, and one column the server leaves out is hidden on its own instead of hiding every extra column. Needs Flex Objects 2.0.0
     * If files uploaded on a Flex Objects create screen can't be moved to the new item, a warning names them and they stay in the draft. Needs Flex Objects 2.0.0
+
+# v2.2.31
+## 12/10/2026
+
+1. [](#bugfix)
+    * Links in Flex Objects list columns open only for web addresses (http or https); any other value shows as text
 
 # v2.2.30
 ## 12/09/2026
