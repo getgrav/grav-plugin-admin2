@@ -1494,6 +1494,7 @@ ICU:
         CLEAR: Clear
         REMOVE: Remove {label}
         MISSING: 'Not found: {key}'
+        DELETED: Deleted item
         MORE: '{count, plural, one {and # more} other {and # more}}'
         NO_ACCESS: You can't browse {title}, so this field can't be changed here.
         ADD_TO: Add to {title}

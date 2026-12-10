@@ -2,47 +2,27 @@
 ## 12/10/2026
 
 1. [](#new)
-    * Flex Objects has a Collections page at `/admin/flex-objects` with a card for each collection showing its item count and when it last changed. Super admins see collections whose blueprint has problems, and can switch on installed collections that aren't enabled yet. Counts, last change, problems and enabling need Flex Objects 2.0.0
-    * Flex Objects lists have a Filter button built from the collection's fields: yes/no, choices, date and number ranges, and text contains. Filters in use show as chips you can change or remove. Needs Flex Objects 2.0.0
-    * Tick rows in a Flex Objects list to delete them together or set a yes/no or choice field on all of them at once. Needs Flex Objects 2.0.0
-    * Toggle columns in a Flex Objects list switch with one click. Needs Flex Objects 2.0.0
-    * A Columns button picks which fields a Flex Objects list shows and in what order, remembered per account in this browser
-    * Export in a Flex Objects list offers CSV, JSON and YAML and downloads what the list shows: the same search, filters and sort, or only the ticked rows. Needs Flex Objects 2.0.0
-    * File fields on a Flex Objects create screen upload before the first save, and the files move to the new item when it's created. Needs Flex Objects 2.0.0
-    * The Columns button in a Flex Objects list can show any field of the collection that holds a plain value, not only its list columns and not only fields that can be filtered. Files, editors, lists and passwords are left out. Needs Flex Objects 2.0.0
-    * Relation fields use a picker that searches the related collection by name. Several picks show as chips you can drag, or move with Alt and the arrow keys, and related items that no longer exist are flagged. Searching needs Flex Objects 2.0.0; a relation field with a fixed list of choices, such as a user's groups, works without it
-    * An item that other collections point to lists those items in panels under its editor, with an Add button that starts a new item already linked to it. Needs Flex Objects 2.0.0
-    * The Filter button in a Flex Objects list can filter by a relation field, picking the related items by name. Needs Flex Objects 2.0.0
-    * Deleting a Flex Objects item first lists what else the delete changes. A delete that other items block shows which items they are, with links, and a bulk delete offers Show why for the items it couldn't delete. Needs Flex Objects 2.0.0
-    * Super admins can create a Flex Objects collection and edit its fields without touching YAML: New collection on the Collections page and Edit fields on a collection open a builder with a field list (add from a palette of field kinds, drag or Alt and the arrow keys to reorder), a side sheet for each field's label, name, required, default, help, choices, relation target and on delete, and whether it shows in the list, is searchable, filterable or indexed, plus the collection's title, icon, item label, export, trash and storage. Review changes shows the YAML diff, blueprint errors and warnings before anything is written, and a file changed elsewhere is never overwritten. Collections whose blueprint the builder can't edit say why. Needs Flex Objects 2.0.0
-    * Flex Objects collections with a trash have a Trash page, opened from a Trash button with a count on the list: search, pages, a detail sheet with the deleted item, what restoring brings back and the references it puts back, and Restore, Delete permanently and Empty trash. Restoring brings back the whole batch (or only the one item), then says what was re-linked, left alone or couldn't come back, and every refusal explains why with a way forward. Deleting an item says it moves to the trash for N days, with Delete permanently as a second step, and an Undo toast follows the delete. Needs Flex Objects 2.0.0
+    * Flex Objects Collections page: a card for each collection with its item count and last change. Super admins also see blueprint problems and can enable installed collections
+    * Flex Objects lists: a Filter button built from the collection's fields, filter chips, a Columns button, one-click toggles, bulk delete and bulk edit of ticked rows, and export as CSV, JSON or YAML of what the list shows
+    * Relation fields use a picker that searches the related collection, with chips you can drag to reorder; a related item that no longer exists shows as "Deleted item". An item lists what points at it in panels under its editor, with an Add button that links the new item to it
+    * The account editor picks groups with the relation picker when Flex Objects 2.0 is installed
+    * Deleting an item first lists everything else the delete changes, and a blocked delete shows which items block it, with links
+    * Collection builder for super admins: create a collection and edit its fields without YAML, with a review of the changes before anything is written
+    * Trash page for collections with a trash: search, restore a batch or one item, delete permanently, empty the trash, and Undo after a delete
+    * Files can be uploaded on a create screen before the first save
+    * Most of these need Flex Objects 2.0.0
 2. [](#improved)
-    * A Flex Objects list keeps its page, page size, sort, search and filters in the address, so Back returns to the same view and the link can be shared
-    * Flex Objects lists show nested detail rows (`admin.list.detail`) the way the Users list does
-    * An empty Flex Objects collection shows an Add the first one button, and a search or filter that matches nothing offers Clear filters
+    * A Flex Objects list keeps its page, sort, search and filters in the address, so Back and shared links return to the same view
+    * Nested detail rows show the way the Users list does, and empty collections and searches offer a next step
 3. [](#bugfix)
-    * Opening a Flex Objects collection that doesn't exist or isn't enabled shows a not found message instead of a blank page
-    * The Export button no longer shows for a Flex Objects collection whose export is switched off
-    * A Flex Objects collection's sidebar count updates after you add or delete items, without reloading the page
-    * The Collections sidebar entry is only highlighted on the Collections page, not also on a collection's own pages
-    * On a Flex Objects create screen, images uploaded before the first save now show a preview, and removing a file before saving keeps it from moving to the new item. Needs Flex Objects 2.0.0
-    * Ticking a row in a Flex Objects list no longer pushes the table down: the selection bar takes the place of the search row, so a second click lands on the row you aimed at
-    * The Blueprint check box in a Flex Objects list and the badge on the Collections page count only errors and warnings, and a collection with only notes shows no box
-    * Date columns in Flex Objects lists show the stored day instead of the day before in timezones west of UTC
-    * After Create & Add Another on a Flex Objects create screen, files uploaded for the next item go to that item instead of the one just created. Needs Flex Objects 2.0.0
-    * A file uploaded on a Flex Objects create screen to a field with `random_name` or `avoid_overwriting` is stored, shown and removed under the name the server gave it. Needs Flex Objects 2.0.0
-    * Flex Objects lists no longer show a slow answer for an earlier search, filter or collection over a newer one, and keep refreshing live after you switch from one collection to another
-    * Clearing the search or the filters in a Flex Objects list cancels what you were still typing, so the old text doesn't come back a moment later
-    * A Flex Objects list that is empty on a page past the end goes back to page 1 instead of keeping the page number in the address
-    * A Flex Objects list with an invalid `sort` in the address keeps the collection's own sort order
-    * The address of a Flex Objects list follows every change of search, filter, sort and page, including a change back to the address the page was opened with
-    * A Flex Objects collection's sidebar count also refreshes right after you create an item. Needs Flex Objects 2.0.0 for the live count
-    * The Flex Objects Columns button offers only columns your account may show, and one column the server leaves out is hidden on its own instead of hiding every extra column. Needs Flex Objects 2.0.0
-    * If files uploaded on a Flex Objects create screen can't be moved to the new item, a warning names them and they stay in the draft. Needs Flex Objects 2.0.0
-    * A yes/no column in a Flex Objects list shows a field stored as `0` as off instead of on, and its one-click toggle switches it on
-    * The audit log diff labels its collapsed unchanged lines in the admin language
-    * Flex Objects trash and builder: a confirmation over the trash sheet keeps Tab and Escape to itself, Undo shows only after a move to the trash and only to accounts that may restore, a bulk Undo reports what it re-linked or couldn't bring back, and Review changes says at once when the blueprint file changed on disk
-    * When one collection has two relations to the same item, such as a book's author and translator, the related panels under that item add the field to their titles, e.g. Books (Translator). A delete that cascades into a collection with a trash says those items move to its trash
+    * A collection that doesn't exist or isn't enabled shows a not found message instead of a blank page
+    * Sidebar counts update after adding or deleting items
+    * Date columns show the stored day in timezones west of UTC, and yes/no columns read `0` as off
+    * Lists no longer show a slow answer to an older search over a newer one, and an invalid sort or page in the address falls back cleanly
+    * Uploads on create screens: previews, removed files, renamed files and Create & Add Another all behave
+    * Ticking a row no longer moves the table under the cursor
+    * Export shows only when the collection allows it, and the Columns button offers only columns your account may see
+    * The audit log diff labels its collapsed lines in the admin language
 
 # v2.2.31
 ## 12/10/2026
