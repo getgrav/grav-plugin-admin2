@@ -1,1 +1,0 @@
-import{Gr as e,Kr as t,Nr as n,_i as r}from"./DdtwD2X8.js";function i(i,a){var o=t(),s=r(o);n(s,()=>a.children),e(i,o)}export{i as t};

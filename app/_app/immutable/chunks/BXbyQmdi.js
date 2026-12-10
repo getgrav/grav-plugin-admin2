@@ -1,0 +1,1 @@
+import{Pi as e,Xr as t,ci as n,li as r}from"./vTKbPLqc.js";function i(i,a){var o=r(),s=e(o);t(s,()=>a.children),n(i,o)}export{i as t};

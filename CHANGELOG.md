@@ -14,6 +14,7 @@
     * An item that other collections point to lists those items in panels under its editor, with an Add button that starts a new item already linked to it. Needs Flex Objects 2.0.0
     * The Filter button in a Flex Objects list can filter by a relation field, picking the related items by name. Needs Flex Objects 2.0.0
     * Deleting a Flex Objects item first lists what else the delete changes. A delete that other items block shows which items they are, with links, and a bulk delete offers Show why for the items it couldn't delete. Needs Flex Objects 2.0.0
+    * Super admins can create a Flex Objects collection and edit its fields without touching YAML: New collection on the Collections page and Edit fields on a collection open a builder with a field list (add from a palette of field kinds, drag or Alt and the arrow keys to reorder), a side sheet for each field's label, name, required, default, help, choices, relation target and on delete, and whether it shows in the list, is searchable, filterable or indexed, plus the collection's title, icon, item label, export, trash and storage. Review changes shows the YAML diff, blueprint errors and warnings before anything is written, and a file changed elsewhere is never overwritten. Collections whose blueprint the builder can't edit say why. Needs Flex Objects 2.0.0
 2. [](#improved)
     * A Flex Objects list keeps its page, page size, sort, search and filters in the address, so Back returns to the same view and the link can be shared
     * Flex Objects lists show nested detail rows (`admin.list.detail`) the way the Users list does
@@ -37,6 +38,8 @@
     * A Flex Objects collection's sidebar count also refreshes right after you create an item. Needs Flex Objects 2.0.0 for the live count
     * The Flex Objects Columns button offers only columns your account may show, and one column the server leaves out is hidden on its own instead of hiding every extra column. Needs Flex Objects 2.0.0
     * If files uploaded on a Flex Objects create screen can't be moved to the new item, a warning names them and they stay in the draft. Needs Flex Objects 2.0.0
+    * A yes/no column in a Flex Objects list shows a field stored as `0` as off instead of on, and its one-click toggle switches it on
+    * The audit log diff labels its collapsed unchanged lines in the admin language
 
 # v2.2.31
 ## 12/10/2026

@@ -1509,6 +1509,244 @@ ICU:
         TOO_LARGE_PLAIN: This delete would change more items than can be done at once.
         FORBIDDEN_MESSAGE: Deleting it also changes items in other collections, and you don't have permission for all of them.
         FORBIDDEN_DIRECTORY: '{action, select, delete {Delete items in {title}} other {Change items in {title}}}'
+      BUILDER:
+        NEW_COLLECTION: New collection
+        NEW_TITLE: New collection
+        NEW_SUBTITLE: Set up the collection, add its fields, then review and create it
+        EDIT_SUBTITLE: Fields and collection settings
+        EDIT_FIELDS: Edit fields
+        EDIT_FIELDS_FOR: Edit the fields of {title}
+        REFUSED_TOOLTIP: "Can't be edited here: {reason}"
+        EMPTY_OVERVIEW: Create your first collection with New collection, or drop a blueprint into user/blueprints/flex-objects/.
+        BACK: Back
+        OPEN_COLLECTION: Open collection
+        KEEP_EDITING: Keep editing fields
+        LOAD_FAILED: Failed to load the collection builder
+        UNAVAILABLE: The collection builder isn't available
+        UNAVAILABLE_OLD: It needs Flex Objects 2.0 or newer on the server.
+        UNAVAILABLE_FORBIDDEN: Only super admins who may change plugin settings can build collections.
+        NOT_FOUND: There is no collection called “{type}”.
+        READONLY_TITLE: This collection can't be edited here
+        READONLY_YAML: Blueprint file
+        REASON:
+          BUILTIN: Accounts, groups and pages have their own screens.
+          NOT_USER_BLUEPRINT: Its blueprint belongs to a plugin, a theme or Grav itself. The builder only edits blueprints in user/blueprints/flex-objects/.
+          FULL_FORM: Its blueprint uses the full form (a config block or @ directives), so it is edited in the YAML file.
+          LAYOUT: Its form uses tabs, sections, columns or dotted field names, so it is edited in the YAML file.
+          UNREADABLE: Its blueprint file can't be read or isn't valid YAML.
+          OTHER: The builder can't edit this blueprint.
+        NOTE_DISABLED: This collection isn't enabled yet, so it has no list or sidebar entry. Enable it on
+        NOTE_CONFIG_OVERRIDE: user/config/flex/{type}.yaml overrides settings of this collection. The builder doesn't change that file.
+        SETTINGS: Collection settings
+        TITLE: Title
+        TITLE_PLACEHOLDER: Books
+        ICON_KEPT: The icon is kept as written in the YAML file.
+        TYPE: Type
+        TYPE_HELP: Used in addresses and file names. Lower case letters, numbers and dashes, starting with a letter. It can't be changed later.
+        TYPE_INVALID: Use 2 to 48 lower case letters, numbers and dashes, starting with a letter.
+        EXISTS: A collection called “{type}” already exists. Pick another type.
+        DESCRIPTION: Description
+        LABEL: Item label
+        LABEL_HELP: How an item is named in lists, pickers and page titles. Insert fields to build it.
+        INSERT_FIELD: Insert field
+        EXPORT: Export
+        EXPORT_HELP: Offer CSV, JSON and YAML downloads of the list.
+        TRASH: Trash
+        TRASH_HELP: Deleted items go to the trash first and can be restored from there.
+        TRASH_DAYS: '{days, plural, =0 {kept until the trash is emptied} one {day in the trash} other {days in the trash}}'
+        TRASH_DAYS_HELP: 0 keeps deleted items until the trash is emptied.
+        STORAGE: Storage
+        STORAGE_FILES: Files
+        STORAGE_DATABASE: Database
+        STORAGE_NEW_HELP: Where items are kept. It can be moved later from the command line.
+        STORAGE_ONLY: Items are kept in {storage}.
+        STORAGE_CURRENT: Items are kept in {storage}.
+        STORAGE_MOVE: 'To move them, run:'
+        COPY: Copy
+        KEPT: Kept as written in the YAML file
+        FIELDS: Fields
+        FIELD_COUNT: '{count, plural, =0 {No fields yet} one {# field} other {# fields}}'
+        ADD_FIELD: Add field
+        ADD_FIRST_FIELD: Add the first field
+        EMPTY_TITLE: No fields yet
+        EMPTY_MESSAGE: Each field becomes an input on the item form. Pick its kind of value, give it a label, and choose how it shows in the list.
+        REORDER: Move {name}
+        REORDER_HINT: Drag to move, or press Alt with the up and down arrows
+        REORDER_HELP: Drag a row by its handle to move it, or focus the handle and press Alt with the up and down arrows.
+        FIELD_ACTIONS: Actions for {name}
+        VIEW: View
+        MOVE_UP: Move up
+        MOVE_DOWN: Move down
+        DUPLICATE: Duplicate
+        REMOVE: Remove
+        REMOVED: Removed {name}
+        REMOVED_SAVED: Values already stored in items stay there.
+        LOCKED_ROW: '{type}, edit it in the YAML file'
+        STATUS_NEW: New
+        STATUS_CHANGED: Changed
+        THIS_COLLECTION: '{title} (this collection)'
+        CHIP:
+          REQUIRED: Required
+          LINK: Link
+          LINK_TITLE: A list column that opens the item
+          COLUMN: Column
+          COLUMN_TITLE: A list column
+          SEARCH: Search
+          SEARCH_TITLE: The list's search box looks in this field
+          FILTER: Filter
+          NO_FILTER_TITLE: Not offered in the list's Filter menu
+          INDEX: Index
+          INDEX_TITLE: Kept in the collection index
+          MULTIPLE: Several
+          RELATION: → {title}
+        CHOOSER:
+          TITLE: Add a field
+          HELP: What kind of value does the field hold?
+        TYPES:
+          TEXT: Text
+          TEXT_HELP: A single line, such as a name or a title.
+          TEXTAREA: Long text
+          TEXTAREA_HELP: Several lines of plain text.
+          MARKDOWN: Markdown
+          MARKDOWN_HELP: Formatted text with the Markdown editor.
+          EMAIL: Email
+          EMAIL_HELP: An email address, checked when saved.
+          URL: Web address
+          URL_HELP: A link to a page or a site.
+          TEL: Phone
+          TEL_HELP: A phone number.
+          NUMBER: Number
+          NUMBER_HELP: A whole or decimal number.
+          TOGGLE: Yes or no
+          TOGGLE_HELP: A switch that is on or off.
+          SELECT: Dropdown
+          SELECT_HELP: One choice from a list you set.
+          RADIO: Choice buttons
+          RADIO_HELP: One choice from a short list, all shown at once.
+          DATE: Date
+          DATE_HELP: A day, picked from a calendar.
+          DATETIME: Date and time
+          DATETIME_HELP: A day and a time of day.
+          COLOR: Color
+          COLOR_HELP: A color, picked or typed.
+          SELECTIZE: Tags
+          SELECTIZE_HELP: Any number of short words or phrases.
+          RELATION: Relation
+          RELATION_HELP: Points at one or more items in another collection.
+          FILE: File
+          FILE_HELP: Uploaded files or images, kept with the item.
+        SHEET:
+          ADD_TITLE: New {type} field
+          EDIT_TITLE: Edit {name}
+          LOCKED_TITLE: '{name} (locked)'
+          LOCKED_EXPLAIN: This field's type ({type}) isn't one the builder edits. It is kept exactly as written. You can move or remove it here, or edit it in the YAML file.
+          TYPE: Kind of value
+          TYPE_CHANGED: Values already stored in items aren't converted to the new kind.
+          LABEL: Label
+          NAME: Name
+          NAME_HELP: The key each item stores the value under. Lower case letters, numbers and _.
+          NAME_FIXED: The name can't change once saved, because stored values stay under it. To rename, remove this field and add a new one.
+          REQUIRED: Required
+          REQUIRED_HELP: An item can't be saved without a value.
+          DEFAULT: Default value
+          DEFAULT_NONE: No default
+          DEFAULT_ON: 'On'
+          DEFAULT_OFF: 'Off'
+          PLACEHOLDER: Placeholder
+          HELP: Help text
+          HELP_HELP: Shown with the field on the item form.
+          OPTIONS: Options
+          OPTIONS_HELP: Press Alt with the up and down arrows in an option to move it.
+          ADD_OPTION: Add option
+          OPTION_LABEL: Label
+          OPTION_VALUE: Stored value
+          REMOVE_OPTION: Remove option {label}
+          RELATION: Relation
+          RELATION_TO: Points at
+          RELATION_PICK: Choose a collection
+          MULTIPLE: Several items
+          MULTIPLE_HELP: Hold a list of items instead of one.
+          ON_DELETE: When the item it points at is deleted
+          ON_DELETE_FOR: When an item in {title} is deleted
+          ADVANCED: Advanced
+          INVERSE_HIDE: Hide the reverse list
+          INVERSE_HIDE_HELP: Items in {title} don't list the items here that point at them.
+          INVERSE: Reverse list name
+          INVERSE_DEFAULT: Name of this collection
+          INVERSE_HELP: The name the other collection uses for its list of items here. Change it when two fields point at the same collection.
+          HINTS: In the list
+          OTHER_SETTINGS: Other settings, kept as they are
+          OTHER_SETTINGS_HELP: The builder doesn't edit these. They are written back exactly as read.
+          FIX_FIRST: '{count, plural, one {Fix # problem first} other {Fix # problems first}}'
+        HINT:
+          LIST: Show in the list
+          LIST_OFF: 'Off'
+          LIST_COLUMN: Column
+          LIST_LINK: Link
+          LIST_HELP: A column shows the value in the collection list. Link also opens the item when clicked.
+          SEARCH: Searchable
+          SEARCH_HELP: The list's search box looks in this field.
+          SEARCH_RELATION_HELP: The list's search box matches the keys this field stores.
+          FILTER: Filterable
+          FILTER_HELP: The list's Filter button offers this field.
+          INDEX: Indexed
+          INDEX_HELP: Values are kept in the collection index, so filtering and sorting by this field stay fast with many items.
+        ON_DELETE:
+          RESTRICT: Restrict
+          RESTRICT_HELP: It can't be deleted while items here point at it.
+          NULLIFY: Clear the reference
+          NULLIFY_HELP: Items here stay and lose the link to the deleted item.
+          CASCADE: Delete these too
+          CASCADE_HELP: Items here that point at it are deleted with it.
+        PROBLEM:
+          NAME_EMPTY: Enter a name.
+          NAME_INVALID: Start with a letter or _, then use lower case letters, numbers or _ (64 at most).
+          NAME_RESERVED: '{name} is used by every item. Pick another name.'
+          NAME_TAKEN: Another field is already called {name}.
+          OPTIONS_EMPTY: Add at least one option.
+          OPTION_NO_VALUE: Every option needs a stored value.
+          OPTION_TWICE: The value {value} is used twice.
+          DEFAULT_NOT_OPTION: The default must be one of the options.
+          RELATION_NO_TARGET: Choose the collection this field points at.
+          RELATION_REQUIRED_NULLIFY: A required field can't be cleared when its item is deleted. Choose Restrict or Delete these too.
+          RELATION_INVERSE_INVALID: Use lower case letters, numbers, dots, dashes and _.
+        REVIEW:
+          BUTTON: Review changes
+          TITLE: Review changes to {title}
+          NEW_TITLE: Create {title}
+          CHECKING: Checking the blueprint...
+          PREVIEW_FAILED: The changes could not be checked.
+          ERRORS: '{count, plural, one {# problem to fix before saving} other {# problems to fix before saving}}'
+          WARNINGS: '{count, plural, one {# thing to check} other {# things to check}}'
+          NOTES: '{count, plural, one {# note} other {# notes}}'
+          UNCHANGED: The file stays the same.
+          ENABLE_NOW: Enable it now
+          ENABLE_NOW_HELP: Adds it to the sidebar and the Flex Objects settings, so you can add items right away.
+          BLOCKED: Fix the problems above to save.
+          BACK: Keep editing
+          CREATE: Create collection
+          CREATING: Creating...
+        WARN:
+          FIELD_REMOVED: '{field} is removed from the form. Values already stored in items stay there.'
+          TYPE_CHANGED: '{field} changes its kind of value. Values already stored aren''t converted.'
+          COMMENTS: The file has comments. Saving rewrites it without them; the backup keeps them.
+          LABEL_FIELD: 'The item label names {field}, which isn''t a field of this collection.'
+        CONFLICT:
+          TITLE: The blueprint file changed
+          MESSAGE: '{path} changed since you opened it, so nothing was saved. Your changes are still here: copy them as YAML, or reload the file and start again from it.'
+          COPY_YAML: Copy my YAML
+          RELOAD: Reload the file
+          RELOAD_CONFIRM: Your changes here are lost.
+          RELOAD_YES: Discard and reload
+        SAVED: The fields of {title} are saved
+        SAVE_FAILED: The blueprint could not be saved
+        RELOADED: Reloaded the blueprint file
+        CREATED: '{title} is created'
+        CREATED_TITLE: '{title} is ready'
+        CREATED_ENABLED: It is enabled and in the sidebar. Add the first item, or keep adjusting its fields.
+        CREATED_DISABLED: It isn't enabled yet. Enable it on the Collections page when you're ready.
+    LINE_DIFF:
+      UNCHANGED: '{count, plural, one {# unchanged line} other {# unchanged lines}}'
     FORGOT:
       UNABLE_TO_CONNECT_TO_SERVER: Unable to connect to server.
       FORGOT_PASSWORD_GRAV_ADMIN: Forgot password — Grav Admin
