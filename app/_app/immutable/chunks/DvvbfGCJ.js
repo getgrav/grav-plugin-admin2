@@ -1,0 +1,1 @@
+import{Si as e,ri as t,wi as n}from"./DdtwD2X8.js";var r=n(null),i={get open_(){return t(r)!==null},open(){return new Promise(n=>{t(r)&&t(r).resolve(null),e(r,{resolve:n},!0)})},pick(n){if(!t(r))return;let i=t(r).resolve;e(r,null),i(n)},cancel(){if(!t(r))return;let n=t(r).resolve;e(r,null),n(null)}};export{i as t};
