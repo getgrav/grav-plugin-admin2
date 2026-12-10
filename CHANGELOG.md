@@ -42,6 +42,7 @@
     * A yes/no column in a Flex Objects list shows a field stored as `0` as off instead of on, and its one-click toggle switches it on
     * The audit log diff labels its collapsed unchanged lines in the admin language
     * Flex Objects trash and builder: a confirmation over the trash sheet keeps Tab and Escape to itself, Undo shows only after a move to the trash and only to accounts that may restore, a bulk Undo reports what it re-linked or couldn't bring back, and Review changes says at once when the blueprint file changed on disk
+    * When one collection has two relations to the same item, such as a book's author and translator, the related panels under that item add the field to their titles, e.g. Books (Translator). A delete that cascades into a collection with a trash says those items move to its trash
 
 # v2.2.31
 ## 12/10/2026

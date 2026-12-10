@@ -1497,6 +1497,7 @@ ICU:
         MORE: '{count, plural, one {and # more} other {and # more}}'
         NO_ACCESS: You can't browse {title}, so this field can't be changed here.
         ADD_TO: Add to {title}
+        PANEL_TITLE_FIELD: '{title} ({field})'
         ALSO_DELETES: '{count, plural, one {Also deletes # item in {title}} other {Also deletes # items in {title}}}'
         CLEARS: '{count, plural, one {Clears {field} on # item in {title}} other {Clears {field} on # items in {title}}}'
         BLOCKED_TITLE: Can't delete {label}
