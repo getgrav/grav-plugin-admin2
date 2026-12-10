@@ -1,1 +1,0 @@
-import{Vi as e,bi as t,zi as n}from"./vTKbPLqc.js";var r=e(null),i={get open_(){return t(r)!==null},open(){return new Promise(e=>{t(r)&&t(r).resolve(null),n(r,{resolve:e},!0)})},pick(e){if(!t(r))return;let i=t(r).resolve;n(r,null),i(e)},cancel(){if(!t(r))return;let e=t(r).resolve;n(r,null),e(null)}};export{i as t};

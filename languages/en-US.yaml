@@ -1509,6 +1509,113 @@ ICU:
         TOO_LARGE_PLAIN: This delete would change more items than can be done at once.
         FORBIDDEN_MESSAGE: Deleting it also changes items in other collections, and you don't have permission for all of them.
         FORBIDDEN_DIRECTORY: '{action, select, delete {Delete items in {title}} other {Change items in {title}}}'
+      TRASH:
+        TITLE: Trash
+        PAGE_TITLE: 'Trash: {title}'
+        OPEN: '{count, plural, =0 {Open the trash} one {Open the trash, # item} other {Open the trash, # items}}'
+        BACK_TO: Back to {title}
+        KEPT_FOR: '{days, plural, =0 {Deleted items stay here until the trash is emptied.} one {Deleted items stay here for # day.} other {Deleted items stay here for # days.}}'
+        EMPTY_STATE_TITLE: Nothing in the trash
+        OFF_TITLE: This collection has no trash
+        OFF_MESSAGE: 'Items deleted from {title} are removed for good. Add trash: true to its blueprint to keep them in a trash for a while.'
+        OFF_OLD_SERVER: The trash needs Flex Objects 2.0 or newer on the server.
+        FORBIDDEN: You need permission to delete items in {title} to see its trash.
+        LOAD_FAILED: Failed to load the trash
+        DETAIL_FAILED: Failed to load this item
+        SEARCH: Search the trash
+        NO_MATCH: 'Nothing in the trash matches “{search}”.'
+        COL_ITEM: Item
+        COL_DELETED: Deleted
+        COL_BY: Deleted by
+        COL_BATCH: Deleted with
+        WITH_OTHERS: '{count, plural, one {# other item} other {# other items}}'
+        WITH_ROOT: '{label}'
+        ROW_ACTIONS: Actions for {label}
+        VIEW: View details
+        RESTORE: Restore
+        RESTORE_ALL: '{count, plural, one {Restore} other {Restore all #}}'
+        RESTORE_ENTRY: Restore only this item
+        DELETE_PERMANENTLY: Delete permanently
+        EMPTY_TRASH: Empty trash
+        DELETED_BY: Deleted {when} by {user}
+        DELETED_WHEN: Deleted {when}
+        DELETED_ALONG: Deleted along with {label} ({title})
+        KEPT: Kept
+        KEPT_UNTIL: Kept until {date}
+        KEPT_FOREVER: Kept until the trash is emptied
+        FILES: Files
+        WITH_FILES: Its files are kept too
+        THIS_ITEM: This item
+        IN_TRASH_WITH_BATCH: '{key} is in the trash too, and comes back with this batch.'
+        BRINGS_BACK: '{count, plural, one {Restoring brings back # item} other {Restoring brings back # items}}'
+        HIDDEN: '{count, plural, one {and # item in a collection you can''t see} other {and # items in collections you can''t see}}'
+        RELINKS: References put back
+        RELINKS_HELP: The delete cleared these references. Restoring puts them back where the field is still empty.
+        RELINK_LINE: '{field} gets back {values}'
+        RELINK_GONE: This item is gone, so nothing is put back here.
+        LOST: Can't be brought back
+        LOST_NOTE: '{count, plural, one {# item in {title} was deleted for good, because {title} has no trash.} other {# items in {title} were deleted for good, because {title} has no trash.}}'
+        DATA: Data
+        NO_DATA: No fields to show.
+        RESTORE_TITLE: Restore {label}?
+        RESTORE_MESSAGE: '{count, plural, one {It comes back as it was, with the references it had.} other {These # items were deleted together and come back together, with the references they had.}}'
+        RESTORE_ITEM: '{label} ({title})'
+        RESTORE_ITEMS: '{count, plural, one {# item in {title}} other {# items in {title}}}'
+        RELINK_ITEM: '{count, plural, one {Puts back {field} on # item in {title}} other {Puts back {field} on # items in {title}}}'
+        LOST_ITEM: '{count, plural, one {# item in {title} can''t be brought back} other {# items in {title} can''t be brought back}}'
+        RESTORED_TOAST: Restored {label}
+        RESTORED_WITH_OTHERS: '{count, plural, one {Restored {label} and # other item} other {Restored {label} and # other items}}'
+        RESTORED_COUNT: '{count, plural, one {Restored # item} other {Restored # items}}'
+        OPEN_ITEM: Open
+        RESULT_TITLE: Restored
+        RESULT_MESSAGE: Everything below is back.
+        RESULT_MESSAGE_WARN: The items are back, but some references couldn't be put back as they were.
+        RESULT_RESTORED: '{count, plural, one {# item restored} other {# items restored}}'
+        RESULT_RELINKED: '{count, plural, one {# reference put back} other {# references put back}}'
+        RESULT_SKIPPED: '{count, plural, one {# reference left as it is} other {# references left as they are}}'
+        RESULT_DANGLING: '{count, plural, one {# item points at items that aren''t there} other {# items point at items that aren''t there}}'
+        RESULT_LOST: Not brought back
+        FIELD_IN: '{field} in {title}'
+        SKIPPED_REASON: '{reason, select, changed {it holds another value now} missing {the item is gone} forbidden {you may not change items there} other {saving it failed}}'
+        DANGLING_LINE: '{field}: {keys}'
+        CONFLICT_TITLE: Can't restore yet
+        CONFLICT_MESSAGE: '{count, plural, one {An item with the same key exists again. Delete or rename it first, then restore.} other {# items with the same keys exist again. Delete or rename them first, then restore.}}'
+        CONFLICT_LIVE: In the way
+        DANGLING_TITLE: Can't restore this item on its own
+        DANGLING_MESSAGE: It belongs to items that aren't there any more. Restore the whole batch instead.
+        DANGLING_MISSING: Missing
+        RESTORE_BATCH_INSTEAD: Restore the whole batch
+        CANT_RESTORE: Can't restore
+        UNAVAILABLE_MESSAGE: 'Some of these items belong to collections that aren''t available now: {titles}.'
+        FORBIDDEN_TITLE: You don't have permission
+        FORBIDDEN_RESTORE: 'Restoring needs permission to create items in: {titles}.'
+        FORBIDDEN_PURGE: 'Deleting these items permanently needs permission to delete items in: {titles}.'
+        FAILED_TITLE: Restoring stopped partway
+        FAILED_MESSAGE: '{count, plural, =0 {Nothing was restored.} one {# item was restored before it stopped.} other {# items were restored before it stopped.}} The rest is still in the trash, and restoring again finishes the job.'
+        RETRY: Restore again
+        NOTHING_CHANGED: Nothing was changed.
+        MIGRATING: This collection is being moved to another storage. Try again in a moment.
+        GONE: This item isn't in the trash any more.
+        RESTORE_FAILED: Failed to restore
+        PURGE_FAILED: Failed to delete permanently
+        PERMANENT_TITLE: Delete {label} permanently?
+        PERMANENT_BULK_TITLE: '{count, plural, one {Delete # item permanently?} other {Delete # items permanently?}}'
+        PERMANENT_MESSAGE: This skips the trash, so it can't be undone.
+        PURGE_MESSAGE: '{count, plural, =0 {It is deleted for good. This can''t be undone.} one {It and the item deleted with it are deleted for good. This can''t be undone.} other {It and the # items deleted with it are deleted for good. This can''t be undone.}}'
+        PURGED: '{count, plural, one {Deleted # item permanently} other {Deleted # items permanently}}'
+        EMPTY_TITLE: Empty the trash of {title}?
+        EMPTY_MESSAGE: '{count, plural, one {# item is deleted for good. This can''t be undone.} other {# items are deleted for good. This can''t be undone.}}'
+        MOVE_TO_TRASH: Move to trash
+        MOVE_TITLE: Move {label} to the trash?
+        MOVE_MESSAGE: '{days, plural, =0 {You can restore it from the trash until the trash is emptied.} one {You can restore it from the trash for # day.} other {You can restore it from the trash for # days.}}'
+        MOVE_BULK_TITLE: '{count, plural, one {Move # item to the trash?} other {Move # items to the trash?}}'
+        MOVE_BULK_MESSAGE: '{days, plural, =0 {Items in the trash can be restored until the trash is emptied.} one {Items in the trash can be restored for # day.} other {Items in the trash can be restored for # days.}}'
+        CASCADES_TOO: Items deleted along with them move to the trash too.
+        ALSO_TRASHES: '{count, plural, one {Also moves # item in {title} to the trash} other {Also moves # items in {title} to the trash}}'
+        ALSO_DELETES_FOREVER: '{count, plural, one {Also deletes # item in {title} for good ({title} has no trash)} other {Also deletes # items in {title} for good ({title} has no trash)}}'
+        MOVED: Moved {label} to the trash
+        MOVED_BULK: '{count, plural, one {Moved # item to the trash} other {Moved # items to the trash}}'
+        UNDO: Undo
       BUILDER:
         NEW_COLLECTION: New collection
         NEW_TITLE: New collection
