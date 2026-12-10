@@ -21,6 +21,7 @@
     * On a Flex Objects create screen, images uploaded before the first save now show a preview, and removing a file before saving keeps it from moving to the new item. Needs Flex Objects 2.0.0
     * Ticking a row in a Flex Objects list no longer pushes the table down: the selection bar takes the place of the search row, so a second click lands on the row you aimed at
     * The Blueprint check box in a Flex Objects list and the badge on the Collections page count only errors and warnings, and a collection with only notes shows no box
+    * Date columns in Flex Objects lists show the stored day instead of the day before in timezones west of UTC
 
 # v2.2.30
 ## 12/09/2026
