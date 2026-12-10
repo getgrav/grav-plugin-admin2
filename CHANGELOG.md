@@ -41,6 +41,7 @@
     * If files uploaded on a Flex Objects create screen can't be moved to the new item, a warning names them and they stay in the draft. Needs Flex Objects 2.0.0
     * A yes/no column in a Flex Objects list shows a field stored as `0` as off instead of on, and its one-click toggle switches it on
     * The audit log diff labels its collapsed unchanged lines in the admin language
+    * Flex Objects trash and builder: a confirmation over the trash sheet keeps Tab and Escape to itself, Undo shows only after a move to the trash and only to accounts that may restore, a bulk Undo reports what it re-linked or couldn't bring back, and Review changes says at once when the blueprint file changed on disk
 
 # v2.2.31
 ## 12/10/2026

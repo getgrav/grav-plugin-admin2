@@ -1649,6 +1649,7 @@ ICU:
         TITLE_PLACEHOLDER: Books
         ICON_KEPT: The icon is kept as written in the YAML file.
         TYPE: Type
+        TYPE_PLACEHOLDER: books
         TYPE_HELP: Used in addresses and file names. Lower case letters, numbers and dashes, starting with a letter. It can't be changed later.
         TYPE_INVALID: Use 2 to 48 lower case letters, numbers and dashes, starting with a letter.
         EXISTS: A collection called “{type}” already exists. Pick another type.
@@ -1838,6 +1839,7 @@ ICU:
           TYPE_CHANGED: '{field} changes its kind of value. Values already stored aren''t converted.'
           COMMENTS: The file has comments. Saving rewrites it without them; the backup keeps them.
           LABEL_FIELD: 'The item label names {field}, which isn''t a field of this collection.'
+          QUERY_VALUES: 'Changing which fields are listed, searched, filtered or indexed rebuilds the stored query values of {type}. For a large collection, finish it by running bin/plugin flex-objects db reindex {type}.'
         CONFLICT:
           TITLE: The blueprint file changed
           MESSAGE: '{path} changed since you opened it, so nothing was saved. Your changes are still here: copy them as YAML, or reload the file and start again from it.'
