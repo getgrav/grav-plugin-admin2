@@ -1,3 +1,9 @@
+# v2.2.33
+## 12/11/2026
+
+1. [](#bugfix)
+    * Dragging modules in a modular page's Modules card works when they have no numeric prefix: the modules are numbered in the order you drop them, and a folder name typed with its prefix (`01._hero`) keeps its dot instead of becoming `01_hero`, which was no longer a module [#240](https://github.com/getgrav/grav-plugin-admin2/issues/240)
+
 # v2.2.32
 ## 12/10/2026
 
