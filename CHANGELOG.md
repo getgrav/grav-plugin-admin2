@@ -1,3 +1,9 @@
+# v2.2.34
+## 12/11/2026
+
+1. [](#bugfix)
+    * Add Page no longer fills every empty date field in the template with the current time as `DD-MM-YYYY HH:MM`, which a `date` field refused and which put a map where a list belongs. The API now dates only the fields whose blueprint asks for it with a text `default:` (`''` or `now`), in the field's own format; needs API 1.1.40 [#241](https://github.com/getgrav/grav-plugin-admin2/issues/241)
+
 # v2.2.33
 ## 12/11/2026
 
