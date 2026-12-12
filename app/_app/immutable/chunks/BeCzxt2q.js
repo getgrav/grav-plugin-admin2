@@ -1,0 +1,1 @@
+function e(e){let t;if(typeof e==`number`)t=e;else if(typeof e==`string`){let n=e.trim().match(/^(\d+(?:\.\d+)?)\s*%?$/);if(!n)return null;t=parseFloat(n[1])}else return null;return!Number.isFinite(t)||t<=0?null:Math.min(100,t)}export{e as t};
