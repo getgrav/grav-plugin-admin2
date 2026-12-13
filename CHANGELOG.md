@@ -1,5 +1,5 @@
 # v2.2.34
-## 12/11/2026
+## 12/13/2026
 
 1. [](#new)
     * Plugins can tint their own syntax in the Markdown editor, such as a theme's shortcode tags, through the API's new `onApiMarkdownEditorDecorations` event, and a new **Editor font** preference (Monospace or Prose, with a site default) shows the editor in the admin's own font at a reading size and line length; needs API 1.1.40 [#243](https://github.com/getgrav/grav-plugin-admin2/issues/243)
