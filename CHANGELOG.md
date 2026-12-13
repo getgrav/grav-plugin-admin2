@@ -2,6 +2,7 @@
 ## 12/11/2026
 
 1. [](#new)
+    * Plugins can tint their own syntax in the Markdown editor, such as a theme's shortcode tags, through the API's new `onApiMarkdownEditorDecorations` event, and a new **Editor font** preference (Monospace or Prose, with a site default) shows the editor in the admin's own font at a reading size and line length; needs API 1.1.40 [#243](https://github.com/getgrav/grav-plugin-admin2/issues/243)
     * Plugin pages and fields can upload files with `window.__GRAV_API.upload(path, file, { fields })`, which gets the same token refresh, environment headers and re-login as Admin2's own uploads. A `FormData` passed to `window.__GRAV_API.post()` is now sent as multipart instead of arriving as `{}` [#242](https://github.com/getgrav/grav-plugin-admin2/issues/242)
     * Image previews can be larger: `thumb_size: 50%` on a flex list column or a `file` field shows the image at that share of the column or field width instead of a small square; needs API 1.1.40 for the field option [flex-objects#248](https://github.com/trilbymedia/grav-plugin-flex-objects/issues/248)
 2. [](#bugfix)
