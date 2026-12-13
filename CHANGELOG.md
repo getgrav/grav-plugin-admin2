@@ -4,6 +4,7 @@
 1. [](#new)
     * Image previews can be larger: `thumb_size: 50%` on a flex list column or a `file` field shows the image at that share of the column or field width instead of a small square; needs API 1.1.40 for the field option [flex-objects#248](https://github.com/trilbymedia/grav-plugin-flex-objects/issues/248)
 2. [](#bugfix)
+    * Markdown lists in a `display` field with `markdown: true` keep their numbers, bullets and indent. They lost them when the page editor was opened directly instead of after visiting the dashboard [#244](https://github.com/getgrav/grav-plugin-admin2/issues/244)
     * The dashboard banner lists the YAML files that fail the strict YAML check and only load with the lenient parser, with a button to the Reports page; needs Grav 2.2.45 and API 1.1.40 [grav#4460](https://github.com/getgrav/grav/issues/4460)
     * Add Page no longer fills every empty date field in the template with the current time as `DD-MM-YYYY HH:MM`, which a `date` field refused and which put a map where a list belongs. The API now dates only the fields whose blueprint asks for it with a text `default:` (`''` or `now`), in the field's own format; needs API 1.1.40 [#241](https://github.com/getgrav/grav-plugin-admin2/issues/241)
 
