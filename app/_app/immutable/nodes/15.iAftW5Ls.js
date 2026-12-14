@@ -1,0 +1,1 @@
+import"../chunks/DPGig1MO.js";import{t as e}from"../chunks/B74MqaLw.js";function t(t){e(t,{type:null})}export{t as component};
