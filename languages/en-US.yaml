@@ -1425,6 +1425,10 @@ ICU:
         REMOVING: Removing...
         REMOVED: '{language} translation removed'
         REMOVE_FAILED: The translation could not be removed
+        SHARED_FIELD: Shared across languages, edited in {language}
+        DELETE_ALL: Delete item in all languages
+        DELETE_ALL_TITLE: Delete “{title}” in all languages?
+        DELETE_ALL_NOTE: This removes the whole item in every language ({languages}), not only the {current} translation.
         CREATE_NOTE: New items are created in {language}, the collection's source language. You can translate this one into {current} after saving.
       NEW:
         TITLE: New {type}
