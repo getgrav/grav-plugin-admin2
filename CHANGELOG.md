@@ -1,3 +1,12 @@
+# v2.2.35
+## 12/14/2026
+
+1. [](#new)
+    * Translatable Flex collections: a language switcher in the Flex editor and list for collections with `translate: true` fields. In a translation, shared fields are locked (with a lock icon) and each translatable field shows its source-language value; the list gets a Languages column with a badge per language and an "Untranslated in" filter; the collection builder gets a Translatable switch per field and a Source language setting; needs Flex Objects 2.0.1
+    * Flex collection labels (titles, field labels, help, options, section titles) can be translated in the Translations section, where each collection is listed under Flex Objects; needs API 1.1.41 and Flex Objects 2.0.1
+2. [](#bugfix)
+    * Read-only and locked form fields can't be changed by dragging relation chips or array rows, and selectize chips lose their remove buttons
+
 # v2.2.34
 ## 12/13/2026
 
