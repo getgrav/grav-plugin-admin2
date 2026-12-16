@@ -1,8 +1,11 @@
 # v2.2.35
-## 12/15/2026
+## 12/16/2026
 
 1. [](#improved)
     * The **Editor font** preference has a third choice, Prose (full width), which uses the prose font across the whole width of the Markdown editor instead of a centred reading column; needs API 1.1.41 [#243](https://github.com/getgrav/grav-plugin-admin2/issues/243)
+
+1. [](#bugfix)
+    * Account links and requests carry the username encoded, so a username with a space, `#` or `%` in it opens and saves that account rather than another one. Thanks [@iambuvanesh](https://github.com/iambuvanesh)
 
 # v2.2.34
 ## 12/13/2026
