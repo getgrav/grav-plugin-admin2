@@ -1,3 +1,9 @@
+# v2.2.36
+## 12/16/2026
+
+1. [](#bugfix)
+    * File pickers keep their files when the page navigator's arrows move to another page. The new page's pickers used to show "Select a file…" and the page counted as changed, so saving it emptied those fields. Moving between flex objects had the same problem
+
 # v2.2.35
 ## 12/16/2026
 
