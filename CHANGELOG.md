@@ -1,3 +1,9 @@
+# v2.2.35
+## 12/15/2026
+
+1. [](#improved)
+    * The **Editor font** preference has a third choice, Prose (full width), which uses the prose font across the whole width of the Markdown editor instead of a centred reading column; needs API 1.1.41 [#243](https://github.com/getgrav/grav-plugin-admin2/issues/243)
+
 # v2.2.34
 ## 12/13/2026
 
