@@ -1,11 +1,27 @@
-# v2.2.35
-## 12/14/2026
+# v2.2.37
+## 12/17/2026
 
 1. [](#new)
-    * Translatable Flex collections: a language switcher in the Flex editor and list for collections with `translate: true` fields. In a translation, shared fields are locked (with a lock icon) and each translatable field shows its source-language value; the list gets a Languages column with a badge per language and an "Untranslated in" filter; the collection builder gets a Translatable switch per field and a Source language setting; needs Flex Objects 2.0.1
-    * Flex collection labels (titles, field labels, help, options, section titles) can be translated in the Translations section, where each collection is listed under Flex Objects; needs API 1.1.41 and Flex Objects 2.0.1
-2. [](#bugfix)
+    * A user's page has a **Send Password Reset** button (with API plugin 1.1.42) that emails the account a link to choose a new password, so nobody has to walk them through "Forgot password". Admin2 sends its own address with the request, so the link opens this Admin2
+    * Translatable Flex collections: a language switcher in the Flex editor and list for collections with `translate: true` fields. In a translation, shared fields are locked (with a lock icon) and each translatable field shows its source-language value; the list gets a Languages column with a badge per language and an "Untranslated in" filter; the collection builder gets a Translatable switch per field and a Source language setting; needs Flex Objects 2.1.0
+    * Flex collection labels (titles, field labels, help, options, section titles) can be translated in the Translations section, where each collection is listed under Flex Objects; needs API 1.1.42 and Flex Objects 2.1.0
+1. [](#bugfix)
     * Read-only and locked form fields can't be changed by dragging relation chips or array rows, and selectize chips lose their remove buttons
+
+# v2.2.36
+## 12/16/2026
+
+1. [](#bugfix)
+    * File pickers keep their files when the page navigator's arrows move to another page. The new page's pickers used to show "Select a file…" and the page counted as changed, so saving it emptied those fields. Moving between flex objects had the same problem
+
+# v2.2.35
+## 12/16/2026
+
+1. [](#improved)
+    * The **Editor font** preference has a third choice, Prose (full width), which uses the prose font across the whole width of the Markdown editor instead of a centred reading column; needs API 1.1.41 [#243](https://github.com/getgrav/grav-plugin-admin2/issues/243)
+
+1. [](#bugfix)
+    * Account links and requests carry the username encoded, so a username with a space, `#` or `%` in it opens and saves that account rather than another one. Thanks [@iambuvanesh](https://github.com/iambuvanesh)
 
 # v2.2.34
 ## 12/13/2026
