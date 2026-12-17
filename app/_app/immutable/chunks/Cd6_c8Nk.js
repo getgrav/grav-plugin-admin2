@@ -1,0 +1,1 @@
+import{$r as e,Li as t,di as n,fi as r}from"./DPGig1MO.js";function i(i,a){var o=r(),s=t(o);e(s,()=>a.children),n(i,o)}export{i as t};
