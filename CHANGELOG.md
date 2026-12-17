@@ -1,3 +1,9 @@
+# v2.2.37
+## 12/17/2026
+
+1. [](#new)
+    * A user's page has a **Send Password Reset** button (with API plugin 1.1.42) that emails the account a link to choose a new password, so nobody has to walk them through "Forgot password". Admin2 sends its own address with the request, so the link opens this Admin2
+
 # v2.2.36
 ## 12/16/2026
 
