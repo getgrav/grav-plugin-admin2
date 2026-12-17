@@ -1406,6 +1406,30 @@ ICU:
         STORAGE_KEY: Storage key
         LOCATION: Location
         SHOW_INFO: Show object info
+      # Translatable collections (Flex Objects 2 Phase 5B): editor, list and create screen.
+      LANGUAGES:
+        COLUMN: Languages
+        STATUS_COMPLETE: Translated
+        STATUS_PARTIAL: Partly translated
+        STATUS_MISSING: Not translated
+        UNTRANSLATED_IN: Untranslated in
+        UNTRANSLATED_HELP: Items whose translation into this language is missing or unfinished.
+        SHARED_HINT: You're editing the {current} translation. Shared fields are the same in every language and are edited in {language}.
+        EDIT_IN: Edit in {language}
+        IN_SOURCE: In {language}
+        MORE_ACTIONS: More actions
+        REMOVE: Remove {language} translation
+        REMOVE_TITLE: Remove translation
+        REMOVE_CONFIRM: Remove the {language} translation of “{title}”? Its translatable fields show the {source} text again. Other languages are kept.
+        REMOVE_BUTTON: Remove translation
+        REMOVING: Removing...
+        REMOVED: '{language} translation removed'
+        REMOVE_FAILED: The translation could not be removed
+        SHARED_FIELD: Shared across languages, edited in {language}
+        DELETE_ALL: Delete item in all languages
+        DELETE_ALL_TITLE: Delete “{title}” in all languages?
+        DELETE_ALL_NOTE: This removes the whole item in every language ({languages}), not only the {current} translation.
+        CREATE_NOTE: New items are created in {language}, the collection's source language. You can translate this one into {current} after saving.
       NEW:
         TITLE: New {type}
         OBJECT_CREATED: Object created
@@ -1665,6 +1689,9 @@ ICU:
         TRASH_HELP: Deleted items go to the trash first and can be restored from there.
         TRASH_DAYS: '{days, plural, =0 {kept until the trash is emptied} one {day in the trash} other {days in the trash}}'
         TRASH_DAYS_HELP: 0 keeps deleted items until the trash is emptied.
+        SOURCE_LANGUAGE: Source language
+        SOURCE_LANGUAGE_HELP: The language items are first written in. Translatable fields are translated from it.
+        SOURCE_LANGUAGE_DEFAULT: The site's default language
         STORAGE: Storage
         STORAGE_FILES: Files
         STORAGE_DATABASE: Database
@@ -1709,6 +1736,8 @@ ICU:
           INDEX_TITLE: Kept in the collection index
           MULTIPLE: Several
           RELATION: → {title}
+          TRANSLATE: Translatable
+          TRANSLATE_TITLE: Holds one value per language
         CHOOSER:
           TITLE: Add a field
           HELP: What kind of value does the field hold?
@@ -1801,6 +1830,8 @@ ICU:
           FILTER_HELP: The list's Filter button offers this field.
           INDEX: Indexed
           INDEX_HELP: Values are kept in the collection index, so filtering and sorting by this field stay fast with many items.
+          TRANSLATE: Translatable
+          TRANSLATE_HELP: Holds one value per language. Fields that aren't translatable are shared by every language.
         ON_DELETE:
           RESTRICT: Restrict
           RESTRICT_HELP: It can't be deleted while items here point at it.
@@ -1820,6 +1851,7 @@ ICU:
           RELATION_NO_TARGET: Choose the collection this field points at.
           RELATION_REQUIRED_NULLIFY: A required field can't be cleared when its item is deleted. Choose Restrict or Delete these too.
           RELATION_INVERSE_INVALID: Use lower case letters, numbers, dots, dashes and _.
+          TRANSLATE_INDEX: A translatable field can't be indexed. Switch off Indexed or Translatable.
         REVIEW:
           BUTTON: Review changes
           TITLE: Review changes to {title}
@@ -1957,6 +1989,10 @@ ICU:
       RESETTING: Resetting...
       INVALID_LINK: Invalid reset link.
       NEW_PASSWORD_FOR: Choose a new password for **{username}**.
+      CHOOSE_PASSWORD: Choose your password
+      CHOOSE_PASSWORD_GRAV_ADMIN: Choose your password — Grav Admin
+      WELCOME_CHOOSE_PASSWORD: Welcome, **{username}**. Choose a password to finish setting up your account.
+      PASSWORD_SET_PLEASE_SIGN: Your password is set. Please sign in.
     SETTINGS:
       LIGHT_LOGO: Light logo
       DARK_LOGO: Dark logo
@@ -2241,6 +2277,7 @@ ICU:
         CHANGED_OTHER: "The password for {name} has been changed."
       NEW:
         LOWERCASE_3_64_CHARS: "3-64 chars: letters, numbers, . - _"
+        PASSWORD_OPTIONAL_HELP: Leave blank to let them choose their own. Their page then has a Send Invite button that emails them a link to set it and sign in.
         NEW_USER_GRAV_ADMIN: New User — Grav Admin
         NEW_USER: New User
         ACCOUNT: Account
@@ -3238,6 +3275,7 @@ ICU:
       ITEM_MOVED: 'Moved "{name}"'
       ITEM_REORDERED: 'Reordered "{name}"'
       USER_CREATED: "User {username} created"
+      USER_CREATED_INVITE: "User {username} created. Use Send Invite to email them a link to choose their password."
       USER_SAVED: "User {username} saved"
       USER_DELETED: "User {username} deleted"
       USER_DELETE_FAILED: "Failed to delete user {username}"

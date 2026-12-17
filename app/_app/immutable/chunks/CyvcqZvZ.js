@@ -1,0 +1,1 @@
+import{Ci as e,Hi as t,Wi as n}from"./DPGig1MO.js";var r=n(null),i={get open_(){return e(r)!==null},open(){return new Promise(n=>{e(r)&&e(r).resolve(null),t(r,{resolve:n},!0)})},pick(n){if(!e(r))return;let i=e(r).resolve;t(r,null),i(n)},cancel(){if(!e(r))return;let n=e(r).resolve;t(r,null),n(null)}};export{i as t};

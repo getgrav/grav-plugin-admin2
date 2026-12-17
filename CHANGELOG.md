@@ -1,3 +1,15 @@
+# v2.2.37
+## 12/17/2026
+
+1. [](#new)
+    * A user's page has a **Send Password Reset** button (with API plugin 1.1.42) that emails the account a link to choose a new password, so nobody has to walk them through "Forgot password". Admin2 sends its own address with the request, so the link opens this Admin2
+    * A new user can be created without a password. Their page then shows **Send Invite** in place of Send Password Reset (with API plugin 1.1.42), which emails them a link to choose their password and sign in. The link opens a "Choose your password" page in Admin2, or the site's reset page for an account that can only sign in to the site
+    * Translatable Flex collections: a language switcher in the Flex editor and list for collections with `translate: true` fields. In a translation, shared fields are locked (with a lock icon) and each translatable field shows its source-language value; the list gets a Languages column with a badge per language and an "Untranslated in" filter; the collection builder gets a Translatable switch per field and a Source language setting; needs Flex Objects 2.1.0
+    * Flex collection labels (titles, field labels, help, options, section titles) can be translated in the Translations section, where each collection is listed under Flex Objects; needs API 1.1.42 and Flex Objects 2.1.0
+1. [](#bugfix)
+    * Read-only and locked form fields can't be changed by dragging relation chips or array rows, and selectize chips lose their remove buttons
+    * The Flex edit page shows why a save was refused (a validation rule, or a plugin refusing it) as the create page does, and marks the fields the message names, instead of only "Failed to save". A refused delete shows its reason there and in a detail panel too [#245](https://github.com/getgrav/grav-plugin-admin2/issues/245)
+
 # v2.2.36
 ## 12/16/2026
 
