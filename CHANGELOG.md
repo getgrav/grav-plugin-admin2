@@ -3,6 +3,7 @@
 
 1. [](#new)
     * A user's page has a **Send Password Reset** button (with API plugin 1.1.42) that emails the account a link to choose a new password, so nobody has to walk them through "Forgot password". Admin2 sends its own address with the request, so the link opens this Admin2
+    * A new user can be created without a password. Their page then shows **Send Invite** in place of Send Password Reset (with API plugin 1.1.42), which emails them a link to choose their password and sign in. The link opens a "Choose your password" page in Admin2, or the site's reset page for an account that can only sign in to the site
 
 # v2.2.36
 ## 12/16/2026

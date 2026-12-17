@@ -1957,6 +1957,10 @@ ICU:
       RESETTING: Resetting...
       INVALID_LINK: Invalid reset link.
       NEW_PASSWORD_FOR: Choose a new password for **{username}**.
+      CHOOSE_PASSWORD: Choose your password
+      CHOOSE_PASSWORD_GRAV_ADMIN: Choose your password — Grav Admin
+      WELCOME_CHOOSE_PASSWORD: Welcome, **{username}**. Choose a password to finish setting up your account.
+      PASSWORD_SET_PLEASE_SIGN: Your password is set. Please sign in.
     SETTINGS:
       LIGHT_LOGO: Light logo
       DARK_LOGO: Dark logo
@@ -2241,6 +2245,7 @@ ICU:
         CHANGED_OTHER: "The password for {name} has been changed."
       NEW:
         LOWERCASE_3_64_CHARS: "3-64 chars: letters, numbers, . - _"
+        PASSWORD_OPTIONAL_HELP: Leave blank to let them choose their own. Their page then has a Send Invite button that emails them a link to set it and sign in.
         NEW_USER_GRAV_ADMIN: New User — Grav Admin
         NEW_USER: New User
         ACCOUNT: Account
@@ -3238,6 +3243,7 @@ ICU:
       ITEM_MOVED: 'Moved "{name}"'
       ITEM_REORDERED: 'Reordered "{name}"'
       USER_CREATED: "User {username} created"
+      USER_CREATED_INVITE: "User {username} created. Use Send Invite to email them a link to choose their password."
       USER_SAVED: "User {username} saved"
       USER_DELETED: "User {username} deleted"
       USER_DELETE_FAILED: "Failed to delete user {username}"
