@@ -8,6 +8,7 @@
     * Flex collection labels (titles, field labels, help, options, section titles) can be translated in the Translations section, where each collection is listed under Flex Objects; needs API 1.1.42 and Flex Objects 2.1.0
 1. [](#bugfix)
     * Read-only and locked form fields can't be changed by dragging relation chips or array rows, and selectize chips lose their remove buttons
+    * The Flex edit page shows why a save was refused (a validation rule, or a plugin refusing it) as the create page does, and marks the fields the message names, instead of only "Failed to save". A refused delete shows its reason there and in a detail panel too [#245](https://github.com/getgrav/grav-plugin-admin2/issues/245)
 
 # v2.2.36
 ## 12/16/2026
