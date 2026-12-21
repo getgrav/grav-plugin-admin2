@@ -1,0 +1,1 @@
+import{$i as e,Li as t,Ri as n,ci as r,di as i,ea as a,ji as o,pi as s,zi as c}from"../chunks/DPGig1MO.js";import{t as l}from"../chunks/CmFGrEmy.js";var u=s(`<h1> </h1> <p> </p>`,1);function d(s,d){a(d,!0);var f=u(),p=t(f),m=n(p,!0),h=c(p,2),g=n(h,!0);o(()=>{r(m,l.status),r(g,l.error?.message)}),i(s,f),e()}export{d as component};
