@@ -1,0 +1,1 @@
+import{$i as e,Ci as t,Li as n,di as r,ea as i,fi as a,ii as o,qi as s}from"../chunks/DPGig1MO.js";import{t as c}from"../chunks/CmFGrEmy.js";import{t as l}from"../chunks/WOwVLqxo.js";function u(u,d){i(d,!0);let f=s(()=>c.params.type??``);var p=a(),m=n(p);o(m,()=>t(f),e=>{l(e,{get type(){return t(f)}})}),r(u,p),e()}export{u as component};

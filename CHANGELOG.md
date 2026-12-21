@@ -1,3 +1,9 @@
+# v2.2.38
+## 12/21/2026
+
+1. [](#bugfix)
+    * Flex collection dropdowns open above the whole page, so the table's sticky header no longer covers part of the Export menu, the bulk **Set** menu shows instead of being cut down to a sliver, and the row menus on the trash page aren't clipped by the table. The page header also stays above sticky editor toolbars, so its dropdowns aren't covered [flex-objects#251](https://github.com/trilbymedia/grav-plugin-flex-objects/issues/251)
+
 # v2.2.37
 ## 12/17/2026
 
