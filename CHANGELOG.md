@@ -1,3 +1,14 @@
+# v2.2.39
+## 12/30/2026
+
+1. [](#improved)
+    * A duplicated page starts unpublished (with API plugin 1.1.44), so it isn't live before you've edited it. Pages below it keep their own setting [getgrav/grav#4496](https://github.com/getgrav/grav/issues/4496)
+    * The date picker's week starts on the day your admin language uses: Sunday in English (US), Monday in English (UK) and most European languages [getgrav/grav#4495](https://github.com/getgrav/grav/issues/4495)
+    * The language code `fa` maps to `fa-IR`, ready for the Persian translation [getgrav/grav-plugin-admin2#246](https://github.com/getgrav/grav-plugin-admin2/issues/246)
+1. [](#bugfix)
+    * Going back to a Flex collection from an object, with the back arrow, **After Save: list**, or the trash and create pages, keeps its filters, search, sort and page, with the object you opened in view [flex-objects#252](https://github.com/trilbymedia/grav-plugin-flex-objects/issues/252)
+    * A failed request whose answer didn't come from the API, for example a plugin error or a firewall, shows its message or its status instead of an empty error box [#247](https://github.com/getgrav/grav-plugin-admin2/issues/247)
+
 # v2.2.38
 ## 12/21/2026
 
