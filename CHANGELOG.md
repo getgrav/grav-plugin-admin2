@@ -1,3 +1,10 @@
+# v2.2.39
+## 12/30/2026
+
+1. [](#bugfix)
+    * Going back to a Flex collection from an object, with the back arrow, **After Save: list**, or the trash and create pages, keeps its filters, search, sort and page, with the object you opened in view [flex-objects#252](https://github.com/trilbymedia/grav-plugin-flex-objects/issues/252)
+    * A failed request whose answer didn't come from the API, for example a plugin error or a firewall, shows its message or its status instead of an empty error box [#247](https://github.com/getgrav/grav-plugin-admin2/issues/247)
+
 # v2.2.38
 ## 12/21/2026
 
