@@ -1,3 +1,9 @@
+# v2.2.40
+## 12/30/2026
+
+1. [](#bugfix)
+    * [security] The page preview runs apart from the admin window: a page's scripts still work in it, but can't reach Admin2, its storage or your sign-in. Needs API plugin 1.1.45, which gives the page its fonts and storage. Thanks [@pecpec52-creator](https://github.com/pecpec52-creator)
+
 # v2.2.39
 ## 12/30/2026
 
