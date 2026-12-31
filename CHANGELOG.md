@@ -1,3 +1,9 @@
+# v2.2.41
+## 12/31/2026
+
+1. [](#bugfix)
+    * Saving and deleting work on hosts that refuse those requests with an empty 403. Admin2 already switched to a form such hosts accept when they answered with an error page, and now does the same when they send nothing. If the save is still refused, the message says the web server answered it [#247](https://github.com/getgrav/grav-plugin-admin2/issues/247)
+
 # v2.2.40
 ## 12/30/2026
 
