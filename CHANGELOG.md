@@ -1,3 +1,9 @@
+# v2.2.42
+## 01/02/2027
+
+1. [](#bugfix)
+    * A file removed from a page's own file field (`destination: self@...`) is deleted from the page's folder when the page is saved, as it is in classic Admin. With auto-save on, that happens when you leave the page, so Undo can still bring the file back. A file that another translation or the page's content still uses is kept, and so is one in a shared folder such as `media://`, which other pages may use. Needs API plugin 1.1.46. Thanks [@clivebeckett](https://github.com/clivebeckett) [#248](https://github.com/getgrav/grav-plugin-admin2/issues/248)
+
 # v2.2.41
 ## 12/31/2026
 
