@@ -2884,6 +2884,8 @@ ICU:
     ORDER_BY: Order By
     ORDER_DIGITS: Order digits
     ORDER_DIGITS_HELP: Number of digits used to prefix folder names for ordering (e.g. `01.about`, `001.about`).
+    SORTED_SCAN: Read folders by name
+    SORTED_SCAN_HELP: "Category and tag listings, and pages that claim the same URL, then come out the same on every server. Turn it off to use the order of the server's file system, as Grav did before 2.2.52"
     ORDERING: Ordering
     OVERRIDE_LOCALE: Override locale
     OVERRIDE_LOCALE_HELP: Override the locale setting in PHP based on the current language
